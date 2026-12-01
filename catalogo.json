@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T18:37:50.206Z",
+  "generado": "2026-12-01T23:48:47.062Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -560,6 +560,11 @@
         "id": "neblineros-buho",
         "nombre": "neblineros búho",
         "lb": 0.2
+      },
+      {
+        "id": "audifonos-tipo-cascos",
+        "nombre": "audífonos tipo cascos",
+        "lb": 0.5
       }
     ],
     "ejemplos": [
@@ -1204,7 +1209,7 @@
         ]
       },
       "maxOpciones": {
-        "ROSA": 7,
+        "ROSA": 6,
         "AZUL": 9,
         "BLANCO": 8,
         "AMARILLO": 9
@@ -1256,13 +1261,62 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 8,
+      "max": 7,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
       "creado": 1790782043818
+    },
+    {
+      "id": "p_1796158746387",
+      "codigo": "WM5C",
+      "name": "Audífonos M46",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Estos auriculares inalámbricos tienen un diseño intrauditivo que evita la fuga de sonido, proporcionando una calidad de audio Hifi. Viene con un display de espejo inteligente y carga TYPE-C, lo que los hace adecuados para llamadas, videos y deportes.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158605/productos/eilbugsdl7dlbqpfa6pd.jpg",
+      "precioUSD": 8,
+      "precioCUP": 7880,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158607/productos/xmzbtsphl2dmkjq4eqov.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158621/productos/odejj2g7bmdpkyhn95f5.jpg"
+      ],
+      "max": 1,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796158746387
+    },
+    {
+      "id": "p_1796158191181",
+      "codigo": "2BAW",
+      "name": "Audífonos tipo cascos B39",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Auriculares Inalámbricos B39, Audífonos Over-Ear con Micrófono, Cancelación de Ruido, Diseño Plegable Ligero, Bajos Profundos",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158044/productos/yajzvjqftie3i0atuuem.jpg",
+      "precioUSD": 12,
+      "precioCUP": 11820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg"
+      ],
+      "max": 6,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796158191181
     },
     {
       "id": "p_1786923820539",
@@ -1805,6 +1859,45 @@
       "creado": 1781707937680,
       "precioNormalUSD": 25,
       "precioNormalCUP": 24625
+    },
+    {
+      "id": "p_1796154375609",
+      "codigo": "NMNB",
+      "name": "Cascos de metal estilo retro",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Auriculares Inalámbricos con Bajos Potentes, Sonido Estéreo Hi-Fi, Baja Latencia y Micrófono Incorporado - Perfectos para Viajes, Trabajo y Uso con Tu Teléfono",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796154100/productos/lmvmkzqa7c0noe5jdir1.jpg",
+      "precioUSD": 12,
+      "precioCUP": 11820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796154111/productos/w0orjnqr65amkeyzbqis.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796154123/productos/skqjajmkiquahndv4bn1.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796154134/productos/iubwjrz8a9pzmsxolzgr.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796154148/productos/ja2k0zeukaxde9bgyacc.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "CHOCOLATE",
+          "NEGRO"
+        ]
+      },
+      "maxOpciones": {
+        "CHOCOLATE": 2,
+        "NEGRO": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796154375609
     },
     {
       "id": "p_1788234125684",
