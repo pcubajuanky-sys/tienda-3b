@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T23:47:04.804Z",
+  "generado": "2026-12-01T01:02:25.473Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1256,6 +1256,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
+      "max": 9,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1839,7 +1840,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2639,10 +2640,12 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 5,
-        "TRANSPARENTE": 7,
-        "GRIS": 7
+        "TRANSPARENTE": 5,
+        "GRIS": 6
       },
+      "esperaOpciones": [
+        "NEGRO"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -4019,7 +4022,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061077/productos/hrjsn3qzvcp62pdw8yqf.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061083/productos/urdj3swwzaztskcijpzk.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4618,7 +4621,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7242,7 +7245,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791891209/productos/uvqs5dtm7rd75alz4nb7.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791891216/productos/qbyyxwycje8bh95n7kal.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
