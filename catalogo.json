@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T21:42:20.010Z",
+  "generado": "2026-12-02T21:42:36.534Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1920,7 +1920,11 @@
       "envioGratis": true,
       "creado": 1791729019839,
       "precioNormalUSD": 7,
-      "precioNormalCUP": 6895
+      "precioNormalCUP": 6895,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1785528271738",
@@ -4672,7 +4676,11 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1795205471499
+      "creado": 1795205471499,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1788728922579",
@@ -8755,6 +8763,26 @@
       "cat": "Decoración y Fiestas"
     }
   ],
+  "opiniones": {
+    "GHDW": [
+      {
+        "nombre": "Lazarita",
+        "e": 5,
+        "t": "Muy práctico y de buena calidad, además de grande!",
+        "f": "2026-12-02",
+        "v": true
+      }
+    ],
+    "75SL": [
+      {
+        "nombre": "Elizabeth G.",
+        "e": 5,
+        "t": "Tiene mucha calidad. Crea un ambiente elegante y lo mejor es la facilidad para usarlo. Encantada con este producto",
+        "f": "2026-12-02",
+        "v": false
+      }
+    ]
+  },
   "ofertaDia": {
     "codigo": "GHDW",
     "hasta": 1796270400000
@@ -8776,6 +8804,36 @@
         "cats": [],
         "personal": false,
         "primera": true
+      },
+      {
+        "h": "3e30703d51b570f7f41d0f20db0bcd9d88fce6a83180e507df7ab0998a83afd9",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1798839739915,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
+        "primera": false
+      },
+      {
+        "h": "f30a340e8721023edd4e7c5c88c5064dbad429681d76ba505f0bdcd870a28ae6",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1798839747213,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
+        "primera": false
       }
     ]
   },
