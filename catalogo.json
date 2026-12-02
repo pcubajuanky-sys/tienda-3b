@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T03:03:53.621Z",
+  "generado": "2026-12-02T03:32:55.005Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -267,9 +267,9 @@
     "taxiActivo": true,
     "encargosActivo": true,
     "cierre": {
-      "activo": false,
-      "titulo": "",
-      "texto": ""
+      "activo": true,
+      "titulo": "🚀 Volvemos muy pronto",
+      "texto": "Nuestros niños están enfermos pedimos disculpas no podremos atender por eso cerramos la página. 😔"
     },
     "entregas": {
       "turnos": [
@@ -1188,7 +1188,7 @@
         ]
       },
       "maxOpciones": {
-        "ROSA": 7,
+        "ROSA": 6,
         "AZUL": 9,
         "BLANCO": 8,
         "AMARILLO": 9
