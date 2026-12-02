@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T00:23:54.103Z",
+  "generado": "2026-12-02T03:03:53.621Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -930,27 +930,6 @@
       "creado": 1790619584689
     },
     {
-      "id": "p_1786943265900",
-      "codigo": "GZBC",
-      "name": "Aceite especial de jengibre para cabellos",
-      "cat": "Cabello",
-      "subcat": "",
-      "notes": "¡Despierta el poder natural de tu cabello!\nEl aceite esencial de jengibre no es solo un aroma… es un impulso de vida para tu melena.\nEstimula el cuero cabelludo, fortalece desde la raíz, reduce la caída y deja tu cabello más brillante, denso y con un brillo saludable que se nota.\nUnas gotas al día y tu cabello empieza a hablar por ti.\nJengibre puro. Resultados reales.\nTu cabello merece este despertar.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786943069/productos/bm4t98qh8ogtry5nnpxt.jpg",
-      "precioUSD": 4,
-      "precioCUP": 3940,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1786943265900
-    },
-    {
       "id": "p_1789489796373",
       "codigo": "MHFV",
       "name": "Adaptador para celular y tablets (TipoC)",
@@ -1209,7 +1188,7 @@
         ]
       },
       "maxOpciones": {
-        "ROSA": 6,
+        "ROSA": 7,
         "AZUL": 9,
         "BLANCO": 8,
         "AMARILLO": 9
@@ -2733,12 +2712,10 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 5,
+        "NEGRO": 2,
+        "TRANSPARENTE": 6,
         "GRIS": 6
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -4099,31 +4076,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1781640150595
-    },
-    {
-      "id": "p_1795061301140",
-      "codigo": "7W9Y",
-      "name": "Máquina de pelar de precisión Profesional",
-      "cat": "Barbería",
-      "subcat": "",
-      "notes": "Máquina de pelar recargable profesional ideal para cortes y pelados. Totalmente metálica. Incluye 4 números, brocha de limpieza y cable de carga",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795704180/productos/j0zzrs2tdya2wqavx7am.jpg",
-      "precioUSD": 8,
-      "precioCUP": 7880,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061077/productos/hrjsn3qzvcp62pdw8yqf.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061083/productos/urdj3swwzaztskcijpzk.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1795061301140
     },
     {
       "id": "p_1791925032570",
@@ -7669,6 +7621,12 @@
       "cat": "Cabello"
     },
     {
+      "codigo": "GZBC",
+      "name": "Aceite especial de jengibre para cabellos",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786943069/productos/bm4t98qh8ogtry5nnpxt.jpg",
+      "cat": "Cabello"
+    },
+    {
       "codigo": "8XH7",
       "name": "Adornos de pelo con diseño de pañuelo",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786714256/productos/s8blnhjs77ekcqi5d7hb.jpg",
@@ -8200,6 +8158,12 @@
       "codigo": "WDQV",
       "name": "Máquina de pelar",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1780955819/productos/tp4sqtisikgnmjepv6bn.jpg",
+      "cat": "Barbería"
+    },
+    {
+      "codigo": "7W9Y",
+      "name": "Máquina de pelar de precisión Profesional",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795704180/productos/j0zzrs2tdya2wqavx7am.jpg",
       "cat": "Barbería"
     },
     {
