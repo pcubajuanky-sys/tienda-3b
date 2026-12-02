@@ -2605,7 +2605,21 @@ function usarDireccion(dir) {
   if (!d) return;
   document.getElementById('c-nombre').value = d.nombre;
   document.getElementById('c-tel').value = d.tel;
-  document.getElementById('c-dir').value = d.dir;
+  // La libreta guarda la línea compuesta: se separa lo mejor posible y se avisa para que
+  // la clienta complete número / entre calles si el dato viejo venía incompleto.
+  const partesDir = window.Direcciones.partir(d.dir) || { calle: d.dir, numero: '', entre: '', sinEntre: true, referencia: '' };
+  document.getElementById('c-dir-calle').value = partesDir.calle;
+  document.getElementById('c-dir-num').value = partesDir.numero;
+  document.getElementById('c-dir-entre').value = partesDir.entre;
+  document.getElementById('c-dir-sin-entre').checked = !!partesDir.sinEntre;
+  document.getElementById('c-dir-ref').value = partesDir.referencia || '';
+  sincronizarSinEntre();
+  const avisoDir = document.getElementById('dir-aviso');
+  if (avisoDir) {
+    const completa = !!(partesDir.numero && (partesDir.entre || partesDir.referencia));
+    avisoDir.hidden = completa;
+    avisoDir.textContent = completa ? '' : 'Dirección guardada: revisa que tenga número y entre calles (o una referencia).';
+  }
   const sel = document.getElementById('c-horario');
   const libre = document.getElementById('c-horario-libre');
   const opciones = [...sel.options].map((o) => o.value);
@@ -2627,7 +2641,12 @@ function usarDireccion(dir) {
   // Los avisos de campo vacio que hubiera se quedarian mintiendo.
   marcarError('c-nombre', 'err-nombre', false);
   marcarError('c-tel', 'err-tel', false);
-  marcarError('c-dir', 'err-dir', false);
+  ['c-dir-calle', 'c-dir-num', 'c-dir-entre', 'c-dir-ref'].forEach((id) => {
+    const err = document.getElementById('err-' + id.slice(2));
+    if (err) err.hidden = true;
+    const el = document.getElementById(id);
+    if (el) el.classList.remove('invalido');
+  });
   marcarError('c-horario', 'err-horario', false);
 }
 
@@ -2987,10 +3006,38 @@ function engancharHorario() {
   });
 }
 
-// ¿Hay que llevar cambio? (2026-11-17). «No» viene marcado; con «Sí» salen cantidad y moneda (USD).
+// ¿Hay que llevar cambio? (2026-11-17; 2026-12-02 sin opción por defecto).
+// null = no eligió -> no se envía. Con «Sí» salen cantidad y moneda (USD).
 function cambioSi() {
   const r = document.querySelector('input[name="c-cambio"]:checked');
-  return !!(r && r.value === 'si');
+  return r ? r.value === 'si' : null;
+}
+function sincronizarSinEntre() {
+  const chk = document.getElementById('c-dir-sin-entre');
+  const entre = document.getElementById('c-dir-entre');
+  if (!chk || !entre) return;
+  entre.disabled = chk.checked;
+  if (chk.checked) entre.value = '';
+  const err = document.getElementById('err-dir-entre');
+  if (err) err.hidden = true;
+  entre.classList.remove('invalido');
+  const aviso = document.getElementById('dir-aviso');
+  if (aviso) aviso.hidden = true;
+}
+function engancharDireccion() {
+  const chk = document.getElementById('c-dir-sin-entre');
+  if (chk) chk.addEventListener('change', sincronizarSinEntre);
+  const aviso = document.getElementById('dir-aviso');
+  ['c-dir-calle', 'c-dir-num', 'c-dir-entre', 'c-dir-ref'].forEach((id) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('input', () => {
+      const err = document.getElementById('err-' + id.slice(2));
+      if (err) err.hidden = true;
+      el.classList.remove('invalido');
+      if (aviso) aviso.hidden = true;
+    });
+  });
 }
 function engancharCambio() {
   const datos = document.getElementById('c-cambio-datos');
@@ -3000,6 +3047,8 @@ function engancharCambio() {
       datos.hidden = !cambioSi();
       if (!datos.hidden) document.getElementById('c-cambio-monto').focus();
       marcarError('c-cambio-monto', 'err-cambio', false);
+      const errOpcion = document.getElementById('err-cambio-opcion');
+      if (errOpcion) errOpcion.hidden = true;
     });
   });
 }
@@ -3022,24 +3071,65 @@ function enviarPorWhatsApp(ev) {
 
   const nombre = document.getElementById('c-nombre').value.trim();
   const tel = document.getElementById('c-tel').value.trim();
-  const dir = document.getElementById('c-dir').value.trim();
   const nota = document.getElementById('c-nota').value.trim();
   const horario = horarioElegido();
+  // Dirección estructurada (2026-12-02): se valida por campos y se compone la línea que
+  // espera Stock+ (`Dirección: ...`). Antes un campo libre dejaba fuera número y entrecalles.
+  const rd = window.Direcciones.validar({
+    calle: document.getElementById('c-dir-calle').value,
+    numero: document.getElementById('c-dir-num').value,
+    entre: document.getElementById('c-dir-entre').value,
+    sinEntre: document.getElementById('c-dir-sin-entre').checked,
+    referencia: document.getElementById('c-dir-ref').value,
+  });
+  const dir = rd.direccion;
+  const avisoLargo = document.getElementById('dir-aviso');
+  if (avisoLargo) {
+    avisoLargo.hidden = !rd.errores.largo;
+    avisoLargo.textContent = rd.errores.largo || '';
+  }
 
   marcarError('c-nombre', 'err-nombre', !nombre);
   marcarError('c-tel', 'err-tel', !tel);
-  marcarError('c-dir', 'err-dir', !dir);
+  const ponerErrorDir = (id, mensaje) => { const e = document.getElementById(id); if (e) e.textContent = mensaje; };
+  marcarError('c-dir-calle', 'err-dir-calle', !!rd.errores.calle);
+  if (rd.errores.calle) ponerErrorDir('err-dir-calle', rd.errores.calle);
+  marcarError('c-dir-num', 'err-dir-num', !!rd.errores.numero);
+  if (rd.errores.numero) ponerErrorDir('err-dir-num', rd.errores.numero);
+  marcarError('c-dir-entre', 'err-dir-entre', !!rd.errores.entre);
+  if (rd.errores.entre) ponerErrorDir('err-dir-entre', rd.errores.entre);
+  marcarError('c-dir-ref', 'err-dir-ref', !!rd.errores.referencia);
+  if (rd.errores.referencia) ponerErrorDir('err-dir-ref', rd.errores.referencia);
   { const err = document.getElementById('err-horario'); if (err && !horario) err.textContent = MSG_HORARIO_DEF; }
   marcarError('c-horario', 'err-horario', !horario);
-  if (!nombre || !tel || !dir || !horario) {
-    const primerInvalido = !nombre ? 'c-nombre' : (!tel ? 'c-tel' : (!dir ? 'c-dir' : 'c-horario'));
-    document.getElementById(primerInvalido).focus();
+  const faltan = [
+    !nombre && 'c-nombre',
+    !tel && 'c-tel',
+    rd.errores.calle && 'c-dir-calle',
+    rd.errores.numero && 'c-dir-num',
+    rd.errores.entre && 'c-dir-entre',
+    rd.errores.referencia && 'c-dir-ref',
+    rd.errores.largo && 'c-dir-calle',
+    !horario && 'c-horario',
+  ].filter(Boolean);
+  if (faltan.length) {
+    document.getElementById(faltan[0]).focus();
     return;
   }
-  // ¿Hay que llevar cambio? Con «Sí» la cantidad es obligatoria; con «No» no se escribe nada.
+  // ¿Hay que llevar cambio? (2026-12-02) Ya no hay «No» por defecto: si no eligió, no se envía.
   let lineaCambio = '';
   if (document.getElementById('c-cambio-datos') && window.Cambio) {
-    const rc = window.Cambio.linea(cambioSi(), document.getElementById('c-cambio-monto').value,
+    const opcionCambio = cambioSi();
+    const errOpcion = document.getElementById('err-cambio-opcion');
+    if (errOpcion) errOpcion.hidden = opcionCambio !== null;
+    if (opcionCambio === null) {
+      const grupo = document.getElementById('campo-cambio');
+      if (grupo) grupo.scrollIntoView({ block: 'center' });
+      const primero = document.querySelector('input[name="c-cambio"]');
+      if (primero) primero.focus();
+      return;
+    }
+    const rc = window.Cambio.linea(opcionCambio, document.getElementById('c-cambio-monto').value,
       document.getElementById('c-cambio-moneda').value);
     marcarError('c-cambio-monto', 'err-cambio', !rc.ok);
     if (!rc.ok) { document.getElementById('c-cambio-monto').focus(); return; }
@@ -3453,7 +3543,7 @@ async function iniciar() {
   document.getElementById('btn-carrito').addEventListener('click', abrirCarrito);
   document.getElementById('btn-ver-pedido').addEventListener('click', abrirCarrito);
   // El aside NO lleva formulario propio: su botón abre el panel modal de
-  // siempre (mismos campos c-nombre/c-tel/c-dir, sin duplicar id).
+  // siempre (mismos campos c-nombre/c-tel/c-dir-calle/c-dir-num, sin duplicar id).
   document.getElementById('btn-lateral-pedir').addEventListener('click', abrirCarrito);
   document.getElementById('btn-vaciar-panel').addEventListener('click', vaciarPedido);
   document.getElementById('btn-vaciar-lateral').addEventListener('click', vaciarPedido);
@@ -3464,6 +3554,7 @@ async function iniciar() {
   enganchaCupon();
   engancharHorario();
   engancharCambio();
+  engancharDireccion();
   engancharBuzonAvisos();
   engancharBuzonBaja();
   const tiraDirs = document.getElementById('dir-guardadas-tira');

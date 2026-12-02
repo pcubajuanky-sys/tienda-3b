@@ -32,11 +32,16 @@ test('cableado: tres cáscaras, sw y app.js', () => {
     assert.ok(h.includes('<script src="cambio.js"></script>'), f);
     assert.ok(h.indexOf('cambio.js') < h.indexOf('<script src="app.js">'), f);
     assert.ok(h.includes('id="c-cambio-monto"') && h.includes('<option value="usd" selected>USD</option>'), f);
-    assert.ok(/name="c-cambio" value="no" checked/.test(h), f);
+    // 2026-12-02: sin opción marcada; si no elige Sí/No, el pedido no se envía.
+    assert.ok(!/name="c-cambio"[^>]*checked/.test(h), f + ': ningún radio puede venir marcado');
+    assert.ok(h.includes('id="err-cambio-opcion"'), f + ': falta el aviso de «elige Sí o No»');
+    assert.ok(h.includes('No, pago exacto') && h.includes('Sí, necesito cambio'), f);
   }
   assert.ok(leer('sw.js').includes("'/cambio.js'"));
   const app = leer('app.js');
   assert.ok(app.includes('engancharCambio();'));
+  assert.ok(app.includes("return r ? r.value === 'si' : null;"), 'cambioSi debe distinguir «no eligió» de «No»');
+  assert.ok(app.includes("document.getElementById('err-cambio-opcion')"), 'app.js debe enseñar el aviso de opción');
   assert.ok(app.indexOf('if (lineaCambio) lineas.push(lineaCambio)') > app.indexOf('lineas.push(`Turno: ${turno}`)'));
   assert.ok(app.indexOf('if (lineaCambio) lineas.push(lineaCambio)') < app.indexOf('lineas.push(`Cupón: ${cvWA.codigo}`)'));
 });

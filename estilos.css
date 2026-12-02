@@ -2103,3 +2103,10 @@ textarea.op-campo{resize:vertical;min-height:96px}
 .cambio-datos[hidden]{display:none}
 .cambio-datos input{flex:1;min-width:0}
 .cambio-datos select{width:auto;flex:0 0 auto}
+/* Dirección estructurada (2026-12-02): calle y número en una fila; en móviles muy
+   estrechos se apilan para que no queden dos campos de 40 px. */
+.dir-fila{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}
+.dir-fila>.campo{min-width:0}
+.dir-campos .campo{margin:0}
+.dir-campos .campo-check{margin:0}
+@media (max-width:360px){.dir-fila{grid-template-columns:1fr}}

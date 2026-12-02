@@ -585,11 +585,36 @@
         <input type="tel" id="c-tel" autocomplete="tel">
         <span class="campo-error" id="err-tel" hidden>Falta tu teléfono.</span>
       </label>
-      <label class="campo">
+      <div class="campo dir-campos">
         <span>Dirección de entrega</span>
-        <input type="text" id="c-dir" autocomplete="street-address">
-        <span class="campo-error" id="err-dir" hidden>Falta la dirección.</span>
-      </label>
+        <div class="dir-fila">
+          <label class="campo dir-calle">
+            <span>Calle</span>
+            <input type="text" id="c-dir-calle" autocomplete="address-line1" placeholder="Ej.: Calle 76">
+            <span class="campo-error" id="err-dir-calle" hidden>Falta el nombre de la calle.</span>
+          </label>
+          <label class="campo dir-num">
+            <span>Número</span>
+            <input type="text" id="c-dir-num" placeholder="Ej.: 5517 o S/N">
+            <span class="campo-error" id="err-dir-num" hidden>Falta el número de la casa (o escribe S/N).</span>
+          </label>
+        </div>
+        <label class="campo">
+          <span>Entre calles</span>
+          <input type="text" id="c-dir-entre" placeholder="Ej.: 55 y 57">
+          <span class="campo-error" id="err-dir-entre" hidden>Dinos entre qué calles está (o marca «No las sé»).</span>
+        </label>
+        <label class="campo-check">
+          <input type="checkbox" id="c-dir-sin-entre">
+          <span>No las sé / no tiene entrecalles</span>
+        </label>
+        <label class="campo">
+          <span>Referencia (opcional)</span>
+          <input type="text" id="c-dir-ref" placeholder="Ej.: frente al parque o edificio azul">
+          <span class="campo-error" id="err-dir-ref" hidden>Escribe una referencia para que la mensajera la encuentre (frente a…, al lado de…).</span>
+        </label>
+        <span class="campo-aviso" id="dir-aviso" hidden></span>
+      </div>
       <div id="dir-guardadas" class="dir-guardadas" hidden>
         <span class="dir-guardadas-tit">Tus direcciones guardadas</span>
         <div id="dir-guardadas-tira" class="dir-guardadas-tira"></div>
@@ -609,14 +634,15 @@
         <input type="text" id="c-horario-libre" placeholder="Escribe tu horario" hidden>
         <span class="campo-error" id="err-horario" hidden>Dinos cuándo puedes recibirlo.</span>
       </label>
-      <!-- ¿Hay que llevar cambio? (2026-11-17). Lo engancha app.js (sin onclick: la CSP lo bloquea).
-           Con «No» el pedido sale como siempre; con «Sí» va la línea `Cambio: 20 USD` (cambio.js). -->
+      <!-- ¿Necesitas cambio? (2026-11-17; 2026-12-02 sin «No» por defecto). Lo engancha app.js
+           (sin onclick: la CSP lo bloquea). Si no elige Sí/No, el pedido no se envía. -->
       <div class="campo" id="campo-cambio">
-        <span>¿Hay que llevar cambio?</span>
-        <div class="cambio-opciones" role="radiogroup" aria-label="¿Hay que llevar cambio?">
-          <label class="cambio-op"><input type="radio" name="c-cambio" value="no" checked> <span>No</span></label>
-          <label class="cambio-op"><input type="radio" name="c-cambio" value="si"> <span>Sí</span></label>
+        <span>¿Necesitas cambio? La mensajera te lleva el cambio</span>
+        <div class="cambio-opciones" role="radiogroup" aria-label="¿Necesitas cambio?">
+          <label class="cambio-op"><input type="radio" name="c-cambio" value="no"> <span>No, pago exacto</span></label>
+          <label class="cambio-op"><input type="radio" name="c-cambio" value="si"> <span>Sí, necesito cambio</span></label>
         </div>
+        <span class="campo-error" id="err-cambio-opcion" hidden>Dinos si necesitas cambio (Sí o No).</span>
         <div id="c-cambio-datos" class="cambio-datos" hidden>
           <input type="number" id="c-cambio-monto" min="0" step="any" inputmode="decimal" placeholder="¿Cuánto cambio?" aria-label="Cantidad de cambio">
           <select id="c-cambio-moneda" aria-label="Moneda del cambio">
