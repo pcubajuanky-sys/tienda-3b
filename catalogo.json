@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T21:18:58.724Z",
+  "generado": "2026-12-03T21:21:03.913Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2275,7 +2275,11 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1792294682081
+      "creado": 1792294682081,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1787947439148",
@@ -6009,7 +6013,11 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1788133110062
+      "creado": 1788133110062,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1786922817374",
@@ -8919,12 +8927,30 @@
         "v": true
       }
     ],
+    "VQ93": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "Me compré uno y me encantó, brinda mucha elegancia al vestuario tanto en pantalones como vestidos y tienen buena calidad...los recomiendoo!!!🥰",
+        "f": "2026-12-03",
+        "v": true
+      }
+    ],
     "75SL": [
       {
         "nombre": "Elizabeth G.",
         "e": 5,
         "t": "Tiene mucha calidad. Crea un ambiente elegante y lo mejor es la facilidad para usarlo. Encantada con este producto",
         "f": "2026-12-02",
+        "v": false
+      }
+    ],
+    "Z9ND": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "Muy prácticas y cómodas ...muchas gracias x sus servicios ✨✨🤗",
+        "f": "2026-12-03",
         "v": false
       }
     ]
@@ -8976,6 +9002,21 @@
         "topeCUP": 0,
         "minimoCUP": 0,
         "hasta": 1798839747213,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
+        "primera": false
+      },
+      {
+        "h": "db3b6f31dd2c4f20aef6667f6710b695f586f473e0f007bc22f9bf493ae1db91",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1798924738483,
         "conGestor": false,
         "cats": [],
         "personal": true,
