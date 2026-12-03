@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T02:48:46.375Z",
+  "generado": "2026-12-03T04:00:55.558Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1907,10 +1907,10 @@
       "subcat": "",
       "notes": "Cesto de tela de alta calidad y Súper Gran Capacidad. Agarraderas metálicas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791728837/productos/la1c8t3m8fmm5pybllmq.jpg",
-      "precioUSD": 6.65,
-      "precioCUP": 6550,
+      "precioUSD": 7,
+      "precioCUP": 6895,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -1919,8 +1919,6 @@
       },
       "envioGratis": true,
       "creado": 1791729019839,
-      "precioNormalUSD": 7,
-      "precioNormalCUP": 6895,
       "estrellas": {
         "prom": 5,
         "n": 1
@@ -7345,17 +7343,19 @@
       "subcat": "",
       "notes": "Tomacorrientes de 20A Maxima Calidad Ideal para súper consumo,no se derriten",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791079338/productos/cfkfobz84waxqznqhbq2.jpg",
-      "precioUSD": 3,
-      "precioCUP": 2955,
+      "precioUSD": 2.85,
+      "precioCUP": 2807,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1780346613571
+      "creado": 1780346613571,
+      "precioNormalUSD": 3,
+      "precioNormalCUP": 2955
     },
     {
       "id": "p_1790954066390",
@@ -8784,8 +8784,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "GHDW",
-    "hasta": 1796270400000
+    "codigo": "YRGG",
+    "hasta": 1796356800000
   },
   "cupones": {
     "visibles": [],
