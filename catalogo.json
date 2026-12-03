@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-03T14:48:48.561Z",
+  "generado": "2026-12-03T20:18:52.086Z",
   "tasa": 985,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1726,6 +1726,29 @@
       "creado": 1785182779881
     },
     {
+      "id": "p_1796323253113",
+      "codigo": "Q3L8",
+      "name": "Cable Tipo C por ambos lados",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Solo en color negro",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796323090/productos/afyeyplhzwgjr570lilt.jpg",
+      "precioUSD": 2.5,
+      "precioCUP": 2463,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796323111/productos/bqelrkpr0fjdrbxamxke.jpg"
+      ],
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796323253113
+    },
+    {
       "id": "p_1795032311396",
       "codigo": "NFBE",
       "name": "Cables de carga rápida Tipo C de 2 metros",
@@ -1838,6 +1861,55 @@
       "creado": 1781707937680,
       "precioNormalUSD": 25,
       "precioNormalCUP": 24625
+    },
+    {
+      "id": "p_1796323141416",
+      "codigo": "N38N",
+      "name": "Cargador y Cable para iPhone",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796323029/productos/jaslljockob6xpe8rqqg.jpg",
+      "precioUSD": 7,
+      "precioCUP": 6895,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796328733/productos/yuvbbp76nkmnwj2ztzqm.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796323141416
+    },
+    {
+      "id": "p_1796323094689",
+      "codigo": "LTNX",
+      "name": "Cargador y Cable tipo C",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796322942/productos/w5kjydpopiaz4ukzo2th.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4925,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796322964/productos/ybji6ymlfd1pboizr6gv.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796322974/productos/jn54wox8jgfmlbewopi4.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796323094689
     },
     {
       "id": "p_1796154375609",
@@ -6534,6 +6606,31 @@
       },
       "envioGratis": true,
       "creado": 1788528610951
+    },
+    {
+      "id": "p_1796328691760",
+      "codigo": "WTY3",
+      "name": "Ratón inalámbrico gris",
+      "cat": "Electrodomésticos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796328548/productos/ynvgcj4qabi6jqw1dj8p.jpg",
+      "precioUSD": 15,
+      "precioCUP": 14775,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796328552/productos/e0igyjb9lqsqgjmkaccf.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796328557/productos/vdhdljh3nyf6k8bjg2gj.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796328691760
     },
     {
       "id": "p_1788551044899",
