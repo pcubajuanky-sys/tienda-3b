@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T14:43:32.060Z",
+  "generado": "2026-12-04T14:51:29.251Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -297,7 +297,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-11-23|t3"
+        "2026-12-04|t1"
       ]
     }
   },
@@ -4050,7 +4050,7 @@
         ]
       },
       "maxOpciones": {
-        "S / NARANJA": 4,
+        "S / NARANJA": 3,
         "S / AZUL": 2,
         "S / VERDE MILITAR": 3
       },
