@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T14:33:05.450Z",
+  "generado": "2026-12-05T15:06:47.422Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1257,8 +1257,8 @@
         ]
       },
       "maxOpciones": {
-        "ROSA": 5,
-        "AZUL": 8,
+        "ROSA": 6,
+        "AZUL": 9,
         "BLANCO": 6,
         "AMARILLO": 9
       },
@@ -2889,7 +2889,7 @@
         ]
       },
       "maxOpciones": {
-        "M": 1
+        "M": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -3239,41 +3239,6 @@
       },
       "envioGratis": true,
       "creado": 1794251657792
-    },
-    {
-      "id": "p_1794099024902",
-      "codigo": "3QRG",
-      "name": "Guantillas Calidad Premium",
-      "cat": "Salud y Gym",
-      "subcat": "",
-      "notes": "Guantillas de alta calidad y durabilidad. Ideal para cualquier talla y género.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098869/productos/brnb7uui5qodsuvg91lf.jpg",
-      "precioUSD": 6,
-      "precioCUP": 5880,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098874/productos/krmkkk58f5rn0uybvrjg.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098879/productos/abt6lb7c8epcnl34p65o.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098883/productos/ozm7tihlhi7geltw3yxh.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098888/productos/zxddzutlj6wnv7hzcbmi.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "NEGRO CON GRIS"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1794099024902
     },
     {
       "id": "p_1794099173283",
@@ -4446,7 +4411,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 8,
+      "max": 9,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8323,6 +8288,12 @@
       "codigo": "8N4Y",
       "name": "Guantillas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785357184/productos/p2wprzs1rrt5ab7ot3wb.jpg",
+      "cat": "Salud y Gym"
+    },
+    {
+      "codigo": "3QRG",
+      "name": "Guantillas Calidad Premium",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098869/productos/brnb7uui5qodsuvg91lf.jpg",
       "cat": "Salud y Gym"
     },
     {
