@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T21:43:46.413Z",
+  "generado": "2026-12-05T23:31:49.549Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1032,7 +1032,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / B": 6,
+        "NEGRO / B": 8,
         "BEIGE / B": 4
       },
       "envio": {
@@ -2953,7 +2953,7 @@
       },
       "maxOpciones": {
         "TRANSPARENTE": 6,
-        "GRIS": 6
+        "GRIS": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3246,31 +3246,6 @@
       },
       "envioGratis": true,
       "creado": 1794251657792
-    },
-    {
-      "id": "p_1794099173283",
-      "codigo": "Q6E7",
-      "name": "Guantillas Calidad Premium TALLA GRANDE",
-      "cat": "Salud y Gym",
-      "subcat": "",
-      "notes": "Derroche de calidad. Lo mejor en guantillas para trabajos fuertes, práctica de deportes y levantamiento de pesas, entre otras actividades que requieren protección en las manos",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098964/productos/c9secstqbclzwvganpq8.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098968/productos/ijuo58go1pt0ontazuw5.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098976/productos/lwuazhjnlwikbicbmsla.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1794099173283
     },
     {
       "id": "p_1796496295750",
@@ -4038,20 +4013,19 @@
           "Color"
         ],
         "opciones": [
-          "S / NEGRO",
           "S / NARANJA",
           "S / AZUL",
           "S / VERDE MILITAR"
+        ],
+        "agotadas": [
+          "S / NEGRO"
         ]
       },
       "maxOpciones": {
-        "S / NARANJA": 3,
+        "S / NARANJA": 4,
         "S / AZUL": 2,
         "S / VERDE MILITAR": 3
       },
-      "esperaOpciones": [
-        "S / NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -5219,7 +5193,9 @@
         ],
         "opciones": [
           "A",
-          "B",
+          "B"
+        ],
+        "agotadas": [
           "MIXTOS"
         ]
       },
@@ -5227,9 +5203,6 @@
         "A": 3,
         "B": 4
       },
-      "esperaOpciones": [
-        "MIXTOS"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6329,38 +6302,6 @@
       },
       "envioGratis": true,
       "creado": 1790978748079
-    },
-    {
-      "id": "p_1789240844908",
-      "codigo": "N53J",
-      "name": "Pulover de hombre \"Cara Molesta\"",
-      "cat": "Pulóveres y Ropa de Hombre",
-      "subcat": "",
-      "notes": "Pulover de poliéster elastizado. Importado de USA",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789240755/productos/isanspupljjdhuye6xbo.jpg",
-      "precioUSD": 4,
-      "precioCUP": 3920,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Talla"
-        ],
-        "opciones": [
-          "S"
-        ],
-        "agotadas": [
-          "M"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1789240844908
     },
     {
       "id": "p_1789242483636",
@@ -8332,6 +8273,12 @@
       "cat": "Salud y Gym"
     },
     {
+      "codigo": "Q6E7",
+      "name": "Guantillas Calidad Premium TALLA GRANDE",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098964/productos/c9secstqbclzwvganpq8.jpg",
+      "cat": "Salud y Gym"
+    },
+    {
       "codigo": "7VTL",
       "name": "Hamaca roja ❤️",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785008341/productos/f8dhc1t8mcn3yodirdvx.jpg",
@@ -8749,6 +8696,12 @@
       "codigo": "EQT3",
       "name": "Pulover de hombre \"Barco\"",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791837152/productos/x2kz8q6dt0faiuzc7ad4.jpg",
+      "cat": "Pulóveres y Ropa de Hombre"
+    },
+    {
+      "codigo": "N53J",
+      "name": "Pulover de hombre \"Cara Molesta\"",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789240755/productos/isanspupljjdhuye6xbo.jpg",
       "cat": "Pulóveres y Ropa de Hombre"
     },
     {
