@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T23:31:49.549Z",
+  "generado": "2026-12-05T23:36:49.553Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -864,7 +864,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793503070/productos/kc9yclcrkkabikzqrzu7.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793503075/productos/qzfeqbnbiw89rxs1x60p.jpg"
       ],
-      "max": 6,
+      "max": 7,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1419,27 +1419,25 @@
           "VAINILLA",
           "ALOE",
           "ROSA",
-          "FRAMBUESA",
           "CEREZA",
           "CAFÉ",
           "MENTA"
+        ],
+        "agotadas": [
+          "FRAMBUESA"
         ]
       },
       "maxOpciones": {
-        "MELÓN": 3,
-        "MELOCOTÓN": 4,
+        "MELÓN": 8,
+        "MELOCOTÓN": 9,
         "MANGO": 8,
         "LIMÓN": 9,
-        "VAINILLA": 2,
+        "VAINILLA": 7,
         "ALOE": 8,
-        "ROSA": 5,
-        "CEREZA": 3,
+        "CEREZA": 8,
         "CAFÉ": 8,
         "MENTA": 5
       },
-      "esperaOpciones": [
-        "FRAMBUESA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1768,38 +1766,6 @@
       },
       "envioGratis": true,
       "creado": 1790797351648
-    },
-    {
-      "id": "p_1785182779881",
-      "codigo": "JHP6",
-      "name": "Bolsos de pecho",
-      "cat": "Calzado y Bolsos",
-      "subcat": "",
-      "notes": "Bolso de Pecho Ligero y Elegante para Hombres para Actividades al Aire Libre - Bolso Bandolera Duradero de Tela Oxford para Senderismo, Ciclismo y Viajes - Bolso de Hombro Único Portátil, Regalo Perfecto.\n(Todos los Colores de la foto)",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785182616/productos/mkiut7qu8g9eckwr9evg.jpg",
-      "precioUSD": 3.65,
-      "precioCUP": 3577,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "AZUL"
-        ],
-        "agotadas": [
-          "GRIS"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1785182779881
     },
     {
       "id": "p_1796323253113",
@@ -7964,6 +7930,12 @@
       "codigo": "EPM9",
       "name": "Bolso bandolera mostaza",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785182905/productos/fnzafrosko3h4nehplug.jpg",
+      "cat": "Calzado y Bolsos"
+    },
+    {
+      "codigo": "JHP6",
+      "name": "Bolsos de pecho",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785182616/productos/mkiut7qu8g9eckwr9evg.jpg",
       "cat": "Calzado y Bolsos"
     },
     {
