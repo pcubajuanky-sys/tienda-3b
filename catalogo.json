@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T01:38:41.245Z",
+  "generado": "2026-12-05T04:00:08.176Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6216,10 +6216,10 @@
       "subcat": "",
       "notes": "Plancha antiadherente para hacer barquillos,tabaquitos, cesticas y demás.",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789488621/productos/ruwvkfvlywf73grlk01m.jpg",
-      "precioUSD": 30,
-      "precioCUP": 29400,
+      "precioUSD": 28.5,
+      "precioCUP": 27930,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792356818/productos/gipz8bvnsfpghb0tbphk.jpg",
@@ -6232,7 +6232,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1789488822597
+      "creado": 1789488822597,
+      "precioNormalUSD": 30,
+      "precioNormalCUP": 29400
     },
     {
       "id": "p_1785092176064",
@@ -6753,10 +6755,10 @@
       "subcat": "",
       "notes": "Ratón Inalámbrico Silencioso – Ratón Inalámbrico para Computadora, Ratón para Laptop, Ratón USB, Ratón para Chromebook, Ratón Inalámbrico, Ratón Inalámbrico, Ratón para PC, Ratones para Computadora, Ratón Silencioso",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788528508/productos/te3bwxztbrhsvbm7kjgt.jpg",
-      "precioUSD": 14.25,
-      "precioCUP": 13965,
+      "precioUSD": 15,
+      "precioCUP": 14700,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895246/productos/qmekoufeciroszddpozn.jpg",
@@ -6769,9 +6771,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1788528610951,
-      "precioNormalUSD": 15,
-      "precioNormalCUP": 14700
+      "creado": 1788528610951
     },
     {
       "id": "p_1796328691760",
@@ -9057,8 +9057,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "L53P",
-    "hasta": 1796443200000
+    "codigo": "MNJC",
+    "hasta": 1796529600000
   },
   "cupones": {
     "visibles": [],
