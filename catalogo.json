@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T15:06:47.422Z",
+  "generado": "2026-12-05T18:46:49.011Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1031,8 +1031,8 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / B": 8,
-        "BEIGE / B": 7
+        "NEGRO / B": 6,
+        "BEIGE / B": 4
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -1399,17 +1399,20 @@
         ]
       },
       "maxOpciones": {
-        "MELÓN": 8,
-        "MELOCOTÓN": 9,
+        "MELÓN": 3,
+        "MELOCOTÓN": 4,
         "MANGO": 8,
         "LIMÓN": 9,
-        "VAINILLA": 7,
+        "VAINILLA": 2,
         "ALOE": 8,
-        "FRAMBUESA": 5,
-        "CEREZA": 8,
+        "ROSA": 5,
+        "CEREZA": 3,
         "CAFÉ": 8,
         "MENTA": 5
       },
+      "esperaOpciones": [
+        "FRAMBUESA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2139,7 +2142,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -3264,6 +3267,32 @@
       },
       "envioGratis": true,
       "creado": 1794099173283
+    },
+    {
+      "id": "p_1796496295750",
+      "codigo": "PC7Y",
+      "name": "Guirnalda colorida 3m",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "Requiere 2 pilas AA no incluídas. Mide 3m de largo. Variedad de funciones a elección",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796496109/productos/nclr2nguofpu8yervwbz.jpg",
+      "precioUSD": 8,
+      "precioCUP": 7840,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796496090/productos/bdtsdsoog2x7w30s9nfp.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796496099/productos/vxssiukbtwkscaxcyd0x.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796496104/productos/pybbqea9chyjhpjuyymj.jpg"
+      ],
+      "max": 6,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796496295750
     },
     {
       "id": "p_1785008058883",
@@ -5239,7 +5268,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 6,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5712,7 +5741,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5999,7 +6028,7 @@
         ]
       },
       "maxOpciones": {
-        "A": 3,
+        "A": 2,
         "B": 5,
         "C": 4,
         "D": 5,
