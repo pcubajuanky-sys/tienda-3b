@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T22:18:41.023Z",
+  "generado": "2026-12-05T01:38:41.245Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4341,7 +4341,7 @@
       },
       "maxOpciones": {
         "PLATEADO": 6,
-        "TORNASOL": 5
+        "TORNASOL": 4
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -4448,7 +4448,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 9,
+      "max": 8,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -5229,9 +5229,11 @@
       },
       "maxOpciones": {
         "A": 3,
-        "B": 4,
-        "MIXTOS": 1
+        "B": 4
       },
+      "esperaOpciones": [
+        "MIXTOS"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
