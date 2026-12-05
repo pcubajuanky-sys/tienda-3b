@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T20:41:49.366Z",
+  "generado": "2026-12-05T20:46:49.203Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1746,27 +1746,6 @@
       },
       "envioGratis": true,
       "creado": 1795056605817
-    },
-    {
-      "id": "p_1781215775166",
-      "codigo": "9ZY3",
-      "name": "Bocina Bluetooth",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Dispositivo de audio inalámbrico con altavoces duales, estéreo TWS, llamadas manos libres, radio FM y soporte para tarjetas TF y unidades USB. Se conecta a teléfonos móviles y tabletas. Máxima calidad de sonido",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781215701/productos/yu7wkzi3wojjmssnk4ec.jpg",
-      "precioUSD": 20,
-      "precioCUP": 19600,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1781215775166
     },
     {
       "id": "p_1790797351647",
@@ -8020,6 +7999,12 @@
       "name": "Bicicleta Eléctrica de 500W para Adultos",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788830814/productos/mbtm7sr4opagfnenqeht.jpg",
       "cat": "Motos y Bicicletas"
+    },
+    {
+      "codigo": "9ZY3",
+      "name": "Bocina Bluetooth",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781215701/productos/yu7wkzi3wojjmssnk4ec.jpg",
+      "cat": "Celulares y Audio"
     },
     {
       "codigo": "F5H9",
