@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T20:46:49.203Z",
+  "generado": "2026-12-05T21:36:49.313Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1247,7 +1247,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190120/productos/ljdkjmtpbfcvnmsp1yea.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190124/productos/dummcqpv3dsbrdh2uovq.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
