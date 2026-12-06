@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T20:18:14.293Z",
+  "generado": "2026-12-06T20:48:14.346Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7115,24 +7115,17 @@
           "Colores"
         ],
         "opciones": [
-          "BLANCO",
           "ROJO",
-          "ROSA",
           "CELESTE"
         ],
         "agotadas": [
           "NEGRO",
+          "BLANCO",
+          "ROSA",
           "AZUL"
         ]
       },
-      "maxOpciones": {
-        "BLANCO": 1,
-        "ROJO": 1,
-        "ROSA": 1
-      },
-      "esperaOpciones": [
-        "CELESTE"
-      ],
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7462,6 +7455,48 @@
       "creado": 1795055552021
     },
     {
+      "id": "p_1796589568859",
+      "codigo": "7F26",
+      "name": "Sandalias imitación cuero",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796589370/productos/mrfj0hrwfblaqzgggmhq.jpg",
+      "precioUSD": 11,
+      "precioCUP": 10780,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796589372/productos/rpsewlsbs1a3w9jqonf8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796589377/productos/v0nywjq4xwnlncjbu22h.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "MARRÓN / 38",
+          "MARRÓN / 37",
+          "MARRÓN / 39",
+          "BLANCO / 38"
+        ]
+      },
+      "maxOpciones": {
+        "MARRÓN / 38": 2,
+        "MARRÓN / 37": 2,
+        "MARRÓN / 39": 2,
+        "BLANCO / 38": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796589568859
+    },
+    {
       "id": "p_1796588126603",
       "codigo": "ZCTS",
       "name": "Sandalias plásticas",
@@ -7492,12 +7527,12 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / 36 37": 1,
+        "NEGRO / 36 37": 2,
         "NEGRO / 38 39": 1,
-        "MARRÓN / 36 37": 1,
+        "MARRÓN / 36 37": 2,
         "MARRÓN / 38 39": 1,
         "BLANCO / 36 37": 1,
-        "BLANCO / 38 39": 1
+        "BLANCO / 38 39": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
