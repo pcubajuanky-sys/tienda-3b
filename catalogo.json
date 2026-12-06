@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T20:48:14.346Z",
+  "generado": "2026-12-06T21:08:01.557Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1556,7 +1556,7 @@
       "id": "p_1796584347856",
       "codigo": "ZWHX",
       "name": "Billeteras de hombre",
-      "cat": "Electrodomésticos",
+      "cat": "Calzado y Bolsos",
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796584216/productos/vqpy7h5jwaaazonepduh.jpg",
@@ -3240,7 +3240,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3413,7 +3413,7 @@
       "id": "p_1796580066368",
       "codigo": "ZZRF",
       "name": "Gorritos Navideños",
-      "cat": "Electrodomésticos",
+      "cat": "Decoración y Fiestas",
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579899/productos/wi99qfg62hfeafximz5u.jpg",
@@ -4138,7 +4138,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454942/productos/sszwhvoh7r0vs4ohwmos.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454953/productos/qfddzcmakkuu5wkc30se.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
