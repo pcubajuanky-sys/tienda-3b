@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:55:17.013Z",
+  "generado": "2026-12-06T20:18:14.293Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7128,9 +7128,11 @@
       "maxOpciones": {
         "BLANCO": 1,
         "ROJO": 1,
-        "ROSA": 1,
-        "CELESTE": 1
+        "ROSA": 1
       },
+      "esperaOpciones": [
+        "CELESTE"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7458,6 +7460,86 @@
       },
       "envioGratis": true,
       "creado": 1795055552021
+    },
+    {
+      "id": "p_1796588126603",
+      "codigo": "ZCTS",
+      "name": "Sandalias plásticas",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796587847/productos/zg1nkbturzx4vzjo7vxz.jpg",
+      "precioUSD": 11,
+      "precioCUP": 10780,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796587850/productos/yhtd9ia7tfw7lntu4mzl.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / 36 37",
+          "NEGRO / 38 39",
+          "MARRÓN / 36 37",
+          "MARRÓN / 38 39",
+          "BLANCO / 36 37",
+          "BLANCO / 38 39"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / 36 37": 1,
+        "NEGRO / 38 39": 1,
+        "MARRÓN / 36 37": 1,
+        "MARRÓN / 38 39": 1,
+        "BLANCO / 36 37": 1,
+        "BLANCO / 38 39": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796588126603
+    },
+    {
+      "id": "p_1796587798829",
+      "codigo": "H8NU",
+      "name": "Sandalias suela negra",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796587544/productos/gd6crpefyealmmpc66iw.jpg",
+      "precioUSD": 10,
+      "precioCUP": 9800,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Talla"
+        ],
+        "opciones": [
+          "37",
+          "38",
+          "39"
+        ]
+      },
+      "maxOpciones": {
+        "37": 2,
+        "38": 1,
+        "39": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796587798829
     },
     {
       "id": "p_1785534103928",
