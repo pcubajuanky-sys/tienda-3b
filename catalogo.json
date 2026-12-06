@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T21:08:01.557Z",
+  "generado": "2026-12-06T21:10:01.931Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2806,7 +2806,11 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1796586900790
+      "creado": 1796586900790,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1789256890851",
@@ -9480,6 +9484,15 @@
         "v": true
       }
     ],
+    "FBKP": [
+      {
+        "nombre": "Juan",
+        "e": 5,
+        "t": "Tengo problemas en la piel, siempre me han hecho daño los desodorantes , este ha sido una maravilla desde los primeros usos",
+        "f": "2026-12-06",
+        "v": false
+      }
+    ],
     "75SL": [
       {
         "nombre": "Elizabeth G.",
@@ -9588,6 +9601,21 @@
         "conGestor": false,
         "cats": [],
         "personal": true,
+        "primera": false
+      },
+      {
+        "h": "c66210122908a359488fd0adf46f55f8c5145d39b219148977d8d32f64c936ea",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "general",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1799183281281,
+        "conGestor": false,
+        "cats": [],
+        "personal": false,
         "primera": false
       }
     ]
