@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T18:10:24.625Z",
+  "generado": "2026-12-06T18:30:06.125Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3087,15 +3087,12 @@
       "cat": "Decoración y Fiestas",
       "subcat": "",
       "notes": "No son pequeños,miden más de 1 metro de alto",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579610/productos/blqs903zoussn6t1kok8.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796581700/productos/a4plvv0mhurghu4cb7oh.jpg",
       "precioUSD": 3.5,
       "precioCUP": 3430,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579613/productos/az6gtq7luposhkapcxrp.jpg"
-      ],
       "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
