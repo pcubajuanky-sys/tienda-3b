@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T18:30:12.440Z",
+  "generado": "2026-12-06T19:18:14.178Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1551,6 +1551,49 @@
       },
       "envioGratis": true,
       "creado": 1793418043233
+    },
+    {
+      "id": "p_1796584347856",
+      "codigo": "ZWHX",
+      "name": "Billeteras de hombre",
+      "cat": "Electrodomésticos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796584216/productos/vqpy7h5jwaaazonepduh.jpg",
+      "precioUSD": 3.5,
+      "precioCUP": 3430,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796584220/productos/a3gpxa6jf3qhy4ontoor.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796584226/productos/muzdqijxkp8bxktctvqm.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Diseño"
+        ],
+        "opciones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
+      "maxOpciones": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796584347856
     },
     {
       "id": "p_1793418226409",
@@ -3117,7 +3160,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579689/productos/mosmkoyjtrm3zbegwtyx.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
