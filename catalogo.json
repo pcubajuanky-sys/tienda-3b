@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T23:36:49.553Z",
+  "generado": "2026-12-06T01:28:32.190Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3238,6 +3238,69 @@
       },
       "envioGratis": true,
       "creado": 1796496295750
+    },
+    {
+      "id": "p_1796515626432",
+      "codigo": "UQQH",
+      "name": "Guirnalda de cascada con estrella",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796515227/productos/mflyqty4ihnx5iqaecuy.jpg",
+      "precioUSD": 18,
+      "precioCUP": 17640,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796515230/productos/iqndptmt5ogbrhz5y3dr.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796515237/productos/jueqojojksjnycped7jv.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796515626432
+    },
+    {
+      "id": "p_1796513835893",
+      "codigo": "HSXL",
+      "name": "Guirnalda plateada y dorada",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "Mide 13 metros de largo. Alimentación por USB, no requiere pilas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796513479/productos/rqk55c3mcoaflytmnn5e.jpg",
+      "precioUSD": 12,
+      "precioCUP": 11760,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796513575/productos/vw70u8r0qgxre7upzwcb.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796513624/productos/xby8gimubkkzf9isphxt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796513648/productos/cjrsrlbbde02h0phnlm3.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "DORADO",
+          "PLATEADO"
+        ]
+      },
+      "maxOpciones": {
+        "DORADO": 3,
+        "PLATEADO": 3
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796513835893
     },
     {
       "id": "p_1785008058883",
