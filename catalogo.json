@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T01:28:32.190Z",
+  "generado": "2026-12-06T01:30:32.809Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7375,7 +7375,11 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1790793838226
+      "creado": 1790793838226,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1785533206456",
@@ -9046,6 +9050,15 @@
         "f": "2026-12-03",
         "v": false
       }
+    ],
+    "MKET": [
+      {
+        "nombre": "Saira",
+        "e": 5,
+        "t": "",
+        "f": "2026-12-05",
+        "v": true
+      }
     ]
   },
   "ofertaDia": {
@@ -9110,6 +9123,21 @@
         "topeCUP": 0,
         "minimoCUP": 0,
         "hasta": 1798924738483,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
+        "primera": false
+      },
+      {
+        "h": "3115873b2e6a724ce6271ec94c10966d61582c29ce04f1a1ddb916a7b45a54e0",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1799112512052,
         "conGestor": false,
         "cats": [],
         "personal": true,
