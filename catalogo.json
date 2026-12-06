@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T01:30:32.809Z",
+  "generado": "2026-12-06T04:00:17.496Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1033,7 +1033,7 @@
       },
       "maxOpciones": {
         "NEGRO / B": 8,
-        "BEIGE / B": 4
+        "BEIGE / B": 6
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -4740,10 +4740,10 @@
       "subcat": "",
       "notes": "Organizador Delgado (Madera) para Baño con Soporte para Papel Higiénico - Gabinete de Almacenamiento de PVC Blanco, Fácil de Montar, Adecuado para Espacios Estrechos, Ideal para Cocina/ Dormitorio/Sala de Estar/Sala de Comedor y Negocios, Estética Moderna, Diseño Minimalista",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785006024/productos/vajsqmfrccqjqcq1bydg.jpg",
-      "precioUSD": 38,
-      "precioCUP": 37240,
+      "precioUSD": 36.1,
+      "precioCUP": 35378,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -4751,7 +4751,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785006327470
+      "creado": 1785006327470,
+      "precioNormalUSD": 38,
+      "precioNormalCUP": 37240
     },
     {
       "id": "p_1785183311846",
@@ -6214,10 +6216,10 @@
       "subcat": "",
       "notes": "Plancha antiadherente para hacer barquillos,tabaquitos, cesticas y demás.",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789488621/productos/ruwvkfvlywf73grlk01m.jpg",
-      "precioUSD": 28.5,
-      "precioCUP": 27930,
+      "precioUSD": 30,
+      "precioCUP": 29400,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792356818/productos/gipz8bvnsfpghb0tbphk.jpg",
@@ -6230,9 +6232,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1789488822597,
-      "precioNormalUSD": 30,
-      "precioNormalCUP": 29400
+      "creado": 1789488822597
     },
     {
       "id": "p_1785092176064",
@@ -9062,8 +9062,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "MNJC",
-    "hasta": 1796529600000
+    "codigo": "V6QG",
+    "hasta": 1796616000000
   },
   "cupones": {
     "visibles": [],
