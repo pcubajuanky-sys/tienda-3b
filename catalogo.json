@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T19:18:14.178Z",
+  "generado": "2026-12-06T19:55:17.013Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1811,6 +1811,45 @@
       "creado": 1790797351648
     },
     {
+      "id": "p_1796585917318",
+      "codigo": "LACW",
+      "name": "Bolsos de hombre imitación cuero",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585764/productos/v08uvxlugiyzejiz9zt1.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585766/productos/hixw0fzj4elrlcidnmp5.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585770/productos/vvlwj1ikkastjvjueywb.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585775/productos/cogxsaewzsort0l3eytn.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585781/productos/j3yzzbvn0z4qhvbvqtmy.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Colores"
+        ],
+        "opciones": [
+          "NEGRO",
+          "MARRÓN"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO": 8,
+        "MARRÓN": 4
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796585917318
+    },
+    {
       "id": "p_1796323253113",
       "codigo": "Q3L8",
       "name": "Cable Tipo C por ambos lados",
@@ -2293,6 +2332,47 @@
       "creado": 1792276934627
     },
     {
+      "id": "p_1796586156339",
+      "codigo": "HG4K",
+      "name": "Cintos extrafinos",
+      "cat": "Gafas y Accesorios",
+      "subcat": "",
+      "notes": "Medidas exactas en las imágenes 👀",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585999/productos/pguptulfdc9xeyprns0s.jpg",
+      "precioUSD": 2,
+      "precioCUP": 1960,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586001/productos/vzerjpyntk9v1cy9dkco.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586004/productos/qoq2ypwkgmuri2zsxsaw.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586008/productos/xjubdn3seevhctgwkmmr.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "NEGRO",
+          "MARRÓN",
+          "BEIGE",
+          "BLANCO"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO": 1,
+        "MARRÓN": 1,
+        "BEIGE": 1,
+        "BLANCO": 1
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1796586156339
+    },
+    {
       "id": "p_1792294682081",
       "codigo": "VQ93",
       "name": "Cintos finos de mujer",
@@ -2314,16 +2394,15 @@
           "Diseño"
         ],
         "opciones": [
-          "B",
           "C"
         ],
         "agotadas": [
           "A",
+          "B",
           "E"
         ]
       },
       "maxOpciones": {
-        "B": 1,
         "C": 1
       },
       "envio": {
@@ -2703,6 +2782,31 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1782259192464
+    },
+    {
+      "id": "p_1796586900790",
+      "codigo": "FBKP",
+      "name": "Desodorante de piedra de alumbre",
+      "cat": "Belleza y Cuidado",
+      "subcat": "",
+      "notes": "El OLOEY Crystal es una presentación en barra de sal mineral cristalizada.\n\nSus principales características:\n- Ayuda a neutralizar el mal olor corporal.\n- No bloquea la transpiración natural.\n- No contiene perfumes añadidos.\n- Se utiliza humedeciendo ligeramente la piedra.\n- Es unisex.\n- Puede durar bastante tiempo con un uso adecuado, aproximadamente 8 meses",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
+      "precioUSD": 8,
+      "precioCUP": 7840,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586657/productos/vvesz4o7tsdidmsqi8fw.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586662/productos/q8fcibjome7ebbxqi1ji.jpg"
+      ],
+      "max": 9,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796586900790
     },
     {
       "id": "p_1789256890851",
