@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T09:03:09.434Z",
+  "generado": "2026-12-06T18:02:34.569Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1032,8 +1032,8 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / B": 8,
-        "BEIGE / B": 6
+        "NEGRO / B": 7,
+        "BEIGE / B": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -1433,7 +1433,7 @@
         "MANGO": 8,
         "LIMÓN": 9,
         "VAINILLA": 7,
-        "ALOE": 8,
+        "ALOE": 6,
         "CEREZA": 8,
         "CAFÉ": 8,
         "MENTA": 5
@@ -3081,6 +3081,54 @@
       "creado": 1785006638149
     },
     {
+      "id": "p_1796579758391",
+      "codigo": "4CTF",
+      "name": "Globos de Santa Claus",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "No son pequeños,miden más de 1 metro de alto",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579610/productos/blqs903zoussn6t1kok8.jpg",
+      "precioUSD": 3.5,
+      "precioCUP": 3430,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579613/productos/az6gtq7luposhkapcxrp.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796579758391
+    },
+    {
+      "id": "p_1796579847307",
+      "codigo": "ZY7F",
+      "name": "Globos de Santa Claus y Hombre de Nieve",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "No son pequeños,miden más de 1 metro de alto",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579687/productos/lyyuea0w5myavhkcrh19.jpg",
+      "precioUSD": 9,
+      "precioCUP": 8820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579689/productos/mosmkoyjtrm3zbegwtyx.jpg"
+      ],
+      "max": 1,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796579847307
+    },
+    {
       "id": "p_1793417160550",
       "codigo": "SCYK",
       "name": "Globos navideños 12 piezas",
@@ -3088,10 +3136,10 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417047/productos/oht5hiomac923k81ham8.jpg",
-      "precioUSD": 5,
-      "precioCUP": 4900,
+      "precioUSD": 4,
+      "precioCUP": 3920,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417050/productos/kx5qivbywsihg2rq5lg7.jpg",
@@ -3103,7 +3151,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1793417160550
+      "creado": 1793417160550,
+      "precioNormalUSD": 5,
+      "precioNormalCUP": 4900
     },
     {
       "id": "p_1793417211035",
@@ -3113,10 +3163,10 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417101/productos/uzgc7zgmzepgc4u1o58s.jpg",
-      "precioUSD": 5.2,
-      "precioCUP": 5096,
+      "precioUSD": 4.2,
+      "precioCUP": 4116,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417104/productos/oua6vj3ooudsuepxl6ti.jpg",
@@ -3128,7 +3178,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1793417211035
+      "creado": 1793417211035,
+      "precioNormalUSD": 5.2,
+      "precioNormalCUP": 5096
     },
     {
       "id": "p_1786923457095",
@@ -3214,6 +3266,25 @@
       "creado": 1794251657792
     },
     {
+      "id": "p_1796580066368",
+      "codigo": "ZZRF",
+      "name": "Gorritos Navideños",
+      "cat": "Electrodomésticos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579899/productos/wi99qfg62hfeafximz5u.jpg",
+      "precioUSD": 1.5,
+      "precioCUP": 1470,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1796580066368
+    },
+    {
       "id": "p_1796496295750",
       "codigo": "PC7Y",
       "name": "Guirnalda colorida 3m",
@@ -3240,12 +3311,66 @@
       "creado": 1796496295750
     },
     {
+      "id": "p_1796578842773",
+      "codigo": "3QVN",
+      "name": "Guirnalda con panel solar incluído",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "Miden 6metros de largo. Incluye su panel solar",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796578631/productos/brlahoowkn7ndgbxlkb8.jpg",
+      "precioUSD": 10,
+      "precioCUP": 9800,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "DORADO",
+          "ROJO CON VIOLETA"
+        ]
+      },
+      "maxOpciones": {
+        "DORADO": 4,
+        "ROJO CON VIOLETA": 8
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796578842773
+    },
+    {
+      "id": "p_1796572096571",
+      "codigo": "M663",
+      "name": "Guirnalda de arbolitos y copos de nieve",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "6 metros de largo. Alimentación por pilas AA no incluídas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796571910/productos/zyvyunwmnkh8yps5axyl.jpg",
+      "precioUSD": 9,
+      "precioCUP": 8820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796572096571
+    },
+    {
       "id": "p_1796515626432",
       "codigo": "UQQH",
       "name": "Guirnalda de cascada con estrella",
       "cat": "Decoración y Fiestas",
       "subcat": "",
-      "notes": "",
+      "notes": "Alimentación por USB no requiere pilas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796515227/productos/mflyqty4ihnx5iqaecuy.jpg",
       "precioUSD": 18,
       "precioCUP": 17640,
@@ -3263,6 +3388,43 @@
       },
       "envioGratis": true,
       "creado": 1796515626432
+    },
+    {
+      "id": "p_1796571586668",
+      "codigo": "CM5K",
+      "name": "Guirnalda de esferas y estrellas coloridas y doradas",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "6 metros de largo. Alimentación por pilas AA no incluidas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579085/productos/socwnk4gadgolpfntgt6.jpg",
+      "precioUSD": 9,
+      "precioCUP": 8820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796572757/productos/fy5pnpc6cymyjh5utxsy.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579077/productos/x9xboq2jypfoakqil3w1.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "COLORES VARIADOS",
+          "DORADO"
+        ]
+      },
+      "maxOpciones": {
+        "COLORES VARIADOS": 2,
+        "DORADO": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796571586669
     },
     {
       "id": "p_1796513835893",
@@ -3301,6 +3463,30 @@
       },
       "envioGratis": true,
       "creado": 1796513835893
+    },
+    {
+      "id": "p_1796571780555",
+      "codigo": "B3BN",
+      "name": "Guirnaldas de esferas coloridas",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "6 metros de largo. Alimentación por pilas AA no incluídas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796571613/productos/uh9y7oipttzdjft4iwvn.jpg",
+      "precioUSD": 9,
+      "precioCUP": 8820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796571616/productos/v0wukbzn9hfh9rpysnuf.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796571780555
     },
     {
       "id": "p_1785008058883",
@@ -4447,7 +4633,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 9,
+      "max": 8,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6797,7 +6983,7 @@
       },
       "maxOpciones": {
         "BLANCO": 1,
-        "ROJO": 2,
+        "ROJO": 1,
         "ROSA": 1,
         "CELESTE": 1
       },
