@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T01:28:17.484Z",
+  "generado": "2026-12-07T01:43:17.416Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -135,6 +135,10 @@
     {
       "code": "GKFQJ",
       "nombre": "Lazara"
+    },
+    {
+      "code": "3C95G",
+      "nombre": "Dinolys"
     }
   ],
   "categorias": [
@@ -1581,7 +1585,7 @@
         "A": 2,
         "B": 2,
         "C": 2,
-        "D": 2,
+        "D": 1,
         "E": 2
       },
       "envio": {
@@ -1611,7 +1615,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417991/productos/wymqjt2sqz2btv30ra4q.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417994/productos/q5gbcteoprucsrddsptr.jpg"
       ],
-      "max": 5,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1835,7 +1839,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 7,
+        "NEGRO": 6,
         "MARRÓN": 4
       },
       "envio": {
@@ -6980,12 +6984,14 @@
       },
       "maxOpciones": {
         "NEGRO / S": 2,
-        "NEGRO / M": 2,
         "NEGRO / L": 2,
         "BLANCO / S": 2,
         "BLANCO / M": 2,
         "BLANCO / L": 2
       },
+      "esperaOpciones": [
+        "NEGRO / M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7492,9 +7498,9 @@
       },
       "maxOpciones": {
         "MARRÓN / 38": 2,
-        "MARRÓN / 37": 2,
+        "MARRÓN / 37": 1,
         "MARRÓN / 39": 2,
-        "BLANCO / 38": 2
+        "BLANCO / 38": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
