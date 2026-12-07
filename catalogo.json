@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T01:18:15.568Z",
+  "generado": "2026-12-07T01:23:17.393Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -295,11 +295,7 @@
       ],
       "utcOffsetMin": -240,
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
-      "otroHorario": false,
-      "llenos": [
-        "2026-12-05|t1",
-        "2026-12-05|t3"
-      ]
+      "otroHorario": false
     }
   },
   "encargos": {
@@ -7131,7 +7127,12 @@
           "AZUL"
         ]
       },
-      "espera": true,
+      "maxOpciones": {
+        "ROJO": 1
+      },
+      "esperaOpciones": [
+        "CELESTE"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
