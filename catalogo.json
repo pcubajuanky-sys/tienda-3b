@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T21:57:10.773Z",
+  "generado": "2026-12-07T22:02:10.764Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1063,7 +1063,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796331511/productos/znsfwlhpg552bgajqzf7.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796331515/productos/ezcxwi0h28je4eqkzfao.jpg"
       ],
-      "max": 3,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1236,32 +1236,6 @@
       "precioNormalCUP": 7840
     },
     {
-      "id": "p_1794190276550",
-      "codigo": "N59Y",
-      "name": "Aspiradora recargable",
-      "cat": "Electrodomésticos",
-      "subcat": "",
-      "notes": "Aspiradora recargable, de mano con succión súper fuerte de 6000 PA, gran capacidad de 2000 mAh, de bajo ruido, incluye cinco accesorios a juego, para interiores de coche, hogar y limpieza de mascotas, accesorios de coche rosa femeninos, regalo para mujeres",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190107/productos/x9hjc0vrzjvtdefdxjaj.jpg",
-      "precioUSD": 25,
-      "precioCUP": 24500,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190114/productos/xrqbeaytfgx22pghdk6g.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190120/productos/ljdkjmtpbfcvnmsp1yea.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190124/productos/dummcqpv3dsbrdh2uovq.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1794190276550
-    },
-    {
       "id": "p_1781552195237",
       "codigo": "MY9U",
       "name": "Audífonos de cable",
@@ -1315,7 +1289,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 4,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1588,13 +1562,11 @@
       },
       "maxOpciones": {
         "A": 2,
+        "B": 1,
         "C": 2,
         "D": 1,
         "E": 2
       },
-      "esperaOpciones": [
-        "B"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1846,7 +1818,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 5,
+        "NEGRO": 4,
         "MARRÓN": 4
       },
       "envio": {
@@ -2515,7 +2487,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 8
+        "NEGRO": 9
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -2809,7 +2781,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586657/productos/vvesz4o7tsdidmsqi8fw.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586662/productos/q8fcibjome7ebbxqi1ji.jpg"
       ],
-      "max": 1,
+      "max": 9,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3078,8 +3050,8 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 5,
-        "GRIS": 4
+        "TRANSPARENTE": 6,
+        "GRIS": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3253,7 +3225,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -5486,7 +5458,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851582/productos/vb9y8z8yhywruvfumot5.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851587/productos/aj3xuwokwlwso1jsd0cq.jpg"
       ],
-      "espera": true,
+      "max": 2,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6298,27 +6270,25 @@
         ]
       },
       "maxOpciones": {
-        "C": 1,
-        "E": 2,
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "E": 4,
+        "F": 2,
         "G": 2,
         "H": 2,
+        "I": 2,
         "J": 1,
         "K": 1,
         "L": 1,
         "M": 1,
+        "N": 1,
         "P": 1,
         "Q": 1,
         "R": 2,
         "S": 2
       },
-      "esperaOpciones": [
-        "A",
-        "B",
-        "D",
-        "F",
-        "I",
-        "N"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8351,6 +8321,12 @@
       "name": "Asistente de acelerador para motocicleta",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785089991/productos/fse2evmridpgqhg2h0oy.jpg",
       "cat": "Motos y Bicicletas"
+    },
+    {
+      "codigo": "N59Y",
+      "name": "Aspiradora recargable",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190107/productos/x9hjc0vrzjvtdefdxjaj.jpg",
+      "cat": "Electrodomésticos"
     },
     {
       "codigo": "FWQH",
