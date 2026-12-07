@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T17:57:40.999Z",
+  "generado": "2026-12-07T20:51:20.946Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1843,7 +1843,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 7,
+        "NEGRO": 8,
         "MARRÓN": 4
       },
       "envio": {
@@ -2804,7 +2804,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586657/productos/vvesz4o7tsdidmsqi8fw.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586662/productos/q8fcibjome7ebbxqi1ji.jpg"
       ],
-      "max": 6,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3073,8 +3073,8 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 6,
-        "GRIS": 5
+        "TRANSPARENTE": 5,
+        "GRIS": 4
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3255,30 +3255,6 @@
       },
       "envioGratis": true,
       "creado": 1796579758391
-    },
-    {
-      "id": "p_1796579847307",
-      "codigo": "ZY7F",
-      "name": "Globos de Santa Claus y Hombre de Nieve",
-      "cat": "Decoración y Fiestas",
-      "subcat": "",
-      "notes": "No son pequeños,miden más de 1 metro de alto",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579687/productos/lyyuea0w5myavhkcrh19.jpg",
-      "precioUSD": 9,
-      "precioCUP": 8820,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579689/productos/mosmkoyjtrm3zbegwtyx.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796579847307
     },
     {
       "id": "p_1793417160550",
@@ -4148,7 +4124,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454942/productos/sszwhvoh7r0vs4ohwmos.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454953/productos/qfddzcmakkuu5wkc30se.jpg"
       ],
-      "max": 1,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8743,6 +8719,12 @@
       "codigo": "DKCM",
       "name": "Globos de corazones",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785768148/productos/kodg4hg9zyx0ahbyoupu.jpg",
+      "cat": "Decoración y Fiestas"
+    },
+    {
+      "codigo": "ZY7F",
+      "name": "Globos de Santa Claus y Hombre de Nieve",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579687/productos/lyyuea0w5myavhkcrh19.jpg",
       "cat": "Decoración y Fiestas"
     },
     {
