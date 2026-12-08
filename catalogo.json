@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T04:10:43.636Z",
+  "generado": "2026-12-08T04:22:21.825Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2765,35 +2765,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1782259192464
-    },
-    {
-      "id": "p_1796586900790",
-      "codigo": "FBKP",
-      "name": "Desodorante de piedra de alumbre",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "El OLOEY Crystal es una presentación en barra de sal mineral cristalizada.\n\nSus principales características:\n- Ayuda a neutralizar el mal olor corporal.\n- No bloquea la transpiración natural.\n- No contiene perfumes añadidos.\n- Se utiliza humedeciendo ligeramente la piedra.\n- Es unisex.\n- Puede durar bastante tiempo con un uso adecuado, aproximadamente 8 meses",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
-      "precioUSD": 8,
-      "precioCUP": 7840,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586657/productos/vvesz4o7tsdidmsqi8fw.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586662/productos/q8fcibjome7ebbxqi1ji.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796586900790,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
     },
     {
       "id": "p_1789256890851",
@@ -8585,6 +8556,12 @@
       "cat": "Belleza y Cuidado"
     },
     {
+      "codigo": "FBKP",
+      "name": "Desodorante de piedra de alumbre",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
+      "cat": "Belleza y Cuidado"
+    },
+    {
       "codigo": "D5Q2",
       "name": "Espejo de flor giratorio",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788211960/productos/frgnqs3xs1uy6lzojds7.jpg",
@@ -9454,15 +9431,6 @@
         "t": "Me compré uno y me encantó, brinda mucha elegancia al vestuario tanto en pantalones como vestidos y tienen buena calidad...los recomiendoo!!!🥰",
         "f": "2026-12-03",
         "v": true
-      }
-    ],
-    "FBKP": [
-      {
-        "nombre": "Juan",
-        "e": 5,
-        "t": "Tengo problemas en la piel, siempre me han hecho daño los desodorantes , este ha sido una maravilla desde los primeros usos",
-        "f": "2026-12-06",
-        "v": false
       }
     ],
     "75SL": [
