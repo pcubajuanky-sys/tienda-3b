@@ -1,9 +1,9 @@
 {
-  "generado": "2026-11-20T18:45:24.092Z",
+  "generado": "2026-12-08T19:24:44.605Z",
   "vigenciaHoras": 48,
   "activo": true,
   "electripowerActivo": false,
-  "tasa": 950,
+  "tasa": 980,
   "whatsapp": "5358856820",
   "whatsappAltas": "5354978966",
   "marca": {
@@ -15,8 +15,8 @@
   },
   "esperaHoraCUP": 0,
   "recta": {
-    "porKmCUP": 792.8700000000002,
-    "baseCUP": 3705.0000000000005,
+    "porKmCUP": 817.9080000000002,
+    "baseCUP": 3822.0000000000005,
     "redondeoCUP": 50,
     "factorCompartido": 1.25
   },
@@ -225,77 +225,97 @@
     {
       "code": "RFWV6",
       "nombre": "Rachel Martinez Alarcon"
+    },
+    {
+      "code": "KVKRN",
+      "nombre": "Elizabet"
+    },
+    {
+      "code": "5JZ7K",
+      "nombre": "anamary"
+    },
+    {
+      "code": "GKFQJ",
+      "nombre": "Lazara"
+    },
+    {
+      "code": "3C95G",
+      "nombre": "Dinolys"
+    },
+    {
+      "code": "M3N2Q",
+      "nombre": "Stephany Díaz Ramírez"
     }
   ],
   "comisionPorKmCUP": 20,
   "agenda": [
     {
-      "fecha": "2026-11-20",
+      "fecha": "2026-12-08",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-21",
+      "fecha": "2026-12-09",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-22",
+      "fecha": "2026-12-10",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-23",
+      "fecha": "2026-12-11",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-24",
+      "fecha": "2026-12-12",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-25",
+      "fecha": "2026-12-13",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-26",
+      "fecha": "2026-12-14",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-15",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-16",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-17",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-18",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-01",
+      "fecha": "2026-12-19",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-20",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-21",
       "manana": false,
       "tarde": false
     }
@@ -305,70 +325,70 @@
       "id": "acuario",
       "nombre": "Acuario Nacional",
       "km": 29,
-      "idaCUP": 26700,
+      "idaCUP": 27550,
       "idaUSD": 28.1,
-      "idaVueltaCUP": 26700,
+      "idaVueltaCUP": 27550,
       "idaVueltaUSD": 28.1,
       "asientoCUP": {
-        "2": 16700,
-        "3": 11150,
-        "4": 8350
+        "2": 17250,
+        "3": 11500,
+        "4": 8650
       }
     },
     {
       "id": "capitolio",
       "nombre": "Capitolio Nacional",
       "km": 42,
-      "idaCUP": 37050,
+      "idaCUP": 38200,
       "idaUSD": 38.95,
-      "idaVueltaCUP": 37050,
+      "idaVueltaCUP": 38200,
       "idaVueltaUSD": 38.95,
       "asientoCUP": {
-        "2": 23150,
-        "3": 15450,
-        "4": 11600
+        "2": 23900,
+        "3": 15950,
+        "4": 11950
       }
     },
     {
       "id": "guira",
       "nombre": "Güira de Melena",
       "km": 11,
-      "idaCUP": 12450,
+      "idaCUP": 12850,
       "idaUSD": 13.08,
-      "idaVueltaCUP": 12450,
+      "idaVueltaCUP": 12850,
       "idaVueltaUSD": 13.08,
       "asientoCUP": {
-        "2": 7800,
-        "3": 5200,
-        "4": 3900
+        "2": 8050,
+        "3": 5350,
+        "4": 4050
       }
     },
     {
       "id": "calixto",
       "nombre": "Hospital Calixto García",
       "km": 34,
-      "idaCUP": 30700,
+      "idaCUP": 31650,
       "idaUSD": 32.28,
-      "idaVueltaCUP": 30700,
+      "idaVueltaCUP": 31650,
       "idaVueltaUSD": 32.28,
       "asientoCUP": {
-        "2": 19200,
-        "3": 12800,
-        "4": 9600
+        "2": 19800,
+        "3": 13200,
+        "4": 9900
       }
     },
     {
       "id": "terminal",
       "nombre": "Terminal de Ómnibus Nacionales",
       "km": 32,
-      "idaCUP": 29100,
+      "idaCUP": 30000,
       "idaUSD": 30.61,
-      "idaVueltaCUP": 29100,
+      "idaVueltaCUP": 30000,
       "idaVueltaUSD": 30.61,
       "asientoCUP": {
-        "2": 18200,
-        "3": 12150,
-        "4": 9100
+        "2": 18750,
+        "3": 12500,
+        "4": 9400
       }
     }
   ],
