@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T03:35:33.684Z",
+  "generado": "2026-12-08T04:00:55.832Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2083,10 +2083,10 @@
       "subcat": "",
       "notes": "Cesto de tela de alta calidad y Súper Gran Capacidad. Agarraderas metálicas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791728837/productos/la1c8t3m8fmm5pybllmq.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
+      "precioUSD": 6.65,
+      "precioCUP": 6517,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -2095,6 +2095,8 @@
       },
       "envioGratis": true,
       "creado": 1791729019839,
+      "precioNormalUSD": 7,
+      "precioNormalCUP": 6860,
       "estrellas": {
         "prom": 5,
         "n": 1
@@ -3219,7 +3221,7 @@
       "cat": "Decoración y Fiestas",
       "subcat": "",
       "notes": "No son pequeños,miden más de 1 metro de alto",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796581700/productos/a4plvv0mhurghu4cb7oh.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796702026/productos/gfjlapfusrbyau3uueda.jpg",
       "precioUSD": 3.5,
       "precioCUP": 3430,
       "moneda": "usd",
@@ -3438,7 +3440,7 @@
         ]
       },
       "maxOpciones": {
-        "DORADO": 4,
+        "DORADO": 3,
         "ROJO CON VIOLETA": 8
       },
       "envio": {
@@ -3601,10 +3603,10 @@
       "subcat": "",
       "notes": "Hamaca de uso personal con capacidad para adultos y niños",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
-      "precioUSD": 11.4,
-      "precioCUP": 11172,
+      "precioUSD": 12,
+      "precioCUP": 11760,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 1,
       "envio": {
@@ -3612,9 +3614,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785008058883,
-      "precioNormalUSD": 12,
-      "precioNormalCUP": 11760
+      "creado": 1785008058883
     },
     {
       "id": "p_1792886712538",
@@ -9494,8 +9494,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "BSLH",
-    "hasta": 1796702400000
+    "codigo": "GHDW",
+    "hasta": 1796788800000
   },
   "cupones": {
     "visibles": [],
