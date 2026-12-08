@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T05:03:23.036Z",
+  "generado": "2026-12-08T10:15:31.989Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1682,21 +1682,75 @@
       "creado": 1789229417669
     },
     {
+      "id": "p_1796707440008",
+      "codigo": "7BNK",
+      "name": "Blusas cortas elastizadas",
+      "cat": "Ropa de Mujer",
+      "subcat": "",
+      "notes": "Muy buena tela, súper elastizada. No requiere uso del ajustador ya que incluye esponjas. Ideal para el gim y para el uso diario en días cálidos",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796707119/productos/cqqb66umvytpdsx2ytrl.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796707126/productos/aaux3roctm7rnmjfb8uw.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / S",
+          "NEGRO / M",
+          "BLANCO / S",
+          "BLANCO / M",
+          "GRIS / S",
+          "GRIS / M",
+          "VERDE / S",
+          "VERDE / M",
+          "AMARILLO / S",
+          "AMARILLO / M"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / S": 2,
+        "NEGRO / M": 2,
+        "BLANCO / S": 2,
+        "BLANCO / M": 2,
+        "GRIS / S": 2,
+        "GRIS / M": 2,
+        "VERDE / S": 2,
+        "VERDE / M": 2,
+        "AMARILLO / S": 2,
+        "AMARILLO / M": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796707440008
+    },
+    {
       "id": "p_1794020176370",
       "codigo": "3G93",
       "name": "Blusas cortas sin costura",
       "cat": "Ropa de Mujer",
       "subcat": "",
       "notes": "Tela de poliéster super elastizada y sin costuras, incluye las esponjas que hacen función de ajustador. Tirantes tipo espagueti, más estético y cómodo ya que evita torceduras. La mejor combinación para cualquier outfit",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794019746/productos/m6lg3qmasviltasdaapr.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706984/productos/ckdqo7hwycwqoiftqja1.jpg",
       "precioUSD": 6,
       "precioCUP": 5880,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794019747/productos/l04o80fxlkksioou4hoz.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794019756/productos/cwb9be8hjpwf9lcccicw.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706998/productos/zmivywyjeqzfyavs5a89.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796707002/productos/bdsblkcrtfs13jtevx2w.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796707007/productos/pwqead4rrxsmp8scvwve.jpg"
       ],
       "variantes": {
         "ejes": [
@@ -1734,17 +1788,17 @@
       "cat": "Ropa de Mujer",
       "subcat": "",
       "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795056371/productos/hwq4crxazhlxjpfptsij.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796707065/productos/iq42htq3bafrazbgiu8x.jpg",
       "precioUSD": 8,
       "precioCUP": 7840,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795056374/productos/hzha0boi0kcfgmstxz4z.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795056386/productos/trf4h9l39g8yvmy7xs84.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795056395/productos/tadrpkhbokhoigvw8nph.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795056410/productos/yboj9szv96cxzcn9icrs.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795056410/productos/yboj9szv96cxzcn9icrs.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796707056/productos/vggdo6ylc8pauh2wxb2e.jpg"
       ],
       "variantes": {
         "ejes": [
@@ -6713,6 +6767,52 @@
       },
       "envioGratis": true,
       "creado": 1791837295509
+    },
+    {
+      "id": "p_1796706734153",
+      "codigo": "MPVZ",
+      "name": "Pulover de hombre \"New York\"",
+      "cat": "Pulóveres y Ropa de Hombre",
+      "subcat": "",
+      "notes": "Tela de alta calidad. Poliéster elastizado. La tela que se lava mil veces y continúa exactamente como nueva. La mejor adquisición para completar el outfit de cualquier ocasión",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706468/productos/frc9cfssdlczcf3tdyvh.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706469/productos/qbqlttgaqqnnxqlx0vcp.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706473/productos/wqa7jva3a2xgglynhwjl.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / S",
+          "NEGRO / M",
+          "NEGRO / L",
+          "GRIS / S",
+          "GRIS / M",
+          "GRIS / L"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / S": 1,
+        "NEGRO / M": 2,
+        "NEGRO / L": 1,
+        "GRIS / S": 1,
+        "GRIS / M": 2,
+        "GRIS / L": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796706734153
     },
     {
       "id": "p_1793997729489",
