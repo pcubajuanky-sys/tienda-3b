@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T20:35:56.389Z",
+  "generado": "2026-12-08T23:46:07.296Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1571,11 +1571,13 @@
         ]
       },
       "maxOpciones": {
-        "A": 1,
         "C": 2,
         "D": 1,
         "E": 2
       },
+      "esperaOpciones": [
+        "A"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1882,7 +1884,7 @@
       },
       "maxOpciones": {
         "NEGRO": 3,
-        "MARRÓN": 4
+        "MARRÓN": 3
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -5308,6 +5310,27 @@
       "creado": 1788728731980
     },
     {
+      "id": "p_1788633439812",
+      "codigo": "XEVD",
+      "name": "Papel tapiz ROCA NEGRA",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "Forros para pared Ideal para cubrir humedades, ayuda a insonorizar, repeler el calor, es lavable, y duradero, además de altamente estético La caja contiene 50 hojas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788633235/productos/exlsh5qdop0qcqi5mbgc.jpg",
+      "precioUSD": 35,
+      "precioCUP": 34300,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 4,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1788633439812
+    },
+    {
       "id": "p_1780620222381",
       "codigo": "L4P6",
       "name": "Paquete de 10 flores hawaianas",
@@ -6796,6 +6819,146 @@
       },
       "envioGratis": true,
       "creado": 1796706734153
+    },
+    {
+      "id": "p_1796765731190",
+      "codigo": "MEQW",
+      "name": "Pulover de hombre con líneas en hombros",
+      "cat": "Pulóveres y Ropa de Hombre",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765467/productos/oh3d2iefdrounhryduxl.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765470/productos/epcyidm1kbciigwdkjzx.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765478/productos/vocsxnbztmqn4hiktoj8.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / S",
+          "NEGRO / M",
+          "GRIS / S",
+          "GRIS / M",
+          "BEIGE / S",
+          "BEIGE / M",
+          "VERDE / S",
+          "VERDE / M",
+          "VERDE / L",
+          "ROJO / S",
+          "ROJO / M",
+          "ROJO / L",
+          "AZUL / S",
+          "AZUL / M",
+          "AZUL / L",
+          "AZUL MARINO / S",
+          "AZUL MARINO / M",
+          "AZUL MARINO / L"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / S": 1,
+        "NEGRO / M": 1,
+        "GRIS / S": 1,
+        "GRIS / M": 1,
+        "BEIGE / S": 1,
+        "BEIGE / M": 1,
+        "VERDE / S": 1,
+        "VERDE / M": 1,
+        "VERDE / L": 1,
+        "ROJO / S": 1,
+        "ROJO / M": 1,
+        "ROJO / L": 1,
+        "AZUL / S": 1,
+        "AZUL / M": 1,
+        "AZUL / L": 1,
+        "AZUL MARINO / S": 1,
+        "AZUL MARINO / M": 1,
+        "AZUL MARINO / L": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796765731190
+    },
+    {
+      "id": "p_1796765738344",
+      "codigo": "44M8",
+      "name": "Pulover de hombre con líneas en hombros",
+      "cat": "Pulóveres y Ropa de Hombre",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765467/productos/oh3d2iefdrounhryduxl.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765470/productos/epcyidm1kbciigwdkjzx.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765478/productos/vocsxnbztmqn4hiktoj8.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / S",
+          "NEGRO / M",
+          "GRIS / S",
+          "GRIS / M",
+          "BEIGE / S",
+          "BEIGE / M",
+          "VERDE / S",
+          "VERDE / M",
+          "VERDE / L",
+          "ROJO / S",
+          "ROJO / M",
+          "ROJO / L",
+          "AZUL / S",
+          "AZUL / M",
+          "AZUL / L",
+          "AZUL MARINO / S",
+          "AZUL MARINO / M",
+          "AZUL MARINO / L"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / S": 1,
+        "NEGRO / M": 1,
+        "GRIS / S": 1,
+        "GRIS / M": 1,
+        "BEIGE / S": 1,
+        "BEIGE / M": 1,
+        "VERDE / S": 1,
+        "VERDE / M": 1,
+        "VERDE / L": 1,
+        "ROJO / S": 1,
+        "ROJO / M": 1,
+        "ROJO / L": 1,
+        "AZUL / S": 1,
+        "AZUL / M": 1,
+        "AZUL / L": 1,
+        "AZUL MARINO / S": 1,
+        "AZUL MARINO / M": 1,
+        "AZUL MARINO / L": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796765738344
     },
     {
       "id": "p_1793997729489",
@@ -9109,12 +9272,6 @@
       "name": "Palangana electrica de hidromasaje",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788203234/productos/urf72rqigvjba5wdnii0.jpg",
       "cat": "Electrodomésticos"
-    },
-    {
-      "codigo": "XEVD",
-      "name": "Papel tapiz ROCA NEGRA Grande",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788633235/productos/exlsh5qdop0qcqi5mbgc.jpg",
-      "cat": "Decoración y Fiestas"
     },
     {
       "codigo": "XFT3",
