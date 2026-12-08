@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T15:10:45.651Z",
+  "generado": "2026-12-08T17:20:47.547Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1037,8 +1037,8 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / B": 7,
-        "BEIGE / B": 6
+        "NEGRO / B": 6,
+        "BEIGE / B": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -1873,7 +1873,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 4,
+        "NEGRO": 3,
         "MARRÓN": 4
       },
       "envio": {
@@ -2985,7 +2985,7 @@
         ]
       },
       "maxOpciones": {
-        "M": 2
+        "M": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -3079,7 +3079,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 4,
+        "TRANSPARENTE": 5,
         "GRIS": 3
       },
       "envio": {
@@ -3240,27 +3240,6 @@
       },
       "envioGratis": true,
       "creado": 1785006638149
-    },
-    {
-      "id": "p_1796579758391",
-      "codigo": "4CTF",
-      "name": "Globos de Santa Claus",
-      "cat": "Decoración y Fiestas",
-      "subcat": "",
-      "notes": "No son pequeños,miden más de 1 metro de alto",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796702026/productos/gfjlapfusrbyau3uueda.jpg",
-      "precioUSD": 3.5,
-      "precioCUP": 3430,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796579758391
     },
     {
       "id": "p_1793417160550",
@@ -5539,7 +5518,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851582/productos/vb9y8z8yhywruvfumot5.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851587/productos/aj3xuwokwlwso1jsd0cq.jpg"
       ],
-      "espera": true,
+      "max": 2,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6351,27 +6330,25 @@
         ]
       },
       "maxOpciones": {
-        "C": 1,
-        "E": 2,
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "E": 4,
+        "F": 2,
         "G": 2,
         "H": 2,
+        "I": 2,
         "J": 1,
         "K": 1,
         "L": 1,
         "M": 1,
+        "N": 1,
         "P": 1,
         "Q": 1,
         "R": 2,
         "S": 2
       },
-      "esperaOpciones": [
-        "A",
-        "B",
-        "D",
-        "F",
-        "I",
-        "N"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8837,6 +8814,12 @@
       "codigo": "DKCM",
       "name": "Globos de corazones",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785768148/productos/kodg4hg9zyx0ahbyoupu.jpg",
+      "cat": "Decoración y Fiestas"
+    },
+    {
+      "codigo": "4CTF",
+      "name": "Globos de Santa Claus",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796702026/productos/gfjlapfusrbyau3uueda.jpg",
       "cat": "Decoración y Fiestas"
     },
     {
