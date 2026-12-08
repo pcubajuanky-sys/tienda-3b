@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07T23:36:33.832Z",
+  "generado": "2026-12-08T00:20:00.233Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -271,9 +271,9 @@
     "taxiActivo": true,
     "encargosActivo": true,
     "cierre": {
-      "activo": false,
-      "titulo": "",
-      "texto": ""
+      "activo": true,
+      "titulo": "🛠️ Estamos en mantenimiento",
+      "texto": "traemos cositas nuevas"
     },
     "entregas": {
       "turnos": [
