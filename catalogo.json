@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T10:15:31.989Z",
+  "generado": "2026-12-08T12:15:44.552Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1413,7 +1413,7 @@
         "LIMÓN": 9,
         "VAINILLA": 7,
         "ALOE": 6,
-        "CEREZA": 8,
+        "CEREZA": 6,
         "CAFÉ": 8,
         "MENTA": 5
       },
@@ -1563,7 +1563,7 @@
         ]
       },
       "maxOpciones": {
-        "A": 2,
+        "A": 1,
         "C": 2,
         "D": 1,
         "E": 2
@@ -1595,7 +1595,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417991/productos/wymqjt2sqz2btv30ra4q.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417994/productos/q5gbcteoprucsrddsptr.jpg"
       ],
-      "max": 4,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2641,9 +2641,11 @@
         ]
       },
       "maxOpciones": {
-        "PLATEADO": 2,
         "DORADO": 1
       },
+      "esperaOpciones": [
+        "PLATEADO"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3020,9 +3022,7 @@
           "S"
         ]
       },
-      "maxOpciones": {
-        "M": 2
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3077,7 +3077,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 5,
+        "TRANSPARENTE": 4,
         "GRIS": 4
       },
       "envio": {
@@ -7620,9 +7620,11 @@
         "NEGRO / 38 39": 1,
         "MARRÓN / 36 37": 2,
         "MARRÓN / 38 39": 1,
-        "BLANCO / 36 37": 1,
         "BLANCO / 38 39": 2
       },
+      "esperaOpciones": [
+        "BLANCO / 36 37"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
