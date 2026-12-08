@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T17:20:47.547Z",
+  "generado": "2026-12-08T17:25:47.578Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1413,7 +1413,7 @@
         "LIMÓN": 9,
         "VAINILLA": 7,
         "ALOE": 6,
-        "CEREZA": 6,
+        "CEREZA": 7,
         "CAFÉ": 8,
         "MENTA": 5
       },
@@ -2643,11 +2643,9 @@
         ]
       },
       "maxOpciones": {
+        "PLATEADO": 1,
         "DORADO": 1
       },
-      "esperaOpciones": [
-        "PLATEADO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3024,7 +3022,9 @@
           "S"
         ]
       },
-      "espera": true,
+      "maxOpciones": {
+        "M": 2
+      },
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
