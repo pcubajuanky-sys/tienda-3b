@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T17:25:47.578Z",
+  "generado": "2026-12-08T18:20:50.261Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2398,13 +2398,7 @@
           "NEGRO"
         ]
       },
-      "maxOpciones": {
-        "MARRÓN": 1
-      },
-      "esperaOpciones": [
-        "BEIGE",
-        "BLANCO"
-      ],
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7553,10 +7547,12 @@
       },
       "maxOpciones": {
         "MARRÓN / 38": 2,
-        "MARRÓN / 37": 1,
         "MARRÓN / 39": 2,
         "BLANCO / 38": 2
       },
+      "esperaOpciones": [
+        "MARRÓN / 37"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
