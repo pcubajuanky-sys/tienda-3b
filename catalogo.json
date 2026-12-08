@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T18:20:50.261Z",
+  "generado": "2026-12-08T19:24:27.223Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -139,6 +139,10 @@
     {
       "code": "3C95G",
       "nombre": "Dinolys"
+    },
+    {
+      "code": "M3N2Q",
+      "nombre": "Stephany Díaz Ramírez"
     }
   ],
   "categorias": [
