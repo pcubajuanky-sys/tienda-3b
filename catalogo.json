@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T04:30:42.369Z",
+  "generado": "2026-12-08T05:03:23.036Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3724,6 +3724,60 @@
       },
       "envioGratis": true,
       "creado": 1794018751239
+    },
+    {
+      "id": "p_1796706137375",
+      "codigo": "G38N",
+      "name": "JUEGO DE 12 UTENSILIOS DE COCINA",
+      "cat": "Hogar y Limpieza",
+      "subcat": "",
+      "notes": "Dale practicidad y estilo a tu cocina con este completo set de 12 piezas, ideal para preparar tus recetas favoritas con comodidad y facilidad.\n✨ Sus ventajas:\n🔥 Resistentes a altas temperaturas.\n🥘 Cabezales antiadherentes, ideales para cuidar tus ollas y sartenes.\n🌳 Mangos de apariencia madera, cómodos y elegantes.\n💧 Fáciles de limpiar\n🧑‍🍳 Incluye espátulas, cucharones, cuchara para pasta, brocha, pinzas, batidor y recipiente organizador.\nPerfectos para mezclar, batir, voltear, servir y cocinar todo tipo de alimentos.\n🎁 Ideales para principiantes, amantes de la cocina y como regalo para cualquier ocasión.\n❤️ ¡12 piezas esenciales para cocinar con comodidad, organización y estilo!",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705914/productos/stfi122uig7cvuatlbog.jpg",
+      "precioUSD": 20,
+      "precioCUP": 19600,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705918/productos/gibr06vqgzuc3iqt8kks.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705921/productos/t9vvrhxpjcgkxhfombsa.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705925/productos/d3pqslavdlqyboitzchh.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705929/productos/dy2yyys7wcc5n74jjpsq.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796706137375
+    },
+    {
+      "id": "p_1796705511116",
+      "codigo": "6HXA",
+      "name": "JUEGO DE 44 UTENSILIOS DE COCINA",
+      "cat": "Hogar y Limpieza",
+      "subcat": "",
+      "notes": "Equipa tu cocina con este completo set\n✨ Sus ventajas:\n\n🔥 Resistentes a altas temperaturas.\n🥘 Cabezales diseñados para cuidar las superficies antiadherentes de tus ollas y sartenes.\n💧 Fáciles de limpiar\n🌳 Mangos de elegante apariencia madera.\n🧑‍🍳 Gran variedad de utensilios para mezclar, batir, cocinar, servir, medir y preparar tus recetas favoritas.\n\nIncluye espátulas, cucharones, pinzas, batidor, tijeras, tazas y cucharas medidoras, rallador y mucho más...\n\n🎁 Ideal para principiantes, amantes de la cocina y como regalo para cualquier ocasión.\n\n❤️ ¡44 piezas para cocinar con comodidad, estilo y creatividad!",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705283/productos/affhyd1llsyud29kaabx.jpg",
+      "precioUSD": 38,
+      "precioCUP": 37240,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705287/productos/ndfqwudcplgjfo6hgsy4.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705293/productos/ayios0edf95adwa7mwtk.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705299/productos/dziowmgxsgdab2yrnu4o.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796705303/productos/zg1ayqyo1jr2o2ztkgki.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796705511116
     },
     {
       "id": "p_1793502722172",
