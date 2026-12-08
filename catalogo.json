@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T03:30:33.754Z",
+  "generado": "2026-12-08T03:33:11.387Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -271,9 +271,9 @@
     "taxiActivo": true,
     "encargosActivo": true,
     "cierre": {
-      "activo": true,
-      "titulo": "🛠️ Estamos en mantenimiento",
-      "texto": "traemos cositas nuevas"
+      "activo": false,
+      "titulo": "",
+      "texto": ""
     },
     "entregas": {
       "turnos": [
@@ -1554,10 +1554,12 @@
         ],
         "opciones": [
           "A",
-          "B",
           "C",
           "D",
           "E"
+        ],
+        "agotadas": [
+          "B"
         ]
       },
       "maxOpciones": {
@@ -1566,9 +1568,6 @@
         "D": 1,
         "E": 2
       },
-      "esperaOpciones": [
-        "B"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2335,10 +2334,12 @@
           "Color"
         ],
         "opciones": [
-          "NEGRO",
           "MARRÓN",
           "BEIGE",
           "BLANCO"
+        ],
+        "agotadas": [
+          "NEGRO"
         ]
       },
       "maxOpciones": {
@@ -2346,9 +2347,6 @@
         "BEIGE": 1,
         "BLANCO": 1
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6934,11 +6932,13 @@
         ],
         "opciones": [
           "NEGRO / S",
-          "NEGRO / M",
           "NEGRO / L",
           "BLANCO / S",
           "BLANCO / M",
           "BLANCO / L"
+        ],
+        "agotadas": [
+          "NEGRO / M"
         ]
       },
       "maxOpciones": {
@@ -6948,9 +6948,6 @@
         "BLANCO / M": 2,
         "BLANCO / L": 2
       },
-      "esperaOpciones": [
-        "NEGRO / M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7082,22 +7079,19 @@
           "Colores"
         ],
         "opciones": [
-          "ROJO",
-          "CELESTE"
+          "ROJO"
         ],
         "agotadas": [
           "NEGRO",
           "BLANCO",
           "ROSA",
-          "AZUL"
+          "AZUL",
+          "CELESTE"
         ]
       },
       "maxOpciones": {
         "ROJO": 1
       },
-      "esperaOpciones": [
-        "CELESTE"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7457,7 +7451,7 @@
         "MARRÓN / 38": 2,
         "MARRÓN / 37": 1,
         "MARRÓN / 39": 2,
-        "BLANCO / 38": 1
+        "BLANCO / 38": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
