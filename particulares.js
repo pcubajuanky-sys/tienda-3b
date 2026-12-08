@@ -1,0 +1,323 @@
+(() => {
+  'use strict';
+
+  const MAX_FOTOS_DEFECTO = 4;
+  const MAX_FOTO_BYTES = 2 * 1024 * 1024;
+  const TIPOS = ['image/png', 'image/jpeg', 'image/webp'];
+  const $ = (id) => document.getElementById(id);
+
+  const estado = {
+    config: { categorias: [], turnstileSiteKey: '', maxFotos: MAX_FOTOS_DEFECTO },
+    fotos: [],
+    captcha: '',
+    widget: null,
+  };
+
+  function limpiarMensajes() {
+    $('errores').textContent = '';
+    $('resultado').textContent = '';
+  }
+
+  function mostrarError(texto) {
+    $('errores').textContent = texto;
+  }
+
+  function contarDescripcion() {
+    $('cuenta-descripcion').textContent = String($('descripcion').value.length);
+  }
+
+  function leerArchivo(archivo) {
+    return new Promise((resolve, reject) => {
+      const lector = new FileReader();
+      lector.onload = () => resolve(lector.result);
+      lector.onerror = () => reject(new Error('No pude leer la foto.'));
+      lector.readAsDataURL(archivo);
+    });
+  }
+
+  function cargarImagen(dataUrl) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => reject(new Error('La foto no se pudo abrir.'));
+      img.src = dataUrl;
+    });
+  }
+
+  // Achica y comprime en el navegador. El API recibe data URLs pequeñas; nunca
+  // se sube el original de 5 MB a la función (Vercel tiene tope de cuerpo).
+  async function prepararFoto(archivo) {
+    if (!TIPOS.includes(archivo.type)) throw new Error('Solo se aceptan PNG, JPG o WEBP.');
+    if (archivo.size > 8 * 1024 * 1024) throw new Error('La foto original es demasiado grande (máximo 8 MB).');
+
+    const original = await leerArchivo(archivo);
+    try {
+      const img = await cargarImagen(original);
+      let ancho = img.naturalWidth || img.width;
+      let alto = img.naturalHeight || img.height;
+      const lado = 1600;
+      if (ancho > lado || alto > lado) {
+        const escala = lado / Math.max(ancho, alto);
+        ancho = Math.max(1, Math.round(ancho * escala));
+        alto = Math.max(1, Math.round(alto * escala));
+      }
+      const canvas = document.createElement('canvas');
+      canvas.width = ancho;
+      canvas.height = alto;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) throw new Error('sin canvas');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, ancho, alto);
+      ctx.drawImage(img, 0, 0, ancho, alto);
+
+      let calidad = 0.82;
+      let salida = canvas.toDataURL('image/jpeg', calidad);
+      let intentos = 0;
+      while (salida.length * 0.75 > 1.8 * 1024 * 1024 && intentos < 4) {
+        calidad = Math.max(0.45, calidad - 0.12);
+        salida = canvas.toDataURL('image/jpeg', calidad);
+        intentos += 1;
+      }
+      if (salida.length * 0.75 > MAX_FOTO_BYTES) throw new Error('La foto sigue pesando demasiado.');
+      return salida;
+    } catch (e) {
+      // Si el navegador no puede con el canvas, solo se acepta el original si
+      // ya cabe en el límite.
+      if (archivo.size <= MAX_FOTO_BYTES) return original;
+      throw new Error('No pude preparar la foto. Prueba con otra.');
+    }
+  }
+
+  function pintarFotos() {
+    const caja = $('vista-fotos');
+    caja.textContent = '';
+    estado.fotos.forEach((foto, indice) => {
+      const figura = document.createElement('figure');
+      figura.className = 'foto-item';
+
+      const img = document.createElement('img');
+      img.src = foto;
+      img.alt = `Foto ${indice + 1}`;
+
+      const quitar = document.createElement('button');
+      quitar.type = 'button';
+      quitar.className = 'foto-quitar';
+      quitar.textContent = '×';
+      quitar.setAttribute('aria-label', `Quitar foto ${indice + 1}`);
+      quitar.addEventListener('click', () => {
+        estado.fotos.splice(indice, 1);
+        pintarFotos();
+      });
+
+      figura.append(img, quitar);
+      caja.append(figura);
+    });
+  }
+
+  function telefonoValido(valor) {
+    const s = String(valor || '').trim();
+    if (!s || !/^[+()\d\s-]+$/.test(s)) return false;
+    const digitos = s.replace(/\D/g, '');
+    return digitos.length >= 7 && digitos.length <= 15;
+  }
+
+  function validarCliente(datos) {
+    if (datos.nombre.length < 3) return 'El nombre del artículo es demasiado corto.';
+    if (!Number.isFinite(datos.precio) || datos.precio < 1) return 'Pon un precio válido.';
+    if (!datos.cat) return 'Elige una categoría.';
+    if (!datos.estado) return 'Elige si es nuevo o usado.';
+    if (datos.zona.length < 2) return 'Escribe la zona.';
+    if (datos.direccion.length < 5) return 'Escribe la dirección de recogida.';
+    if (!telefonoValido(datos.telefono)) return 'El teléfono no es válido.';
+    if (datos.fotos.length < 1) return 'Pon al menos una foto.';
+    if (datos.fotos.length > maxFotos()) return `Máximo ${maxFotos()} fotos.`;
+    if (!datos.aceptaDeclaracion) return 'Tienes que marcar la declaración.';
+    if (datos.captchaRequerido && !datos.captcha) return 'Completa la verificación anti-robots.';
+    return '';
+  }
+
+  function maxFotos() {
+    const n = Number(estado.config.maxFotos);
+    return Number.isFinite(n) && n >= 1 && n <= 8 ? Math.floor(n) : MAX_FOTOS_DEFECTO;
+  }
+
+  function pintarCategorias() {
+    const sel = $('cat');
+    sel.textContent = '';
+    const vacia = document.createElement('option');
+    vacia.value = '';
+    vacia.textContent = 'Elige…';
+    sel.appendChild(vacia);
+    for (const cat of estado.config.categorias || []) {
+      if (!cat || !cat.id || !cat.nombre) continue;
+      const opcion = document.createElement('option');
+      opcion.value = cat.id;
+      opcion.textContent = `${cat.emoji || ''} ${cat.nombre}`.trim();
+      sel.appendChild(opcion);
+    }
+    if (!estado.config.categorias || !estado.config.categorias.length) {
+      const sin = document.createElement('option');
+      sin.value = '';
+      sin.textContent = 'Sin categorías configuradas';
+      sel.appendChild(sin);
+      mostrarError('No hay categorías configuradas. Avisa a 3B.');
+    }
+  }
+
+  function iniciarTurnstile() {
+    const clave = String(estado.config.turnstileSiteKey || '').trim();
+    if (!clave) {
+      $('captcha-aviso').hidden = false;
+      return;
+    }
+    const script = document.createElement('script');
+    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+    script.async = true;
+    script.defer = true;
+    script.onload = () => {
+      if (!window.turnstile) {
+        $('captcha-aviso').hidden = false;
+        return;
+      }
+      estado.widget = window.turnstile.render('#turnstile', {
+        sitekey: clave,
+        callback: (token) => { estado.captcha = String(token || ''); },
+        'expired-callback': () => { estado.captcha = ''; },
+        'error-callback': () => { estado.captcha = ''; },
+      });
+    };
+    script.onerror = () => { $('captcha-aviso').hidden = false; };
+    document.head.appendChild(script);
+  }
+
+  function cargarConfig() {
+    fetch('/vende-config.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((cfg) => {
+        if (cfg && typeof cfg === 'object') estado.config = { ...estado.config, ...cfg };
+        pintarCategorias();
+        iniciarTurnstile();
+        if (estado.config.activo === false) {
+          if ($('enviar')) $('enviar').disabled = true;
+          mostrarError('El marketplace está apagado. Vuelve pronto.');
+        }
+      })
+      .catch(() => {
+        pintarCategorias();
+        mostrarError('No pude cargar las categorías. Recarga la página.');
+      });
+  }
+
+  $('fotos').addEventListener('change', async (evento) => {
+    limpiarMensajes();
+    const elegidos = Array.from(evento.target.files || []);
+    evento.target.value = '';
+    if (!elegidos.length) return;
+
+    if (estado.fotos.length + elegidos.length > maxFotos()) {
+      mostrarError(`Máximo ${maxFotos()} fotos.`);
+      return;
+    }
+
+    for (const archivo of elegidos) {
+      try {
+        const preparada = await prepararFoto(archivo);
+        if (estado.fotos.length >= maxFotos()) {
+          mostrarError(`Máximo ${maxFotos()} fotos.`);
+          break;
+        }
+        estado.fotos.push(preparada);
+        const total = estado.fotos.reduce((suma, foto) => suma + foto.length, 0);
+        if (total > 3.2 * 1024 * 1024) {
+          estado.fotos.pop();
+          mostrarError('Las fotos suman demasiado. Quita una o usa fotos más pequeñas.');
+          break;
+        }
+      } catch (e) {
+        mostrarError(e.message || 'No pude preparar la foto.');
+        break;
+      }
+    }
+    pintarFotos();
+  });
+
+  $('descripcion').addEventListener('input', contarDescripcion);
+
+  $('formulario').addEventListener('submit', async (evento) => {
+    evento.preventDefault();
+    limpiarMensajes();
+
+    const datos = {
+      nombre: $('nombre').value.trim(),
+      precio: Number($('precio').value),
+      moneda: $('moneda').value,
+      cat: $('cat').value,
+      estado: $('estado').value,
+      zona: $('zona').value.trim(),
+      direccion: $('direccion').value.trim(),
+      telefono: $('telefono').value.trim(),
+      descripcion: $('descripcion').value.trim(),
+      fotos: estado.fotos.slice(),
+      aceptaDeclaracion: $('declaracion').checked,
+      captcha: estado.captcha,
+      captchaRequerido: !!String(estado.config.turnstileSiteKey || '').trim(),
+      website: $('website').value,
+    };
+
+    const fallo = validarCliente(datos);
+    if (fallo) return mostrarError(fallo);
+
+    const boton = $('enviar');
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+
+    try {
+      const respuesta = await fetch('/api/vende', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: datos.nombre,
+          precio: datos.precio,
+          moneda: datos.moneda,
+          cat: datos.cat,
+          estado: datos.estado,
+          zona: datos.zona,
+          direccion: datos.direccion,
+          telefono: datos.telefono,
+          descripcion: datos.descripcion,
+          fotos: datos.fotos,
+          aceptaDeclaracion: datos.aceptaDeclaracion,
+          captcha: datos.captcha,
+          website: datos.website,
+        }),
+      });
+
+      let cuerpo = {};
+      try { cuerpo = await respuesta.json(); } catch (_) { cuerpo = {}; }
+
+      if (!respuesta.ok) {
+        const lista = Array.isArray(cuerpo.errores) ? cuerpo.errores : [cuerpo.error || 'No se pudo enviar.'];
+        mostrarError(lista.join(' '));
+        return;
+      }
+
+      $('resultado').textContent = `${cuerpo.mensaje} Te avisaremos. Seguimiento: ${String(cuerpo.id).slice(0, 8)}`;
+      $('formulario').reset();
+      estado.fotos.length = 0;
+      estado.captcha = '';
+      pintarFotos();
+      contarDescripcion();
+      if (estado.widget && window.turnstile) {
+        try { window.turnstile.reset(estado.widget); } catch (_) { /* nada */ }
+      }
+    } catch (e) {
+      mostrarError('No pude conectar con 3B. Revisa tu conexión e inténtalo de nuevo.');
+    } finally {
+      boton.disabled = false;
+      boton.textContent = 'Publicar anuncio';
+    }
+  });
+
+  contarDescripcion();
+  cargarConfig();
+})();

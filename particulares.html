@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De particulares — Vende con 3B</title>
+  <link rel="stylesheet" href="/particulares-vitrina.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="contenedor topbar-in">
+      <a class="marca" href="/particulares" aria-label="De particulares, inicio">
+        <span class="marca-3b">3B</span>
+        <span class="marca-sub">De particulares</span>
+      </a>
+      <nav class="topnav" aria-label="Principal">
+        <a href="/">Tienda</a>
+        <a href="/vende">Vende lo tuyo</a>
+        <a href="/vende" class="btn-mini">Publicar</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="contenedor hero-in">
+      <div class="hero-texto">
+        <p class="sello">MARKETPLACE DE PARTICULARES</p>
+        <h1>Lo que la gente vende,<br><em>3B lo lleva.</em></h1>
+        <p class="hero-sub">Artículos de personas como tú. Recogemos en su casa y te los entregamos. Pagas cuando lo recibes.</p>
+        <div class="hero-acciones">
+          <a class="btn-principal" href="#anuncios">Ver anuncios</a>
+          <a class="btn-suave" href="/vende">Vender un artículo</a>
+        </div>
+      </div>
+      <div class="hero-sello" aria-hidden="true">
+        <div class="sello-circulo">3B</div>
+        <p>Recogida en casa<br>Entrega en la tuya</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="franja">
+    <div class="contenedor franja-in">
+      <span>🛵 Recogemos en casa del vendedor</span>
+      <span>📦 Entregamos en la tuya</span>
+      <span>💵 Pagas al recibir</span>
+      <span>🔒 El contacto del vendedor no se publica</span>
+    </div>
+  </div>
+
+  <main class="contenedor" id="anuncios">
+    <div class="cabecera-lista">
+      <div>
+        <h2>De particulares</h2>
+        <p id="cuenta">Cargando anuncios…</p>
+      </div>
+      <div class="buscador">
+        <label for="buscar" class="oculto">Buscar anuncios</label>
+        <input id="buscar" type="search" placeholder="Buscar por nombre, zona…" autocomplete="off">
+      </div>
+    </div>
+
+    <div id="chips" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <p id="vacio" class="vacio" hidden>No hay anuncios con ese filtro.</p>
+
+    <section class="como-funciona" aria-labelledby="como-titulo">
+      <h2 id="como-titulo">Así funciona</h2>
+      <div class="pasos">
+        <article>
+          <span>1</span>
+          <h3>Lo pides</h3>
+          <p>Eliges el artículo y nos dices dónde entregarlo.</p>
+        </article>
+        <article>
+          <span>2</span>
+          <h3>El vendedor confirma</h3>
+          <p>Le preguntamos si sigue disponible. Tiene 2 horas.</p>
+        </article>
+        <article>
+          <span>3</span>
+          <h3>3B lo recoge</h3>
+          <p>La mensajera va a casa del vendedor y lo revisa.</p>
+        </article>
+        <article>
+          <span>4</span>
+          <h3>Lo recibes</h3>
+          <p>Lo revisas delante de ella y pagas. Sin sorpresas.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>3B recoge en casa del vendedor y entrega al comprador. El pago se hace al recibir.</p>
+      <p><a href="/vende">Vende con 3B</a> · <a href="/">Volver a la tienda</a> · <a href="/particulares.json">JSON público</a></p>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-fondo" data-cerrar></div>
+    <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-nombre">
+      <button class="modal-cerrar" type="button" data-cerrar aria-label="Cerrar ficha">×</button>
+      <div class="modal-foto">
+        <img id="modal-img" alt="">
+      </div>
+      <div class="modal-info">
+        <p class="sello-articulo">De particular</p>
+        <h2 id="modal-nombre"></h2>
+        <p id="modal-precio" class="precio-grande"></p>
+        <p id="modal-meta" class="meta"></p>
+        <p id="modal-desc" class="desc"></p>
+        <div class="privacidad">🔒 El teléfono y la dirección del vendedor no se publican. Solo los ve la mensajera.</div>
+        <div class="modal-pasos">
+          <p><strong>Qué pasa si lo pides:</strong></p>
+          <ol>
+            <li>Eliges el artículo y nos dices dónde entregarlo.</li>
+            <li>Le preguntamos al vendedor si sigue disponible.</li>
+            <li>La mensajera lo recoge, lo revisas y pagas al recibir.</li>
+          </ol>
+        </div>
+        <button id="modal-pedir" class="btn-principal" type="button">Pedir con 3B</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="pedido" class="modal" hidden>
+    <div class="modal-fondo" data-cerrar-pedido></div>
+    <div class="modal-caja modal-caja-pedido" role="dialog" aria-modal="true" aria-labelledby="pedido-titulo">
+      <button class="modal-cerrar" type="button" data-cerrar-pedido aria-label="Cerrar pedido">×</button>
+      <h2 id="pedido-titulo">Pedir con 3B</h2>
+      <p id="pedido-resumen" class="pedido-resumen"></p>
+      <form id="pedido-form" novalidate>
+        <label for="p-nombre">Nombre</label>
+        <input id="p-nombre" type="text" required autocomplete="name" placeholder="Tu nombre">
+
+        <label for="p-tel">Teléfono (WhatsApp)</label>
+        <input id="p-tel" type="tel" required autocomplete="tel" placeholder="+53 5555 1234">
+
+        <label for="p-dir">Dirección de entrega</label>
+        <input id="p-dir" type="text" required placeholder="Calle, número, entre calles">
+
+        <label for="p-zona">Zona de entrega</label>
+        <select id="p-zona" required>
+          <option value="">Elige…</option>
+        </select>
+
+        <label for="p-horario">Horario para recibir</label>
+        <select id="p-horario" required>
+          <option value="">Elige…</option>
+          <option>En la mañana</option>
+          <option>En la tarde</option>
+          <option>Todo el día en casa</option>
+          <option>A cualquier hora</option>
+        </select>
+
+        <p id="p-error" class="error" role="alert"></p>
+        <button type="submit" class="btn-principal" id="p-enviar">Enviar pedido</button>
+        <p class="letra-fina">Te confirmamos por WhatsApp si el artículo sigue disponible.</p>
+      </form>
+      <div id="pedido-ok" class="pedido-ok" hidden>
+        <p class="ok-sello">✅ Pedido recibido</p>
+        <h3 id="ok-codigo">Te confirmamos por WhatsApp</h3>
+        <p>Estamos comprobando que el artículo siga disponible. Si lo está, la mensajera lo recoge y te lo lleva.</p>
+        <a class="btn-principal" href="/particulares">Seguir viendo</a>
+        <button type="button" class="btn-suave" data-cerrar-pedido style="margin-top:10px">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/particulares-vitrina.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+(() => {
+  'use strict';
+
+  const $ = (id) => document.getElementById(id);
+  const NUM = new Intl.NumberFormat('es-MX');
+  const USD = new Intl.NumberFormat('es-MX', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
+  const RE_FOTO = /^(\/fotos\/[A-Za-z0-9-]+\.(png|jpg|jpeg|webp|svg)|https:\/\/res\.cloudinary\.com\/[^\s]+)$/i;
+  const MAPA_ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+
+  const estado = {
+    items: [],
+    cat: 'Todas',
+    q: '',
+    actual: null,
+    tasa: 0,
+    zonas: [],
+    ref: '',
+    activo: false,
+  };
+
+  function esc(valor) {
+    return String(valor == null ? '' : valor).replace(/[&<>"']/g, (c) => MAPA_ESC[c]);
+  }
+
+  function capital(texto) {
+    const s = String(texto == null ? '' : texto);
+    return s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
+  }
+
+  function fotoDe(item) {
+    const foto = Array.isArray(item.fotos) ? item.fotos[0] : '';
+    return typeof foto === 'string' && RE_FOTO.test(foto) ? foto : '';
+  }
+
+  function precioHtml(item) {
+    const precio = Number(item.precio) || 0;
+    const tasa = Number(estado.tasa) > 0 ? Number(estado.tasa) : 0;
+    if (item.moneda === 'USD') {
+      return `<strong>$${USD.format(precio)} USD</strong>${tasa > 0 ? `<span>≈ ${NUM.format(Math.round(precio * tasa))} CUP</span>` : ''}`;
+    }
+    return `<strong>${NUM.format(precio)} CUP</strong>${tasa > 0 ? `<span>≈ $${USD.format(precio / tasa)} USD</span>` : ''}`;
+  }
+
+  function precioTexto(item) {
+    const precio = Number(item.precio) || 0;
+    const tasa = Number(estado.tasa) > 0 ? Number(estado.tasa) : 0;
+    if (item.moneda === 'USD') {
+      return `$${USD.format(precio)} USD${tasa > 0 ? ` (≈ ${NUM.format(Math.round(precio * tasa))} CUP)` : ''}`;
+    }
+    return `${NUM.format(precio)} CUP${tasa > 0 ? ` (≈ $${USD.format(precio / tasa)} USD)` : ''}`;
+  }
+
+  function hace(ts) {
+    const n = Number(ts);
+    if (!Number.isFinite(n) || n <= 0) return 'Recién publicado';
+    const min = Math.max(1, Math.floor((Date.now() - n) / 60000));
+    if (min < 60) return `Hace ${min} min`;
+    const horas = Math.floor(min / 60);
+    if (horas < 24) return `Hace ${horas} h`;
+    const dias = Math.floor(horas / 24);
+    return dias === 1 ? 'Ayer' : `Hace ${dias} días`;
+  }
+
+  function tarjeta(item) {
+    const foto = fotoDe(item);
+    const imagen = foto
+      ? `<img src="${esc(foto)}" alt="${esc(item.nombre)}" loading="lazy" decoding="async">`
+      : '<div class="sin-foto">Sin foto</div>';
+    return `<article class="anuncio" data-codigo="${esc(item.codigo)}" tabindex="0" role="button" aria-label="Ver ${esc(item.nombre)}">
+      <div class="anuncio-foto">
+        ${imagen}
+        <span class="sello-particular">De particular</span>
+      </div>
+      <div class="anuncio-cuerpo">
+        <h3>${esc(item.nombre)}</h3>
+        <p class="anuncio-precio">${precioHtml(item)}</p>
+        <p class="anuncio-meta">${esc(capital(item.estado))} · ${esc(item.zona)}</p>
+        <p class="anuncio-desc">${esc(item.descripcion || '')}</p>
+        <p class="anuncio-hace">${esc(hace(item.creado || item.publicado))}</p>
+      </div>
+    </article>`;
+  }
+
+  function filtrados() {
+    const q = estado.q.trim().toLowerCase();
+    return estado.items.filter((item) => {
+      if (estado.cat !== 'Todas' && item.cat !== estado.cat) return false;
+      if (!q) return true;
+      return [item.nombre, item.descripcion, item.zona, item.cat]
+        .join(' ')
+        .toLowerCase()
+        .includes(q);
+    });
+  }
+
+  function render() {
+    if (!estado.activo) {
+      $('cuenta').textContent = 'Marketplace apagado';
+      $('grid').innerHTML = '';
+      $('grid').hidden = true;
+      $('vacio').hidden = false;
+      $('vacio').textContent = 'Vuelve pronto: 3B está preparando «De particulares».';
+      return;
+    }
+    const lista = filtrados();
+    $('cuenta').textContent = lista.length === 1 ? '1 anuncio' : `${lista.length} anuncios`;
+    $('vacio').textContent = 'No hay anuncios con ese filtro.';
+    $('grid').innerHTML = lista.map(tarjeta).join('');
+    $('grid').hidden = lista.length === 0;
+    $('vacio').hidden = lista.length > 0;
+  }
+
+  function renderChips() {
+    if (!estado.activo) {
+      $('chips').innerHTML = '';
+      return;
+    }
+    const cuenta = new Map();
+    for (const item of estado.items) {
+      cuenta.set(item.cat, (cuenta.get(item.cat) || 0) + 1);
+    }
+    const categorias = ['Todas', ...Array.from(cuenta.keys()).sort((a, b) => a.localeCompare(b, 'es'))];
+    if (!categorias.includes(estado.cat)) estado.cat = 'Todas';
+    $('chips').innerHTML = categorias.map((cat) => {
+      const n = cat === 'Todas' ? estado.items.length : (cuenta.get(cat) || 0);
+      return `<button type="button" class="chip${cat === estado.cat ? ' activo' : ''}" data-cat="${esc(cat)}">${esc(cat)} <span>${n}</span></button>`;
+    }).join('');
+  }
+
+  function pintarZonas() {
+    const sel = $('p-zona');
+    if (!sel) return;
+    sel.textContent = '';
+    const vacia = document.createElement('option');
+    vacia.value = '';
+    vacia.textContent = estado.zonas.length ? 'Elige…' : 'Zona a confirmar';
+    sel.appendChild(vacia);
+    for (const z of estado.zonas) {
+      if (!z || !z.nombre) continue;
+      const tarifa = Number(z.tarifaCUP != null ? z.tarifaCUP : z.precioCUP) || 0;
+      const o = document.createElement('option');
+      o.value = String(z.nombre);
+      o.textContent = tarifa > 0
+        ? `${z.nombre} — envío ${NUM.format(tarifa)} CUP`
+        : `${z.nombre} — envío a confirmar`;
+      o.dataset.tarifa = String(tarifa);
+      sel.appendChild(o);
+    }
+  }
+
+  function porCodigo(codigo) {
+    return estado.items.find((item) => item && item.codigo === codigo) || null;
+  }
+
+  function actualizarScroll() {
+    document.body.classList.toggle('sin-scroll', !$('modal').hidden || !$('pedido').hidden);
+  }
+
+  function enfocarTarjeta(codigo) {
+    for (const tarjetaEl of document.querySelectorAll('.anuncio')) {
+      if (tarjetaEl.dataset.codigo === codigo) {
+        tarjetaEl.focus();
+        return;
+      }
+    }
+  }
+
+  function abrirDetalle(codigo) {
+    const item = porCodigo(codigo);
+    if (!item) return;
+    estado.actual = item;
+
+    const foto = fotoDe(item);
+    const img = $('modal-img');
+    if (foto) {
+      img.src = foto;
+      img.alt = item.nombre;
+      img.hidden = false;
+    } else {
+      img.removeAttribute('src');
+      img.alt = '';
+      img.hidden = true;
+    }
+
+    $('modal-nombre').textContent = item.nombre;
+    $('modal-precio').innerHTML = precioHtml(item);
+    $('modal-meta').textContent = `${capital(item.estado)} · ${item.zona} · ${item.cat}`;
+    $('modal-desc').textContent = item.descripcion || 'Sin descripción.';
+    $('modal').hidden = false;
+    actualizarScroll();
+    $('modal').querySelector('.modal-cerrar').focus();
+  }
+
+  function cerrarDetalle() {
+    $('modal').hidden = true;
+    actualizarScroll();
+    if (estado.actual) enfocarTarjeta(estado.actual.codigo);
+  }
+
+  function abrirPedido(codigo) {
+    const item = porCodigo(codigo);
+    if (!item) return;
+    estado.actual = item;
+    $('pedido-resumen').textContent = `Vas a pedir «${item.nombre}» por ${precioTexto(item)}.`;
+    $('pedido-form').hidden = false;
+    $('pedido-ok').hidden = true;
+    $('p-error').textContent = '';
+    $('pedido').hidden = false;
+    actualizarScroll();
+    $('p-nombre').focus();
+  }
+
+  function cerrarPedido() {
+    $('pedido').hidden = true;
+    $('pedido-form').reset();
+    $('pedido-form').hidden = false;
+    $('pedido-ok').hidden = true;
+    $('p-error').textContent = '';
+    actualizarScroll();
+  }
+
+  function telefonoValido(valor) {
+    const s = String(valor || '').trim();
+    if (!s || !/^[+()\d\s-]+$/.test(s)) return false;
+    const digitos = s.replace(/\D/g, '');
+    return digitos.length >= 7 && digitos.length <= 15;
+  }
+
+  function cargar() {
+    Promise.all([
+      fetch('/particulares.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
+      fetch('/catalogo.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
+    ])
+      .then(([datos, catalogo]) => {
+        if (!datos) {
+          $('cuenta').textContent = 'No pude cargar los anuncios.';
+          $('grid').hidden = true;
+          $('vacio').hidden = false;
+          $('vacio').textContent = 'Recarga la página en unos segundos.';
+          return;
+        }
+        estado.tasa = Number(catalogo && catalogo.tasa) || 0;
+        estado.zonas = Array.isArray(catalogo && catalogo.tienda && catalogo.tienda.zonasMensajeria)
+          ? catalogo.tienda.zonasMensajeria
+          : [];
+        estado.activo = datos.activo === true;
+        estado.items = estado.activo && Array.isArray(datos.items) ? datos.items : [];
+        renderChips();
+        render();
+        pintarZonas();
+
+        const params = new URLSearchParams(location.search);
+        estado.ref = String(params.get('ref') || '').trim().toUpperCase().slice(0, 12);
+        if (estado.activo && params.get('pedir') === '1' && estado.items[0]) {
+          abrirPedido(estado.items[0].codigo);
+        } else if (estado.activo && params.get('abrir') === '1' && estado.items[0]) {
+          abrirDetalle(estado.items[0].codigo);
+        }
+      })
+      .catch(() => {
+        $('cuenta').textContent = 'No pude cargar los anuncios.';
+      });
+  }
+
+  $('buscar').addEventListener('input', (evento) => {
+    estado.q = evento.target.value;
+    render();
+  });
+
+  $('chips').addEventListener('click', (evento) => {
+    const boton = evento.target.closest('.chip');
+    if (!boton) return;
+    estado.cat = boton.dataset.cat;
+    renderChips();
+    render();
+  });
+
+  $('grid').addEventListener('click', (evento) => {
+    const card = evento.target.closest('.anuncio');
+    if (card) abrirDetalle(card.dataset.codigo);
+  });
+
+  $('grid').addEventListener('keydown', (evento) => {
+    if (evento.key !== 'Enter' && evento.key !== ' ') return;
+    const card = evento.target.closest('.anuncio');
+    if (!card) return;
+    evento.preventDefault();
+    abrirDetalle(card.dataset.codigo);
+  });
+
+  for (const el of document.querySelectorAll('[data-cerrar]')) {
+    el.addEventListener('click', cerrarDetalle);
+  }
+  for (const el of document.querySelectorAll('[data-cerrar-pedido]')) {
+    el.addEventListener('click', cerrarPedido);
+  }
+
+  $('modal-pedir').addEventListener('click', () => {
+    if (estado.actual) abrirPedido(estado.actual.codigo);
+  });
+
+  document.addEventListener('keydown', (evento) => {
+    if (evento.key !== 'Escape') return;
+    if (!$('pedido').hidden) cerrarPedido();
+    else if (!$('modal').hidden) cerrarDetalle();
+  });
+
+  $('pedido-form').addEventListener('submit', async (evento) => {
+    evento.preventDefault();
+    const nombre = $('p-nombre').value.trim();
+    const telefono = $('p-tel').value.trim();
+    const direccion = $('p-dir').value.trim();
+    const zona = $('p-zona') ? $('p-zona').value.trim() : '';
+    const horario = $('p-horario').value;
+    const error = $('p-error');
+    error.textContent = '';
+
+    if (nombre.length < 2) {
+      error.textContent = 'Escribe tu nombre.';
+      $('p-nombre').focus();
+      return;
+    }
+    if (!telefonoValido(telefono)) {
+      error.textContent = 'El teléfono no es válido.';
+      $('p-tel').focus();
+      return;
+    }
+    if (direccion.length < 5) {
+      error.textContent = 'Escribe la dirección de entrega.';
+      $('p-dir').focus();
+      return;
+    }
+    if (!zona) {
+      error.textContent = 'Elige la zona de entrega.';
+      $('p-zona').focus();
+      return;
+    }
+    if (!horario) {
+      error.textContent = 'Elige un horario para recibir.';
+      $('p-horario').focus();
+      return;
+    }
+    if (!estado.actual) {
+      error.textContent = 'No hay un artículo seleccionado.';
+      return;
+    }
+
+    const item = estado.actual;
+    const boton = $('p-enviar');
+    const textoBoton = boton.textContent;
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    try {
+      const r = await fetch('/api/pedido-particular', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          codigo: item.codigo,
+          nombre,
+          telefono,
+          direccion,
+          zona,
+          horario,
+          nota: '',
+          ref: estado.ref,
+          website: '',
+        }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) {
+        error.textContent = (j.errores && j.errores[0]) || j.error || 'No pude registrar el pedido. Inténtalo de nuevo.';
+        return;
+      }
+      $('ok-codigo').textContent = `Pedido de «${item.nombre}» recibido`;
+      $('pedido-form').hidden = true;
+      $('pedido-ok').hidden = false;
+      actualizarScroll();
+    } catch (_) {
+      error.textContent = 'No pude conectar con la tienda. Revisa tu conexión.';
+    } finally {
+      boton.disabled = false;
+      boton.textContent = textoBoton;
+    }
+  });
+
+  cargar();
+})();

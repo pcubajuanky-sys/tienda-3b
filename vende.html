@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vende con 3B</title>
+  <meta name="description" content="Publica tu artículo y 3B lo recoge en tu casa y lo entrega al comprador.">
+  <link rel="stylesheet" href="/particulares.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="volver" href="/">← Volver a la tienda</a>
+      <p class="sello">VENDE CON 3B</p>
+      <h1>Vende con 3B</h1>
+      <p class="entrada">Tú pones el artículo, nosotros lo vendemos y lo llevamos.</p>
+      <p class="aviso">Tu teléfono y tu dirección <strong>no se publican</strong>. Solo los ve la mensajera cuando hay una venta.</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <form id="formulario" novalidate>
+      <fieldset>
+        <legend>Qué vendes</legend>
+
+        <label for="nombre">Nombre del artículo</label>
+        <input id="nombre" name="nombre" type="text" maxlength="60" required
+               placeholder="Ej.: Lámpara de mesa" autocomplete="off">
+        <p class="ayuda">Corto y claro. Sin teléfonos ni enlaces.</p>
+
+        <label for="descripcion">Descripción <span class="opcional">(opcional)</span></label>
+        <textarea id="descripcion" name="descripcion" maxlength="300" rows="3"
+                  placeholder="Estado, detalles, si funciona…"></textarea>
+        <p class="ayuda"><span id="cuenta-descripcion">0</span>/300</p>
+
+        <div class="dos">
+          <div>
+            <label for="cat">Categoría</label>
+            <select id="cat" name="cat" required>
+              <option value="">Cargando…</option>
+            </select>
+          </div>
+          <div>
+            <label for="estado">Estado</label>
+            <select id="estado" name="estado" required>
+              <option value="">Elige…</option>
+              <option value="nuevo">Nuevo</option>
+              <option value="usado">Usado</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Precio</legend>
+        <div class="dos">
+          <div>
+            <label for="precio">Precio</label>
+            <input id="precio" name="precio" type="number" min="1" step="0.01" required
+                   placeholder="1500" inputmode="decimal">
+          </div>
+          <div>
+            <label for="moneda">Moneda</label>
+            <select id="moneda" name="moneda" required>
+              <option value="CUP">CUP</option>
+              <option value="USD">USD</option>
+            </select>
+          </div>
+        </div>
+        <p class="ayuda">El comprador paga el precio más la entrega. A ti te llega el precio menos la comisión y la recogida.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Dónde se recoge</legend>
+        <label for="zona">Zona</label>
+        <input id="zona" name="zona" type="text" maxlength="40" required
+               placeholder="Ej.: Centro, Vedado…">
+
+        <label for="direccion">Dirección</label>
+        <input id="direccion" name="direccion" type="text" maxlength="120" required
+               placeholder="Calle, número, entre calles">
+        <p class="ayuda">Privada. Solo la ve la mensajera el día de la recogida.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contacto</legend>
+        <label for="telefono">Teléfono (WhatsApp)</label>
+        <input id="telefono" name="telefono" type="tel" required
+               placeholder="+53 5555 1234" autocomplete="tel">
+        <p class="ayuda">No se publica. Se usa para avisarte si alguien lo pide y para pagarte.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Fotos</legend>
+        <label for="fotos" class="boton-foto">Añadir fotos</label>
+        <input id="fotos" name="fotos" type="file" accept="image/png,image/jpeg,image/webp" multiple class="oculto">
+        <p class="ayuda">De 1 a 4 fotos. Se achican solas. PNG, JPG o WEBP.</p>
+        <div id="vista-fotos" class="vista-fotos" aria-live="polite"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Antes de enviar</legend>
+        <label class="casilla">
+          <input id="declaracion" type="checkbox" required>
+          <span>Declaro que el artículo es mío, que es lícito y que no está en la lista de prohibidos.</span>
+        </label>
+
+        <div id="turnstile-caja" class="turnstile-caja">
+          <div id="turnstile"></div>
+          <p id="captcha-aviso" class="ayuda" hidden>La verificación anti-robots no está configurada en este despliegue.</p>
+        </div>
+
+        <div class="oculto" aria-hidden="true">
+          <label for="website">No rellenar</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+      </fieldset>
+
+      <p id="errores" class="errores" role="alert"></p>
+      <p id="resultado" class="resultado" role="status"></p>
+
+      <button type="submit" id="enviar" class="boton-principal">Publicar anuncio</button>
+      <p class="letra-fina">Al enviar, el anuncio queda <strong>en revisión</strong>. Si todo está bien, se publica solo.</p>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>3B recoge en casa del vendedor y entrega al comprador. El pago se hace al recibir.</p>
+      <p><a href="/">Volver a la tienda</a> · <a href="/particulares">Ver anuncios de particulares</a></p>
+    </div>
+  </footer>
+
+  <script src="/particulares.js" defer></script>
+</body>
+</html>

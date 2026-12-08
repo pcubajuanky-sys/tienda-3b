@@ -1,0 +1,65 @@
+// test/vendeCableado.test.js — el alta web está cableada y sin preset unsigned.
+const test = require('node:test');
+const assert = require('node:assert');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const RAIZ = path.join(__dirname, '..');
+const vercel = fs.readFileSync(path.join(RAIZ, 'vercel.json'), 'utf8');
+const headers = fs.readFileSync(path.join(RAIZ, '_headers'), 'utf8');
+const redirects = fs.readFileSync(path.join(RAIZ, '_redirects'), 'utf8');
+const html = fs.readFileSync(path.join(RAIZ, 'vende.html'), 'utf8');
+const js = fs.readFileSync(path.join(RAIZ, 'particulares.js'), 'utf8');
+const api = fs.readFileSync(path.join(RAIZ, 'api', 'vende.js'), 'utf8');
+const config = JSON.parse(fs.readFileSync(path.join(RAIZ, 'vende-config.json'), 'utf8'));
+
+test('/vende abre el formulario, no la portada', () => {
+  assert.match(vercel, /"source": "\/vende", "destination": "\/vende\.html"/);
+  assert.match(redirects, /^\/vende\s+\/vende\.html\s+200/m);
+});
+
+test('api/vende.js incluye su configuración en el despliegue', () => {
+  assert.match(vercel, /"api\/vende\.js": \{ "includeFiles": "vende-config\.json" \}/);
+});
+
+test('la CSP permite Turnstile en Vercel y en Cloudflare', () => {
+  for (const texto of [vercel, headers]) {
+    assert.match(texto, /script-src[^"]*https:\/\/challenges\.cloudflare\.com/);
+    assert.match(texto, /frame-src https:\/\/challenges\.cloudflare\.com/);
+    assert.match(texto, /connect-src[^"]*https:\/\/challenges\.cloudflare\.com/);
+  }
+});
+
+test('el formulario carga sus archivos y el contenedor de Turnstile', () => {
+  assert.match(html, /<form id="formulario"/);
+  assert.match(html, /href="\/particulares\.css"/);
+  assert.match(html, /src="\/particulares\.js"/);
+  assert.match(html, /id="turnstile"/);
+  assert.match(html, /id="fotos"/);
+});
+
+test('el JS del formulario habla con el API y lee la configuración', () => {
+  assert.match(js, /fetch\('\/api\/vende'/);
+  assert.match(js, /fetch\('\/vende-config\.json'/);
+  assert.match(js, /prepararFoto/);
+  assert.match(js, /toDataURL\('image\/jpeg'/);
+});
+
+test('el API firma Cloudinary y no usa un preset unsigned', () => {
+  assert.match(api, /firmaCloudinary/);
+  assert.match(api, /createHash\('sha1'\)/);
+  assert.strictEqual(api.includes('CLOUDINARY_UPLOAD_PRESET'), false);
+  assert.strictEqual(api.includes('upload_preset'), false);
+});
+
+test('la configuración tiene las categorías y el máximo de fotos', () => {
+  assert.ok(Array.isArray(config.categorias));
+  assert.strictEqual(config.categorias.length, 9);
+  assert.strictEqual(config.maxFotos, 4);
+  assert.strictEqual(config.activo, false);
+});
+
+test('particulares.js compila (sin ejecutarlo)', () => {
+  assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares.js' }));
+});
