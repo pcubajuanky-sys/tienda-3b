@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T19:24:27.223Z",
+  "generado": "2026-12-08T20:25:29.902Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -143,6 +143,10 @@
     {
       "code": "M3N2Q",
       "nombre": "Stephany Díaz Ramírez"
+    },
+    {
+      "code": "R3W4C",
+      "nombre": "Eimy"
     }
   ],
   "categorias": [
