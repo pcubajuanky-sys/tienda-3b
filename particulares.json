@@ -1,7 +1,71 @@
 {
   "version": 1,
-  "generado": 1796786523467,
-  "activo": false,
-  "categorias": [],
+  "generado": 1796786994586,
+  "activo": true,
+  "categorias": [
+    {
+      "id": "hogar",
+      "nombre": "Hogar",
+      "emoji": "🏠",
+      "minCUP": 300,
+      "maxCUP": 500000
+    },
+    {
+      "id": "ropa",
+      "nombre": "Ropa",
+      "emoji": "👕",
+      "minCUP": 200,
+      "maxCUP": 200000
+    },
+    {
+      "id": "tecnologia",
+      "nombre": "Tecnología",
+      "emoji": "📱",
+      "minCUP": 500,
+      "maxCUP": 2000000
+    },
+    {
+      "id": "belleza",
+      "nombre": "Belleza",
+      "emoji": "💄",
+      "minCUP": 100,
+      "maxCUP": 100000
+    },
+    {
+      "id": "juguetes",
+      "nombre": "Juguetes",
+      "emoji": "🧸",
+      "minCUP": 100,
+      "maxCUP": 100000
+    },
+    {
+      "id": "deportes",
+      "nombre": "Deportes",
+      "emoji": "🚲",
+      "minCUP": 300,
+      "maxCUP": 500000
+    },
+    {
+      "id": "herramientas",
+      "nombre": "Herramientas",
+      "emoji": "🛠️",
+      "minCUP": 300,
+      "maxCUP": 500000
+    },
+    {
+      "id": "muebles",
+      "nombre": "Muebles",
+      "emoji": "🪑",
+      "minCUP": 500,
+      "maxCUP": 1000000
+    },
+    {
+      "id": "otros",
+      "nombre": "Otros",
+      "emoji": "📦",
+      "minCUP": 100,
+      "maxCUP": 1000000
+    }
+  ],
   "items": []
 }
