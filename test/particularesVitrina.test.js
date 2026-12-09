@@ -59,6 +59,27 @@ test('la portada de la tienda enlaza la vitrina', () => {
   assert.match(index, /href="\/vende"/);
 });
 
+test('la vitrina y los negocios muestran el logo y el acceso directo', () => {
+  assert.match(html, /class="marca-logo"/);
+  assert.match(html, /src="\/logo-3b\.png"/);
+  for (const nombre of ['index.html', 'taxi.html', 'electripower.html', 'delmar.html']) {
+    const pagina = fs.readFileSync(path.join(RAIZ, nombre), 'utf8');
+    assert.match(pagina, /particulares-acceso\.css/, nombre);
+    assert.match(pagina, /particulares-acceso\.js/, nombre);
+    assert.match(pagina, /class="banda-particulares"/, nombre);
+    assert.match(pagina, /href="\/particulares"/, nombre);
+    assert.match(pagina, /logo-3b\.png/, nombre);
+  }
+  assert.ok(fs.existsSync(path.join(RAIZ, 'particulares-acceso.css')));
+  assert.ok(fs.existsSync(path.join(RAIZ, 'particulares-acceso.js')));
+});
+
+test('el acceso conserva el ref del gestor', () => {
+  const acceso = fs.readFileSync(path.join(RAIZ, 'particulares-acceso.js'), 'utf8');
+  assert.match(acceso, /get\('ref'\)/);
+  assert.match(acceso, /\/particulares\?ref=/);
+});
+
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
 });

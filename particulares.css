@@ -1,13 +1,14 @@
 :root {
-  --tinta: #16231f;
-  --papel: #f6f2e8;
-  --tarjeta: #fffdf7;
-  --verde: #0f6b4f;
-  --verde-oscuro: #0a4a37;
-  --menta: #dcefe6;
-  --linea: #d9d2c1;
+  --tinta: #1a2a2c;
+  --papel: #f5f0e7;
+  --tarjeta: #fffdf8;
+  --verde: #0e7078;
+  --verde-oscuro: #0a444a;
+  --menta: #d9eef0;
+  --oro: #d4664c;
+  --linea: #d9cec0;
   --rojo: #a4262c;
-  --gris: #5d6a64;
+  --gris: #5d6b6a;
   --radio: 14px;
 }
 

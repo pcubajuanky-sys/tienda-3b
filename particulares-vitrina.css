@@ -1,18 +1,18 @@
 :root {
-  --tinta: #17231e;
-  --papel: #f7f3e9;
+  --tinta: #1a2a2c;
+  --papel: #f5f0e7;
   --tarjeta: #fffdf8;
-  --verde: #0f6b4f;
-  --verde-oscuro: #0a3f30;
-  --menta: #dfeee7;
-  --oro: #d9a441;
-  --oro-suave: #f3e3bd;
-  --linea: #ded5c2;
-  --gris: #5f6b64;
+  --verde: #0e7078;
+  --verde-oscuro: #0a444a;
+  --menta: #d9eef0;
+  --oro: #d4664c;
+  --oro-suave: #f7ddd4;
+  --linea: #d9cec0;
+  --gris: #5d6b6a;
   --rojo: #a4262c;
   --radio: 18px;
-  --sombra: 0 10px 30px rgba(23, 35, 30, 0.10);
-  --sombra-suave: 0 2px 10px rgba(23, 35, 30, 0.06);
+  --sombra: 0 10px 30px rgba(26, 42, 44, 0.10);
+  --sombra-suave: 0 2px 10px rgba(26, 42, 44, 0.06);
 }
 
 * { box-sizing: border-box; }
@@ -75,6 +75,16 @@ a { color: inherit; }
   font-weight: 900;
   letter-spacing: -0.05em;
   font-size: 1.05rem;
+}
+
+.marca-logo {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.75rem;
+  object-fit: contain;
+  background: #fff;
+  padding: 3px;
+  box-shadow: 0 0 0 2px var(--oro), var(--sombra-suave);
 }
 
 .marca-sub {
