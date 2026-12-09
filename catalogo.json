@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T17:59:22.120Z",
+  "generado": "2026-12-09T18:04:21.991Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7951,11 +7951,11 @@
       },
       "maxOpciones": {
         "NEGRO / M": 2,
-        "GRIS / M": 1,
         "AZUL MARINO / M": 2,
         "AZUL MARINO / L": 1
       },
       "esperaOpciones": [
+        "GRIS / M",
         "GRIS / L"
       ],
       "envio": {
