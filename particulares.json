@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1796787301535,
+  "generado": 1796843411529,
   "activo": true,
   "categorias": [
     {
@@ -67,5 +67,22 @@
       "maxCUP": 1000000
     }
   ],
-  "items": []
+  "items": [
+    {
+      "codigo": "CHM4",
+      "nombre": "Barquillos",
+      "precio": 500,
+      "moneda": "CUP",
+      "cat": "Otros",
+      "catId": "otros",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Tabaquitos",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1796843275/particulares/agvlrocbu3mtko1jc5dr.jpg"
+      ],
+      "creado": 1796843276465,
+      "publicado": 1796843406361
+    }
+  ]
 }
