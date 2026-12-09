@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T02:47:24.646Z",
+  "generado": "2026-12-09T03:07:27.006Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1348,7 +1348,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158607/productos/xmzbtsphl2dmkjq4eqov.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158621/productos/odejj2g7bmdpkyhn95f5.jpg"
       ],
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3083,7 +3083,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 5,
+        "TRANSPARENTE": 6,
         "GRIS": 3
       },
       "envio": {
@@ -6285,12 +6285,12 @@
           "B",
           "C",
           "E",
-          "F",
           "G",
           "H"
         ],
         "agotadas": [
-          "D"
+          "D",
+          "F"
         ]
       },
       "maxOpciones": {
@@ -6301,9 +6301,6 @@
         "G": 2,
         "H": 2
       },
-      "esperaOpciones": [
-        "F"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7770,11 +7767,9 @@
         "NEGRO / 38 39": 1,
         "MARRÓN / 36 37": 2,
         "MARRÓN / 38 39": 1,
+        "BLANCO / 36 37": 1,
         "BLANCO / 38 39": 2
       },
-      "esperaOpciones": [
-        "BLANCO / 36 37"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
