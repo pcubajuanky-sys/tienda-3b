@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T13:37:37.761Z",
+  "generado": "2026-12-09T14:49:21.241Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1575,12 +1575,12 @@
         ]
       },
       "maxOpciones": {
-        "C": 1,
-        "D": 1,
         "E": 2
       },
       "esperaOpciones": [
-        "A"
+        "A",
+        "C",
+        "D"
       ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -3758,7 +3758,7 @@
         ]
       },
       "maxOpciones": {
-        "BEIGE": 3,
+        "BEIGE": 2,
         "GRIS": 3
       },
       "envio": {
@@ -6810,12 +6810,14 @@
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "NEGRO / M": 2,
         "NEGRO / L": 1,
         "GRIS / S": 1,
-        "GRIS / M": 1,
         "GRIS / L": 2
       },
+      "esperaOpciones": [
+        "NEGRO / M",
+        "GRIS / M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7090,7 +7092,7 @@
       "maxOpciones": {
         "NEGRO CON ROJO / M": 1,
         "NEGRO CON ROJO / L": 1,
-        "NEGRO CON VERDE / M": 5,
+        "NEGRO CON VERDE / M": 4,
         "NEGRO CON VERDE / L": 2
       },
       "envio": {
@@ -7804,7 +7806,7 @@
         ]
       },
       "maxOpciones": {
-        "37": 2,
+        "37": 1,
         "38": 1,
         "39": 2
       },
@@ -7953,10 +7955,12 @@
       "maxOpciones": {
         "NEGRO / M": 2,
         "GRIS / M": 2,
-        "GRIS / L": 1,
         "AZUL MARINO / M": 2,
         "AZUL MARINO / L": 1
       },
+      "esperaOpciones": [
+        "GRIS / L"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8448,7 +8452,7 @@
       },
       "maxOpciones": {
         "S / MORADO": 1,
-        "M / VERDE": 3
+        "M / VERDE": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
