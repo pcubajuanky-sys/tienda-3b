@@ -6,16 +6,18 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const RAIZ = path.join(__dirname, '..');
-const html = fs.readFileSync(path.join(RAIZ, 'particulares.html'), 'utf8');
+const html = fs.readFileSync(path.join(RAIZ, 'mercadito.html'), 'utf8');
 const js = fs.readFileSync(path.join(RAIZ, 'particulares-vitrina.js'), 'utf8');
 const css = fs.readFileSync(path.join(RAIZ, 'particulares-vitrina.css'), 'utf8');
 const index = fs.readFileSync(path.join(RAIZ, 'index.html'), 'utf8');
 const vercel = fs.readFileSync(path.join(RAIZ, 'vercel.json'), 'utf8');
 const redirects = fs.readFileSync(path.join(RAIZ, '_redirects'), 'utf8');
 
-test('/particulares abre la vitrina', () => {
-  assert.match(vercel, /"source": "\/particulares", "destination": "\/particulares\.html"/);
-  assert.match(redirects, /^\/particulares\s+\/particulares\.html\s+200/m);
+test('/mercadito abre la vitrina y /particulares queda como atajo', () => {
+  assert.match(vercel, /"source": "\/mercadito", "destination": "\/mercadito\.html"/);
+  assert.match(vercel, /"source": "\/particulares", "destination": "\/mercadito\.html"/);
+  assert.match(redirects, /^\/mercadito\s+\/mercadito\.html\s+200/m);
+  assert.match(redirects, /^\/particulares\s+\/mercadito\.html\s+200/m);
 });
 
 test('la vitrina carga sus archivos y no el CSS del formulario', () => {
@@ -54,30 +56,21 @@ test('el HTML no dice que sea un spike ni un pedido de prueba', () => {
   assert.strictEqual(html.includes('no se crea ningún pedido'), false);
 });
 
-test('la portada de la tienda enlaza la vitrina', () => {
-  assert.match(index, /href="\/particulares"/);
+test('la portada de la tienda enlaza 3B Mercadito junto a Taxi', () => {
+  assert.match(index, /href="\/mercadito"/);
+  assert.match(index, /logo-mercadito\.png/);
+  assert.match(index, /mundo-mercadito/);
   assert.match(index, /href="\/vende"/);
+  assert.strictEqual(index.includes('particulares-acceso'), false);
+  assert.strictEqual(fs.existsSync(path.join(RAIZ, 'particulares-acceso.css')), false);
+  assert.strictEqual(fs.existsSync(path.join(RAIZ, 'particulares-acceso.js')), false);
 });
 
-test('la vitrina y los negocios muestran el logo y el acceso directo', () => {
+test('la vitrina usa el logo de 3B Mercadito', () => {
   assert.match(html, /class="marca-logo"/);
-  assert.match(html, /src="\/logo-3b\.png"/);
-  for (const nombre of ['index.html', 'taxi.html', 'electripower.html', 'delmar.html']) {
-    const pagina = fs.readFileSync(path.join(RAIZ, nombre), 'utf8');
-    assert.match(pagina, /particulares-acceso\.css/, nombre);
-    assert.match(pagina, /particulares-acceso\.js/, nombre);
-    assert.match(pagina, /class="banda-particulares"/, nombre);
-    assert.match(pagina, /href="\/particulares"/, nombre);
-    assert.match(pagina, /logo-3b\.png/, nombre);
-  }
-  assert.ok(fs.existsSync(path.join(RAIZ, 'particulares-acceso.css')));
-  assert.ok(fs.existsSync(path.join(RAIZ, 'particulares-acceso.js')));
-});
-
-test('el acceso conserva el ref del gestor', () => {
-  const acceso = fs.readFileSync(path.join(RAIZ, 'particulares-acceso.js'), 'utf8');
-  assert.match(acceso, /get\('ref'\)/);
-  assert.match(acceso, /\/particulares\?ref=/);
+  assert.match(html, /src="\/logo-mercadito\.png"/);
+  assert.match(html, /3B Mercadito/);
+  assert.ok(fs.existsSync(path.join(RAIZ, 'logo-mercadito.png')));
 });
 
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {

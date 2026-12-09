@@ -2,7 +2,8 @@
 # Vercel lee vercel.json y NO lee este archivo; Cloudflare lee este y NO lee aquel.
 # Si se cambia una regla aqui o alla, hay que replicarla en el otro archivo.
 /vende  /vende.html  200
-/particulares  /particulares.html  200
+/mercadito  /mercadito.html  200
+/particulares  /mercadito.html  200
 /taxi  /taxi.html  200
 # La ruta /p/<codigo> NO tiene gemelo aqui: la sirve una funcion de Vercel
 # (api/producto.js) que inyecta las etiquetas og: del producto. Cloudflare Pages

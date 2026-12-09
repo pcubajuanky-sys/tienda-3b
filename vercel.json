@@ -2,7 +2,8 @@
   "rewrites": [
     { "source": "/p/:codigo", "destination": "/api/producto?c=:codigo" },
     { "source": "/vende", "destination": "/vende.html" },
-    { "source": "/particulares", "destination": "/particulares.html" },
+    { "source": "/mercadito", "destination": "/mercadito.html" },
+    { "source": "/particulares", "destination": "/mercadito.html" },
     { "source": "/taxi", "destination": "/taxi.html" },
     { "source": "/electripower", "destination": "/electripower.html" },
     { "source": "/electricpower", "destination": "/electripower.html" },

@@ -72,7 +72,7 @@
     return `<article class="anuncio" data-codigo="${esc(item.codigo)}" tabindex="0" role="button" aria-label="Ver ${esc(item.nombre)}">
       <div class="anuncio-foto">
         ${imagen}
-        <span class="sello-particular">De particular</span>
+        <span class="sello-particular">3B Mercadito</span>
       </div>
       <div class="anuncio-cuerpo">
         <h3>${esc(item.nombre)}</h3>
@@ -102,7 +102,7 @@
       $('grid').innerHTML = '';
       $('grid').hidden = true;
       $('vacio').hidden = false;
-      $('vacio').textContent = 'Vuelve pronto: 3B está preparando «De particulares».';
+      $('vacio').textContent = 'Vuelve pronto: 3B está preparando «3B Mercadito».';
       return;
     }
     const lista = filtrados();

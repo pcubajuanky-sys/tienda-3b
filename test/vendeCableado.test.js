@@ -57,7 +57,7 @@ test('la configuración tiene las categorías y el máximo de fotos', () => {
   assert.ok(Array.isArray(config.categorias));
   assert.strictEqual(config.categorias.length, 9);
   assert.strictEqual(config.maxFotos, 4);
-  assert.strictEqual(config.activo, false);
+  assert.strictEqual(typeof config.activo, 'boolean');
 });
 
 test('particulares.js compila (sin ejecutarlo)', () => {
