@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T19:18:23.185Z",
+  "generado": "2026-12-09T20:09:34.797Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8160,7 +8160,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
