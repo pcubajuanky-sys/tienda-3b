@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T09:04:02.438Z",
+  "generado": "2026-12-09T13:37:37.761Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -147,6 +147,10 @@
     {
       "code": "R3W4C",
       "nombre": "Eimy"
+    },
+    {
+      "code": "VKB6W",
+      "nombre": "Heidy"
     }
   ],
   "categorias": [
@@ -6022,7 +6026,7 @@
         ]
       },
       "maxOpciones": {
-        "CHOCOLATE": 3,
+        "CHOCOLATE": 2,
         "CHOCOLATE CLARO": 1,
         "BEIGE": 2
       },
