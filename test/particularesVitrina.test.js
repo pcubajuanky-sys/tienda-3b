@@ -60,10 +60,14 @@ test('la portada de la tienda enlaza 3B Mercadito junto a Taxi', () => {
   assert.match(index, /href="\/mercadito"/);
   assert.match(index, /logo-mercadito\.png/);
   assert.match(index, /mundo-mercadito/);
+  assert.match(index, /mercadito-ref\.js/);
   assert.match(index, /href="\/vende"/);
   assert.strictEqual(index.includes('particulares-acceso'), false);
   assert.strictEqual(fs.existsSync(path.join(RAIZ, 'particulares-acceso.css')), false);
   assert.strictEqual(fs.existsSync(path.join(RAIZ, 'particulares-acceso.js')), false);
+  const ref = fs.readFileSync(path.join(RAIZ, 'mercadito-ref.js'), 'utf8');
+  assert.match(ref, /get\('ref'\)/);
+  assert.match(ref, /\/mercadito\?ref=/);
 });
 
 test('la vitrina usa el logo de 3B Mercadito', () => {
