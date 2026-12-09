@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T23:39:48.463Z",
+  "generado": "2026-12-09T23:49:48.362Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1564,22 +1564,19 @@
         ],
         "opciones": [
           "A",
-          "C",
           "D",
           "E"
         ],
         "agotadas": [
-          "B"
+          "B",
+          "C"
         ]
       },
       "maxOpciones": {
         "A": 1,
+        "D": 1,
         "E": 2
       },
-      "esperaOpciones": [
-        "C",
-        "D"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3077,19 +3074,16 @@
           "Color"
         ],
         "opciones": [
-          "TRANSPARENTE",
-          "GRIS"
+          "TRANSPARENTE"
         ],
         "agotadas": [
-          "NEGRO"
+          "NEGRO",
+          "GRIS"
         ]
       },
       "maxOpciones": {
         "TRANSPARENTE": 6
       },
-      "esperaOpciones": [
-        "GRIS"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6026,7 +6020,7 @@
         ]
       },
       "maxOpciones": {
-        "CHOCOLATE": 2,
+        "CHOCOLATE": 3,
         "CHOCOLATE CLARO": 1,
         "BEIGE": 2
       },
@@ -6802,8 +6796,10 @@
           "NEGRO / M",
           "NEGRO / L",
           "GRIS / S",
-          "GRIS / M",
           "GRIS / L"
+        ],
+        "agotadas": [
+          "GRIS / M"
         ]
       },
       "maxOpciones": {
@@ -6813,9 +6809,6 @@
         "GRIS / S": 1,
         "GRIS / L": 2
       },
-      "esperaOpciones": [
-        "GRIS / M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7947,9 +7940,11 @@
         "opciones": [
           "NEGRO / M",
           "GRIS / M",
-          "GRIS / L",
           "AZUL MARINO / M",
           "AZUL MARINO / L"
+        ],
+        "agotadas": [
+          "GRIS / L"
         ]
       },
       "maxOpciones": {
@@ -7958,9 +7953,6 @@
         "AZUL MARINO / M": 2,
         "AZUL MARINO / L": 1
       },
-      "esperaOpciones": [
-        "GRIS / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8149,26 +8141,6 @@
       },
       "envioGratis": true,
       "creado": 1789411311758
-    },
-    {
-      "id": "p_1786991410391",
-      "codigo": "YUTD",
-      "name": "Teflón",
-      "cat": "Ferretería y Seguridad",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786991339/productos/c2rea2w2ux9tn9zixgmg.jpg",
-      "precioUSD": 0.35,
-      "precioCUP": 343,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1786991410394
     },
     {
       "id": "p_1788537976001",
@@ -8452,7 +8424,7 @@
       },
       "maxOpciones": {
         "S / MORADO": 1,
-        "M / VERDE": 2
+        "M / VERDE": 3
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -9680,6 +9652,12 @@
       "name": "Tacitas 12 piezas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789411058/productos/xhdokldz5nbz707deyqs.jpg",
       "cat": "Cocina"
+    },
+    {
+      "codigo": "YUTD",
+      "name": "Teflón",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786991339/productos/c2rea2w2ux9tn9zixgmg.jpg",
+      "cat": "Ferretería y Seguridad"
     },
     {
       "codigo": "DW5D",
