@@ -1,18 +1,54 @@
 {
-  "activo": false,
+  "activo": true,
   "categorias": [
-    { "id": "hogar", "nombre": "Hogar", "emoji": "🏠" },
-    { "id": "ropa", "nombre": "Ropa", "emoji": "👕" },
-    { "id": "tecnologia", "nombre": "Tecnología", "emoji": "📱" },
-    { "id": "belleza", "nombre": "Belleza", "emoji": "💄" },
-    { "id": "juguetes", "nombre": "Juguetes", "emoji": "🧸" },
-    { "id": "deportes", "nombre": "Deportes", "emoji": "🚲" },
-    { "id": "herramientas", "nombre": "Herramientas", "emoji": "🛠️" },
-    { "id": "muebles", "nombre": "Muebles", "emoji": "🪑" },
-    { "id": "otros", "nombre": "Otros", "emoji": "📦" }
+    {
+      "id": "hogar",
+      "nombre": "Hogar",
+      "emoji": "🏠"
+    },
+    {
+      "id": "ropa",
+      "nombre": "Ropa",
+      "emoji": "👕"
+    },
+    {
+      "id": "tecnologia",
+      "nombre": "Tecnología",
+      "emoji": "📱"
+    },
+    {
+      "id": "belleza",
+      "nombre": "Belleza",
+      "emoji": "💄"
+    },
+    {
+      "id": "juguetes",
+      "nombre": "Juguetes",
+      "emoji": "🧸"
+    },
+    {
+      "id": "deportes",
+      "nombre": "Deportes",
+      "emoji": "🚲"
+    },
+    {
+      "id": "herramientas",
+      "nombre": "Herramientas",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "muebles",
+      "nombre": "Muebles",
+      "emoji": "🪑"
+    },
+    {
+      "id": "otros",
+      "nombre": "Otros",
+      "emoji": "📦"
+    }
   ],
+  "maxFotos": 4,
   "maxPorIP": 10,
   "maxPorHora": 20,
-  "maxFotos": 4,
-  "turnstileSiteKey": ""
+  "turnstileSiteKey": "0x4AAAAAAGmWob2VbgFo2Jrx"
 }
