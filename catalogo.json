@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T15:13:32.067Z",
+  "generado": "2026-12-10T15:38:30.098Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5635,26 +5635,6 @@
       "creado": 1787412191026
     },
     {
-      "id": "p_1785275574502",
-      "codigo": "NSWC",
-      "name": "Paquete de 6 pellizquitos coloridos",
-      "cat": "Cabello",
-      "subcat": "",
-      "notes": "Paquetes de 6 unidades",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785275511/productos/bf9mpc5kyrz2osodjuj8.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1785275574502
-    },
-    {
       "id": "p_1792876705630",
       "codigo": "FBH5",
       "name": "Paquete de 6 pellizquitos variados",
@@ -9318,6 +9298,12 @@
       "codigo": "SDLS",
       "name": "Paquete de 6 mariposas Cola de Sirena",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788131707/productos/fnawyhmwlm29vqrhlzg7.jpg",
+      "cat": "Cabello"
+    },
+    {
+      "codigo": "NSWC",
+      "name": "Paquete de 6 pellizquitos coloridos",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785275511/productos/bf9mpc5kyrz2osodjuj8.jpg",
       "cat": "Cabello"
     },
     {
