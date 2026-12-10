@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T15:11:28.016Z",
+  "generado": "2026-12-10T15:13:27.768Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -315,11 +315,11 @@
     }
   },
   "encargos": {
-    "modo": "abierto",
+    "modo": "pausado",
     "cartel": {
-      "tipo": "pronto",
-      "titulo": "🚀 Muy pronto",
-      "texto": "Muy pronto podrás pedirnos lo que quieras de Shein y Temu. ¡Mantente visitándonos!"
+      "tipo": "mantenimiento",
+      "titulo": "🛠️ Estamos en mantenimiento",
+      "texto": "Estamos mejorando los encargos de Shein y Temu. Volvemos muy pronto: ¡mantente visitándonos!"
     },
     "comisionServicioPct": 20,
     "anticipoPct": 10,
