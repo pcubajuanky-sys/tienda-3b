@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T22:54:35.960Z",
+  "generado": "2026-12-10T23:21:08.985Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -311,7 +311,8 @@
       "llenos": [
         "2026-12-10|t1",
         "2026-12-10|t2",
-        "2026-12-10|t3"
+        "2026-12-10|t3",
+        "2026-12-11|t1"
       ]
     }
   },
@@ -1211,7 +1212,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796943494/productos/qbwtvszg1nuyr2vcqvgr.jpg"
+      ],
+      "max": 2,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1978,6 +1982,18 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062793/productos/mw3ginqxcyvsiokvys2d.jpg"
       ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "PLATEADO",
+          "DORADO"
+        ]
+      },
+      "maxOpciones": {
+        "PLATEADO": 4
+      },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
