@@ -46,7 +46,6 @@ test('la vitrina manda el pedido al API y pide la zona', () => {
   assert.match(js, /zonasMensajeria/);
   assert.match(js, /estado\.ref/);
   assert.match(html, /id="p-zona"/);
-  assert.strictEqual(js.includes('api.whatsapp.com/send'), false);
   assert.strictEqual(html.includes('ok-enlace'), false);
 });
 

@@ -55,7 +55,7 @@ test('el API firma Cloudinary y no usa un preset unsigned', () => {
 
 test('la configuración tiene las categorías y el máximo de fotos', () => {
   assert.ok(Array.isArray(config.categorias));
-  assert.strictEqual(config.categorias.length, 9);
+  assert.strictEqual(config.categorias.length, 11);
   assert.strictEqual(config.maxFotos, 4);
   assert.strictEqual(typeof config.activo, 'boolean');
 });

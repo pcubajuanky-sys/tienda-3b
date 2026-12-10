@@ -229,6 +229,56 @@
     return digitos.length >= 7 && digitos.length <= 15;
   }
 
+  function configurarComunidad(datos, catalogo) {
+    const botonGestor = $('btn-gestor');
+    const botonGrupo = $('btn-grupo');
+    const botonAtencion = $('btn-atencion');
+    const tel = String(catalogo && catalogo.whatsapp || '').replace(/\D/g, '');
+
+    const enlaceWa = (texto) => (tel
+      ? `https://api.whatsapp.com/send?phone=${encodeURIComponent(tel)}&text=${encodeURIComponent(texto)}`
+      : '');
+
+    if (botonGestor) {
+      const url = enlaceWa('Hola, quiero ser gestor de 3B Mercadito.');
+      if (url) botonGestor.href = url;
+      else botonGestor.hidden = true;
+    }
+    if (botonAtencion) {
+      const url = enlaceWa('Hola, necesito atención al cliente de 3B Mercadito.');
+      if (url) botonAtencion.href = url;
+      else botonAtencion.hidden = true;
+    }
+
+    const grupo = String(datos && datos.grupoWhatsApp || '').trim();
+    if (botonGrupo) {
+      botonGrupo.addEventListener('click', (evento) => {
+        if (botonGrupo.classList.contains('deshabilitado')) evento.preventDefault();
+      });
+      if (/^https:\/\/(chat\.whatsapp\.com|wa\.me)\//i.test(grupo)) {
+        botonGrupo.href = grupo;
+        botonGrupo.classList.remove('deshabilitado');
+        botonGrupo.removeAttribute('aria-disabled');
+        botonGrupo.textContent = '💬 Unirme al grupo de WhatsApp';
+      } else {
+        botonGrupo.removeAttribute('href');
+        botonGrupo.classList.add('deshabilitado');
+        botonGrupo.setAttribute('aria-disabled', 'true');
+        botonGrupo.textContent = '💬 Grupo de WhatsApp: próximamente';
+        botonGrupo.title = 'El grupo se está creando; el enlace se activa desde el panel.';
+      }
+    }
+
+    const servicio = Number(datos && datos.comisionPct);
+    const gestor = Number(datos && datos.gestorPct);
+    if (Number.isFinite(servicio) && Number.isFinite(gestor)) {
+      const total = $('comision-total');
+      const detalle = $('comision-detalle');
+      if (total) total.textContent = `${servicio + gestor}%`;
+      if (detalle) detalle.textContent = `(${servicio}% de servicio 3B + ${gestor}% del gestor)`;
+    }
+  }
+
   function cargar() {
     Promise.all([
       fetch('/particulares.json', { cache: 'no-store' })
@@ -252,6 +302,7 @@
           : [];
         estado.activo = datos.activo === true;
         estado.items = estado.activo && Array.isArray(datos.items) ? datos.items : [];
+        configurarComunidad(datos, catalogo);
         renderChips();
         render();
         pintarZonas();
