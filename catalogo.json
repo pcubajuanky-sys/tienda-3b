@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T18:48:32.932Z",
+  "generado": "2026-12-10T18:58:32.974Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6770,18 +6770,17 @@
         ],
         "opciones": [
           "NEGRO / S",
-          "NEGRO / M",
           "NEGRO / L",
           "GRIS / S",
           "GRIS / L"
         ],
         "agotadas": [
+          "NEGRO / M",
           "GRIS / M"
         ]
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "NEGRO / M": 2,
         "NEGRO / L": 1,
         "GRIS / S": 1,
         "GRIS / L": 2
