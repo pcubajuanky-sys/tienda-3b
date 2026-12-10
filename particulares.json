@@ -1,7 +1,10 @@
 {
   "version": 1,
-  "generado": 1796849302961,
+  "generado": 1796864590795,
   "activo": true,
+  "grupoWhatsApp": "",
+  "comisionPct": 10,
+  "gestorPct": 5,
   "categorias": [
     {
       "id": "hogar",
@@ -58,6 +61,20 @@
       "emoji": "🪑",
       "minCUP": 500,
       "maxCUP": 1000000
+    },
+    {
+      "id": "comida-elaborada",
+      "nombre": "Comida elaborada",
+      "emoji": "🍲",
+      "minCUP": 100,
+      "maxCUP": 200000
+    },
+    {
+      "id": "comida-sin-elaborar",
+      "nombre": "Comida sin elaborar",
+      "emoji": "🥬",
+      "minCUP": 100,
+      "maxCUP": 200000
     },
     {
       "id": "otros",
