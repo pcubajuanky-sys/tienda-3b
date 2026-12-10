@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T18:43:33.644Z",
+  "generado": "2026-12-10T18:48:32.932Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7744,9 +7744,11 @@
         "NEGRO / 38 39": 1,
         "MARRÓN / 36 37": 2,
         "MARRÓN / 38 39": 1,
-        "BLANCO / 36 37": 1,
         "BLANCO / 38 39": 2
       },
+      "esperaOpciones": [
+        "BLANCO / 36 37"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
