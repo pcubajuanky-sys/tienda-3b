@@ -22,19 +22,18 @@
   </header>
 
   <section class="hero">
-    <div class="contenedor hero-in">
-      <div class="hero-texto">
-        <p class="sello">3B MERCADITO</p>
-        <h1>Lo que la gente vende,<br><em>3B lo lleva.</em></h1>
-        <p class="hero-sub">Artículos de personas como tú. Recogemos en su casa y te los entregamos. Pagas cuando lo recibes.</p>
-        <div class="hero-acciones">
-          <a class="btn-principal" href="#anuncios">Ver anuncios</a>
-          <a class="btn-suave" href="/vende">Vender un artículo</a>
-        </div>
+    <div class="contenedor hero-centro">
+      <p class="sello">3B MERCADITO</p>
+      <h1>Compra y vende<br><em>entre vecinos.</em></h1>
+      <p class="hero-sub">Artículos de personas como tú. Recogemos en su casa y te los entregamos. Pagas cuando lo recibes.</p>
+      <div class="buscador-hero">
+        <span aria-hidden="true">🔍</span>
+        <label for="buscar" class="oculto">Buscar anuncios</label>
+        <input id="buscar" type="search" placeholder="Buscar por nombre, zona…" autocomplete="off">
       </div>
-      <div class="hero-sello" aria-hidden="true">
-        <div class="sello-circulo">3B</div>
-        <p>Recogida en casa<br>Entrega en la tuya</p>
+      <div class="hero-acciones">
+        <a class="btn-principal" href="#anuncios">Ver anuncios</a>
+        <a class="btn-suave" href="/vende">Vender un artículo</a>
       </div>
     </div>
   </section>
@@ -48,33 +47,11 @@
     </div>
   </div>
 
-  <section class="contenedor comunidad" aria-label="Comunidad 3B Mercadito">
-    <a class="btn-comunidad" id="btn-gestor" href="#" target="_blank" rel="noopener">🤝 Quiero ser gestor</a>
-    <a class="btn-comunidad" id="btn-grupo" href="#" target="_blank" rel="noopener">💬 Grupo de WhatsApp: próximamente</a>
-    <a class="btn-comunidad" id="btn-atencion" href="#" target="_blank" rel="noopener">🎧 Atención al cliente</a>
-    <a class="btn-comunidad btn-volver-comunidad" href="/">← Volver a la tienda</a>
-  </section>
-
-  <section class="contenedor aviso-legal">
-    <strong>3B Mercadito no vende estos productos.</strong>
-    <p>3B es solo el medio por el que un particular vende y otro compra. El producto es del vendedor, no de 3B; nosotros coordinamos la recogida y la entrega. El pago se hace al recibir.</p>
-    <p><a href="/terminos.html">Leer términos y condiciones de 3B Mercadito</a></p>
-  </section>
-
-  <section class="contenedor vendedor-nota">
-    <p><strong>Si vendes en 3B Mercadito:</strong> recibes el precio menos el <b id="comision-total">15%</b> <span id="comision-detalle">(10% de servicio 3B + 5% del gestor)</span>, y menos la recogida si aplica. El comprador paga el precio más la entrega.</p>
-    <a class="btn-principal" href="/vende">Quiero vender</a>
-  </section>
-
   <main class="contenedor" id="anuncios">
     <div class="cabecera-lista">
       <div>
         <h2>3B Mercadito</h2>
         <p id="cuenta">Cargando anuncios…</p>
-      </div>
-      <div class="buscador">
-        <label for="buscar" class="oculto">Buscar anuncios</label>
-        <input id="buscar" type="search" placeholder="Buscar por nombre, zona…" autocomplete="off">
       </div>
     </div>
 
@@ -109,6 +86,28 @@
       </div>
     </section>
   </main>
+
+  <section class="contenedor comunidad-final" aria-labelledby="comunidad-titulo">
+    <div class="comunidad-cab">
+      <p class="sello">COMUNIDAD</p>
+      <h2 id="comunidad-titulo">Haz parte de 3B Mercadito</h2>
+      <p>Vende, invita o resuelve una duda. Todo se coordina por WhatsApp.</p>
+    </div>
+    <div class="acciones-finales">
+      <a class="btn-principal" href="/vende">Vender un artículo</a>
+      <a class="btn-comunidad" id="btn-gestor" href="#" target="_blank" rel="noopener">🤝 Quiero ser gestor</a>
+      <a class="btn-comunidad" id="btn-grupo" href="#" target="_blank" rel="noopener">💬 Unirme al grupo</a>
+      <a class="btn-comunidad" id="btn-atencion" href="#" target="_blank" rel="noopener">🎧 Atención al cliente</a>
+      <a class="btn-comunidad btn-volver-final" href="/">← Volver a la tienda</a>
+    </div>
+
+    <div class="nota-legal">
+      <strong>3B Mercadito no vende estos productos.</strong>
+      <p>3B es solo el medio por el que un particular vende y otro compra. El producto es del vendedor, no de 3B; nosotros coordinamos la recogida y la entrega. El pago se hace al recibir.</p>
+      <p><strong>Si vendes:</strong> recibes el precio menos el <b id="comision-total">15%</b> <span id="comision-detalle">(10% de servicio 3B + 5% del gestor)</span>, y menos la recogida si aplica.</p>
+      <p><a href="/terminos.html">Leer términos y condiciones de 3B Mercadito</a></p>
+    </div>
+  </section>
 
   <footer class="pie">
     <div class="contenedor">

@@ -285,6 +285,58 @@ a { color: inherit; }
   margin-top: 1.4rem;
 }
 
+.hero-centro {
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-centro .hero-sub {
+  margin: 0.9rem auto 0;
+}
+
+.hero-centro .hero-acciones {
+  justify-content: center;
+}
+
+.buscador-hero {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 680px;
+  margin: 1.2rem auto 0;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--tinta);
+  box-shadow: 0 5px 0 rgba(6, 47, 51, 0.35), 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.buscador-hero span {
+  font-size: 1.1rem;
+}
+
+.buscador-hero input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--tinta);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.buscador-hero:focus-within {
+  box-shadow: 0 5px 0 var(--oro), 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 700px) {
+  .hero-centro h1 { font-size: clamp(2rem, 10vw, 3rem); }
+  .buscador-hero { margin-top: 1rem; }
+}
+
 .hero-sello {
   justify-self: center;
   text-align: center;
@@ -329,6 +381,65 @@ a { color: inherit; }
 }
 
 .franja-in::-webkit-scrollbar { display: none; }
+
+/* ── Cierre: comunidad y legal ──────────────────────────────────── */
+
+.comunidad-final {
+  margin: 2.6rem auto 1.5rem;
+  padding: 1.4rem;
+  border: 1px solid var(--linea);
+  border-radius: 20px;
+  background: var(--tarjeta);
+  box-shadow: var(--sombra-suave);
+}
+
+.comunidad-cab {
+  max-width: 620px;
+  margin: 0 auto 1.1rem;
+  text-align: center;
+}
+
+.comunidad-cab h2 {
+  margin: 0.35rem 0 0.3rem;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  letter-spacing: -0.02em;
+}
+
+.comunidad-cab p:last-child {
+  margin: 0;
+  color: var(--gris);
+  font-size: 0.92rem;
+}
+
+.acciones-finales {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.acciones-finales .btn-principal,
+.acciones-finales .btn-comunidad {
+  flex: 0 1 auto;
+}
+
+.nota-legal {
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linea);
+  color: var(--gris);
+  font-size: 0.82rem;
+}
+
+.nota-legal strong { color: var(--verde-oscuro); }
+.nota-legal p { margin: 0.35rem 0 0; }
+.nota-legal a { color: var(--verde); font-weight: 700; }
+
+@media (max-width: 700px) {
+  .comunidad-final { padding: 1rem; }
+  .acciones-finales .btn-principal,
+  .acciones-finales .btn-comunidad { flex: 1 1 100%; justify-content: center; }
+}
 
 /* ── Lista ──────────────────────────────────────────────────────── */
 
