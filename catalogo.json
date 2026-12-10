@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T18:58:32.974Z",
+  "generado": "2026-12-10T20:48:33.191Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -950,42 +950,39 @@
     {
       "id": "p_1789489796373",
       "codigo": "MHFV",
-      "name": "Adaptador para celular y tablets (TipoC)",
+      "name": "Adaptador para celular y tablets",
       "cat": "Celulares y Audio",
       "subcat": "",
       "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789489714/productos/fg4fdehztii5v9yybzgh.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796932713/productos/l6fv9ykiypypsdj8vgpx.jpg",
       "precioUSD": 1,
       "precioCUP": 980,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796932716/productos/buzkqmdz5voxjvmqvbnc.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796932721/productos/ac8a00ldywzbyesgbjxy.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796932725/productos/zwmfs0oogk9eaaml7x0u.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Diseño"
+        ],
+        "opciones": [
+          "TIPO-C",
+          "MICRO USB"
+        ]
+      },
+      "maxOpciones": {
+        "TIPO-C": 2,
+        "MICRO USB": 3
+      },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1789489796373
-    },
-    {
-      "id": "p_1785092425018",
-      "codigo": "N9GA",
-      "name": "Adaptador para celular y tablets (V8)",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Modelo para celular con entrada V8(micro USB) Colores disponibles :Negro y Blanco",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785092292/productos/qq8aofhovnmthlkpteoy.jpg",
-      "precioUSD": 0.55,
-      "precioCUP": 539,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 3,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1785092425019
     },
     {
       "id": "p_1795047312703",
@@ -1192,7 +1189,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1260,20 +1257,19 @@
           "Color"
         ],
         "opciones": [
+          "NEGRO",
           "ROSA",
           "AZUL",
-          "BLANCO",
+          "BLANCO CON GRIS",
           "AMARILLO"
-        ],
-        "agotadas": [
-          "NEGRO"
         ]
       },
       "maxOpciones": {
-        "ROSA": 6,
-        "AZUL": 9,
-        "BLANCO": 6,
-        "AMARILLO": 9
+        "NEGRO": 1,
+        "ROSA": 1,
+        "AZUL": 2,
+        "BLANCO CON GRIS": 6,
+        "AMARILLO": 6
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -1322,7 +1318,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1915,7 +1911,7 @@
     {
       "id": "p_1795032311396",
       "codigo": "NFBE",
-      "name": "Cables de carga rápida Tipo C de 2 metros",
+      "name": "Cable trenzado de celular Tipo C de 2 metros",
       "cat": "Celulares y Audio",
       "subcat": "",
       "notes": "Cable de alta resistencia y durabilidad. Mide 2 metros de largo . Carga rápida. Puertos USB-TipoC",
@@ -2148,7 +2144,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
