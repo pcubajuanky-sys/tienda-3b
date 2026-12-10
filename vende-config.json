@@ -42,6 +42,16 @@
       "emoji": "🪑"
     },
     {
+      "id": "comida-elaborada",
+      "nombre": "Comida elaborada",
+      "emoji": "🍲"
+    },
+    {
+      "id": "comida-sin-elaborar",
+      "nombre": "Comida sin elaborar",
+      "emoji": "🥬"
+    },
+    {
       "id": "otros",
       "nombre": "Otros",
       "emoji": "📦"
@@ -50,5 +60,8 @@
   "maxFotos": 4,
   "maxPorIP": 10,
   "maxPorHora": 20,
-  "turnstileSiteKey": "0x4AAAAAAGmWob2VbgFo2Jrx"
+  "turnstileSiteKey": "0x4AAAAAAGmWob2VbgFo2Jrx",
+  "grupoWhatsApp": "",
+  "comisionPct": 10,
+  "gestorPct": 5
 }
