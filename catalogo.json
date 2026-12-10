@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T22:03:39.796Z",
+  "generado": "2026-12-10T22:54:35.960Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1134,6 +1134,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "max": 9,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1190,7 +1191,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1876,7 +1877,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 3,
+        "NEGRO": 2,
         "MARRÓN": 3
       },
       "envio": {
@@ -1910,12 +1911,37 @@
       "creado": 1796323253113
     },
     {
+      "id": "p_1796940252086",
+      "codigo": "H48V",
+      "name": "Cable Tipo-C/USB CARGA RÁPIDA engomado",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Reforzado y engomado. Carga rápida. Largo: 1metro",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796939743/productos/y8j8eutcwemqv3tjjyys.jpg",
+      "precioUSD": 2.5,
+      "precioCUP": 2450,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796939745/productos/su4cipfx6oxpnjvuv28a.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796939748/productos/ezpgfo7pgqozgadrewsx.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796939752/productos/gv8iot91gntax0sm94aj.jpg"
+      ],
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1796940252086
+    },
+    {
       "id": "p_1795032311396",
       "codigo": "NFBE",
       "name": "Cable trenzado de celular Tipo C de 2 metros",
       "cat": "Celulares y Audio",
       "subcat": "",
-      "notes": "Cable de alta resistencia y durabilidad. Mide 2 metros de largo . Carga rápida. Puertos USB-TipoC",
+      "notes": "Cable de alta resistencia y durabilidad. Mide 2 metros de largo . Puertos USB-TipoC",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795032074/productos/ykuzaqwsg7ji01ufzouu.jpg",
       "precioUSD": 2.2,
       "precioCUP": 2156,
@@ -6582,28 +6608,6 @@
       "creado": 1789488822597
     },
     {
-      "id": "p_1785092176064",
-      "codigo": "PUJL",
-      "name": "PopSockets",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Accesorio ideal para el sostén y seguridad del celular a demás de brindar color y belleza. Solo disponibles los diseños de la imagen",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785092078/productos/pxb3tokwdqnd2tt8yagh.jpg",
-      "precioUSD": 0.4,
-      "precioCUP": 392,
-      "moneda": "usd",
-      "enOferta": true,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1785092176064,
-      "precioNormalUSD": 0.6,
-      "precioNormalCUP": 588
-    },
-    {
       "id": "p_1782343083267",
       "codigo": "GQNJ",
       "name": "Protector de oídos",
@@ -6640,16 +6644,14 @@
           "Color"
         ],
         "opciones": [
-          "BLANCO",
-          "ROSA"
+          "BLANCO"
         ],
         "agotadas": [
           "NEGRO"
         ]
       },
       "maxOpciones": {
-        "BLANCO": 2,
-        "ROSA": 1
+        "BLANCO": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -7973,39 +7975,6 @@
       "creado": 1790975712068
     },
     {
-      "id": "p_1781551585230",
-      "codigo": "CQ5X",
-      "name": "Soporte de celular y Mandos para pared",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Apollo de celular y Mandos, para colocar en pared (ideal para cuando vas a dormir colgar tu móvil). Incluye su adhesivo para más facil colocación (colores blancos,gris y negros )",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785087860/productos/rvyuo7iwnevw6yztbsh8.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "GRIS"
-        ],
-        "agotadas": [
-          "NEGRO"
-        ]
-      },
-      "maxOpciones": {
-        "GRIS": 1
-      },
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1781551585230
-    },
-    {
       "id": "p_1790793838226",
       "codigo": "MKET",
       "name": "Soportes de celular",
@@ -8030,7 +7999,7 @@
         ]
       },
       "maxOpciones": {
-        "AZUL💙": 5
+        "AZUL💙": 1
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -9367,6 +9336,12 @@
       "cat": "Cabello"
     },
     {
+      "codigo": "PUJL",
+      "name": "PopSockets",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785092078/productos/pxb3tokwdqnd2tt8yagh.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
       "codigo": "JDDZ",
       "name": "Power Bank 20 000mah",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781214815/productos/ojoc1rk4bkcypxw2wzzy.jpg",
@@ -9610,6 +9585,12 @@
       "codigo": "ABFR",
       "name": "Soporte de celular",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785088749/productos/nmqmkibborqjekkyoepr.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
+      "codigo": "CQ5X",
+      "name": "Soporte de celular y Mandos para pared",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785087860/productos/rvyuo7iwnevw6yztbsh8.jpg",
       "cat": "Celulares y Audio"
     },
     {
