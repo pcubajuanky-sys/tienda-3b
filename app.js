@@ -1029,26 +1029,27 @@ function renderOfertaDia() {
   if (ofertaDiaActual && !document.hidden) relojOfertaDia = setInterval(tickOfertaDia, 1000);
 }
 
-// «Agotados que regresan» (2026-12-10): misma tira compacta que «Vistos hace poco» y
-// «Recién llegado», pero para los agotados de esta página. No tienen precio: la línea de
-// abajo dice «Avísame» y la tarjeta abre el aviso de cuando vuelva. Solo en la portada,
-// sin búsqueda ni filtros, igual que las otras tiras.
-function renderAgotadosRegresan() {
-  const sec = document.getElementById('agotados-regresan');
-  const tira = document.getElementById('agotados-regresan-tira');
+// «Productos que regresan» (2026-12-10): misma tira compacta que «Vistos hace poco» y
+// «Recién llegado», pero solo con los productos que estuvieron agotados y volvieron a
+// entrar. Stock+ publica `regreso` (fecha del movimiento de entrada) en el catálogo.
+// Solo en la portada, sin búsqueda ni filtros, igual que las otras tiras.
+function renderRegresos() {
+  const sec = document.getElementById('regresos');
+  const tira = document.getElementById('regresos-tira');
   if (!sec || !tira || !CAT) return;
   const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
-  const prods = buscando ? [] : agotadosDeLaPagina().slice(0, 10);
+  const prods = buscando ? [] : (CAT.items || [])
+    .filter((p) => p && Number(p.regreso) > 0)
+    .sort((a, b) => Number(b.regreso) - Number(a.regreso))
+    .slice(0, 10);
   const mostrar = prods.length > 0;
   sec.hidden = !mostrar;
-  tira.innerHTML = mostrar ? prods.map((a) => {
-    const foto = a.foto ? fotoMosaico(a.foto) : '';
-    return '<button type="button" class="rel-card completar-card" data-agotado-regresa="' + escapeHtml(a.codigo) + '">' +
-      '<span class="rel-foto">' + (foto ? '<img src="' + escapeHtml(foto) + '" alt="" loading="lazy">' : '') + '</span>' +
-      '<span class="rel-nom">' + escapeHtml(a.name) + '</span>' +
-      '<span class="rel-precio">🔔 Avísame</span>' +
-      '</button>';
-  }).join('') : '';
+  tira.innerHTML = mostrar ? prods.map((x) =>
+    '<button type="button" class="rel-card completar-card" data-regreso="' + escapeHtml(x.id) + '">' +
+    '<span class="rel-foto"><img src="' + fotoMosaico(x.photo) + '" alt="" loading="lazy"></span>' +
+    '<span class="rel-nom">' + escapeHtml(x.name) + '</span>' +
+    '<span class="rel-precio">' + precioCorto(x) + '</span>' +
+    '</button>').join('') : '';
 }
 
 // «Recién llegado». Gemela de renderRecientes: marcado compacto, SIN botones de cantidad
@@ -1196,7 +1197,7 @@ function renderGrid() {
   renderOfertaDia();
   renderNuevos();
   renderRecientes();
-  renderAgotadosRegresan();
+  renderRegresos();
   renderChipFav();
 }
 
@@ -3694,12 +3695,10 @@ async function iniciar() {
     const b = e.target.closest('[data-nuevo]');
     if (b) abrirDetalle(b.dataset.nuevo);
   });
-  const tiraAgotadosRegresan = document.getElementById('agotados-regresan-tira');
-  if (tiraAgotadosRegresan) tiraAgotadosRegresan.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-agotado-regresa]');
-    if (!b) return;
-    const a = agotadosDeLaPagina().find((x) => String(x.codigo).toUpperCase() === String(b.dataset.agotadoRegresa).toUpperCase());
-    if (a) abrirAgotado(a);
+  const tiraRegresos = document.getElementById('regresos-tira');
+  if (tiraRegresos) tiraRegresos.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-regreso]');
+    if (b) abrirDetalle(b.dataset.regreso);
   });
   ['regalar', 'apagones'].forEach((id) => {
     const t = document.getElementById('col-' + id + '-tira');
