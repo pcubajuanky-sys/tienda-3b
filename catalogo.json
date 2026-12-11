@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T03:34:05.405Z",
+  "generado": "2026-12-11T03:39:05.623Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1183,26 +1183,6 @@
       "creado": 1787457398463
     },
     {
-      "id": "p_1787497741914",
-      "codigo": "987H",
-      "name": "Aretes pequeños de acero",
-      "cat": "Relojes y Prendas",
-      "subcat": "",
-      "notes": "El precio es por 2 pares de aretes de acero quirúrgico. Alta duración. Preciosos diseños",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787497598/productos/kfsbsdkbg3mfgntdwbat.jpg",
-      "precioUSD": 0.8,
-      "precioCUP": 784,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1787497741914
-    },
-    {
       "id": "p_1787498450640",
       "codigo": "S55V",
       "name": "Aretitos de fantasía",
@@ -1348,7 +1328,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 2,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8554,6 +8534,12 @@
       "codigo": "EJBN",
       "name": "Aretes antialérgicos de piedra brillante",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787495514/productos/lbtgzyyjjpfw4cipo1ih.jpg",
+      "cat": "Relojes y Prendas"
+    },
+    {
+      "codigo": "987H",
+      "name": "Aretes pequeños de acero",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787497598/productos/kfsbsdkbg3mfgntdwbat.jpg",
       "cat": "Relojes y Prendas"
     },
     {
