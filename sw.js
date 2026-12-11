@@ -8,7 +8,7 @@
 //    clientes seguiran viendo el CSS y el JS viejos.
 // 3. Solo se guarda lo del propio dominio. Las fotos de Cloudinary NO: son muchas,
 //    pesan, y la CSP de la pagina ya decide quien puede servirlas.
-const CACHE = 'tienda-3b-v73';
+const CACHE = 'tienda-3b-v74';
 
 // Los <script src> de index.html tienen que estar TODOS aqui (y los archivos nuevos que
 // cargue la pagina): lo que falte en esta lista no esta disponible sin conexion.
@@ -81,6 +81,7 @@ const ARMAZON = [
 // se guardara con esa URL, la cache crecería una entrada por visita y sin red nunca
 // acertaria. Por eso la copia vive SIEMPRE bajo esta clave fija, sin query.
 const CATALOGO = '/catalogo.json';
+const VITRINA = '/particulares.json';
 // Negocios asociados con pagina propia. Al añadir uno: tambien en ARMAZON ('/x' y '/x.html').
 const SOCIOS = ['electripower', 'delmar'];
 // Los precios por gestor son precios: misma regla que el catalogo (red primero, clave
@@ -109,7 +110,7 @@ self.addEventListener('fetch', (e) => {
 
   // El catalogo: red primero. Si responde, se guarda copia y se sirve. Si no hay red,
   // se sirve la ultima copia buena (y el cliente ve precios de ayer, no una pagina rota).
-  if (url.pathname === CATALOGO || url.pathname === PRECIOS_GESTOR) {
+  if (url.pathname === CATALOGO || url.pathname === PRECIOS_GESTOR || url.pathname === VITRINA) {
     const clave = url.pathname;   // sin query: ver el comentario de CATALOGO
     e.respondWith(fetch(req).then((r) => {
       if (r.ok) {

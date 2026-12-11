@@ -300,7 +300,7 @@
 
   function cargar() {
     Promise.all([
-      fetch('/particulares.json', { cache: 'no-store' })
+      fetch('/particulares.json?v=' + Date.now(), { cache: 'no-store' })
         .then((r) => (r.ok ? r.json() : null))
         .catch(() => null),
       fetch('/catalogo.json', { cache: 'no-store' })

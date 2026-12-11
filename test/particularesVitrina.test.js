@@ -22,14 +22,20 @@ test('/mercadito abre la vitrina y /particulares queda como atajo', () => {
 
 test('la vitrina carga sus archivos y no el CSS del formulario', () => {
   assert.match(html, /href="\/particulares-vitrina\.css"/);
-  assert.match(html, /src="\/particulares-vitrina\.js"/);
+  assert.match(html, /src="\/particulares-vitrina\.js(\?[^"]*)?"/);
   assert.match(html, /id="grid"/);
   assert.match(html, /id="pedido-form"/);
   assert.ok(css.length > 1000);
 });
 
+test('el service worker refresca particulares.json desde la red', () => {
+  const sw = fs.readFileSync(path.join(RAIZ, 'sw.js'), 'utf8');
+  assert.match(sw, /const VITRINA = '\/particulares\.json'/);
+  assert.match(sw, /url\.pathname === VITRINA/);
+});
+
 test('la vitrina lee particulares.json y el catálogo, no el JSON del spike', () => {
-  assert.match(js, /fetch\('\/particulares\.json'/);
+  assert.match(js, /fetch\('\/particulares\.json/);
   assert.match(js, /fetch\('\/catalogo\.json'/);
   assert.strictEqual(js.includes('/api/publico'), false);
   assert.strictEqual(js.includes('spike'), false);
