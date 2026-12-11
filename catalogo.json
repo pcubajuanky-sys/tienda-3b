@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T19:39:08.918Z",
+  "generado": "2026-12-11T19:56:55.483Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4741,6 +4741,27 @@
       "creado": 1791925032570
     },
     {
+      "id": "p_1782259680772",
+      "codigo": "4NDS",
+      "name": "Mascarilla para puntos negros",
+      "cat": "Belleza y Cuidado",
+      "subcat": "",
+      "notes": "Mascarilla facial negra de carbón de bambú,  limpieza profunda de la piel facial para puntos negros y blancos, extractos naturales, ingrediente suave, hidratante y control de grasa, ilumina la piel, apta para todo tipo de piel, la piel luce visiblemente rejuvenecida",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259607/productos/vyo6dwsbzxnipbsgrtc9.jpg",
+      "precioUSD": 3,
+      "precioCUP": 2940,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 1,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1782259680772
+    },
+    {
       "id": "p_1789255852331",
       "codigo": "YL97",
       "name": "Medias Negras (2 pares)",
@@ -4753,6 +4774,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "max": 8,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6809,7 +6831,7 @@
       "maxOpciones": {
         "NEGRO / S": 1,
         "GRIS / S": 1,
-        "GRIS / L": 2
+        "GRIS / L": 1
       },
       "esperaOpciones": [
         "NEGRO / L"
@@ -9109,12 +9131,6 @@
       "name": "Máquina de Pelar Profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896104/productos/pxnnsadz8grhw3sdhrkq.jpg",
       "cat": "Barbería"
-    },
-    {
-      "codigo": "4NDS",
-      "name": "Mascarilla para puntos negros",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259607/productos/vyo6dwsbzxnipbsgrtc9.jpg",
-      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "F4HN",
