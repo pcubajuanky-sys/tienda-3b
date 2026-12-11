@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797025706882,
+  "generado": 1797027882964,
   "activo": true,
   "grupoWhatsApp": "",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "ZUM4",
+      "nombre": "Licras",
+      "precio": 1200,
+      "moneda": "CUP",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "usado",
+      "zona": "Los pinareños",
+      "descripcion": "Licras de niña o mujer delgada De uso pero prácticamente nuevas",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797027725/particulares/eysipt2kpxbujccvsz5k.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797027725/particulares/lreu4dsoegkaaxrawryb.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797027726/particulares/izozkhdulfwsftsyxwrm.jpg"
+      ],
+      "creado": 1797027726934,
+      "publicado": 1797027879224
+    },
     {
       "codigo": "FXMU",
       "nombre": "Tratamiento Antifricción FAHER PTFE.",
