@@ -28,18 +28,17 @@
   // Mismo formato de miles que fmt() de app.js.
   function fmt(n) { return Number(n).toLocaleString('es-MX', { maximumFractionDigits: 0 }); }
 
-  // Misma regla que precioTexto() de app.js: la moneda de p.moneda va primero.
+  // La imagen que se comparte (estado de WhatsApp / historia) lleva SOLO el precio en USD.
+  // Decisión de Ruth, 2026-12-10: en la foto no se mezclan USD y CUP; la página sigue
+  // mostrando las dos monedas como siempre. El «antes» tachado también va en USD.
   function precioTarjeta(p) {
-    var usd = '$' + p.precioUSD + ' USD';
-    var cup = fmt(p.precioCUP) + ' CUP';
-    var esUsd = p.moneda === 'usd';
-    var grande = (esUsd ? usd : cup) + ' · ' + (esUsd ? cup : usd);
+    var grande = '$' + p.precioUSD + ' USD';
     var antes = '';
     // 🔴 Solo si hay rebaja de verdad. Esta imagen viaja por WhatsApp y Facebook: un
     // «antes» tachado que no es mayor que el precio de ahora miente mas lejos que la
     // pagina. Lo decide descuento.js, que se carga antes que este modulo.
     if (p.enOferta && window.Descuento && window.Descuento.hayRebaja(p)) {
-      antes = esUsd ? '$' + p.precioNormalUSD + ' USD' : fmt(p.precioNormalCUP) + ' CUP';
+      antes = '$' + p.precioNormalUSD + ' USD';
     }
     return { grande: grande, antes: antes };
   }

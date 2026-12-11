@@ -23,24 +23,24 @@ const BASE = {
   enOferta: false
 };
 
-test('precioTarjeta en USD: abre con $, lleva " · " y acaba en CUP, sin precio de antes', () => {
+test('precioTarjeta: la imagen que se comparte lleva SOLO USD', () => {
   const r = precioTarjeta(BASE);
-  assert.ok(r.grande.startsWith('$'), r.grande);
-  assert.ok(r.grande.includes(' · '), r.grande);
-  assert.ok(r.grande.endsWith('CUP'), r.grande);
+  assert.strictEqual(r.grande, '$12 USD');
   assert.strictEqual(r.antes, '');
+  assert.ok(!r.grande.includes('CUP'), r.grande);
 });
 
-test('precioTarjeta en oferta: antes trae el precio normal en la misma moneda y grande no dice Oferta', () => {
+test('precioTarjeta en oferta: grande y antes en USD, sin CUP ni la palabra Oferta', () => {
   const usd = precioTarjeta({ ...BASE, enOferta: true, precioNormalUSD: 15, precioNormalCUP: 10125 });
-  assert.ok(usd.grande.startsWith('$'));
+  assert.strictEqual(usd.grande, '$12 USD');
   assert.strictEqual(usd.antes, '$15 USD');
-  assert.ok(!/oferta/i.test(usd.grande));
+  assert.ok(!/CUP|oferta/i.test(usd.grande), usd.grande);
 
+  // Aunque el producto se cobre en CUP, la imagen que se comparte sigue en USD.
   const cup = precioTarjeta({ ...BASE, moneda: 'cup', enOferta: true, precioNormalUSD: 15, precioNormalCUP: 10125 });
-  assert.ok(cup.grande.endsWith('USD'), cup.grande);
-  assert.ok(cup.antes.endsWith('CUP'), cup.antes);
-  assert.ok(!/oferta/i.test(cup.grande));
+  assert.strictEqual(cup.grande, '$12 USD');
+  assert.strictEqual(cup.antes, '$15 USD');
+  assert.ok(!/CUP/i.test(cup.grande), cup.grande);
 });
 
 // `cabe` de mentira: mide caracteres. El real (tarjeta.js) usa ctx.measureText.
