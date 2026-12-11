@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797025320513,
+  "generado": 1797025706882,
   "activo": true,
   "grupoWhatsApp": "",
   "comisionPct": 10,
@@ -91,5 +91,22 @@
       "maxCUP": 100000
     }
   ],
-  "items": []
+  "items": [
+    {
+      "codigo": "FXMU",
+      "nombre": "Tratamiento Antifricción FAHER PTFE.",
+      "precio": 5,
+      "moneda": "USD",
+      "cat": "Otros",
+      "catId": "otros",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Protege tu motor con el Tratamiento Antifricción FAHER PTFE. Reduce la fricción hasta un 90 %, disminuye el desgaste, el ruido y la temperatura. Ideal para motores de gasolina y diésel. Envase de 1 litro disponible.",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797025571/particulares/gtlgxn8vq6hntzzytgny.jpg"
+      ],
+      "creado": 1797025571558,
+      "publicado": 1797025703034
+    }
+  ]
 }
