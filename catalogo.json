@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T16:19:08.489Z",
+  "generado": "2026-12-11T17:20:37.167Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2060,7 +2060,7 @@
       "moneda": "usd",
       "enOferta": true,
       "destacado": true,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3115,7 +3115,11 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1785957052230
+      "creado": 1785957052230,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1785957866193",
@@ -9718,6 +9722,15 @@
         "t": "Me compré uno y me encantó, brinda mucha elegancia al vestuario tanto en pantalones como vestidos y tienen buena calidad...los recomiendoo!!!🥰",
         "f": "2026-12-03",
         "v": true
+      }
+    ],
+    "8X9D": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "Encantada con mis gafas",
+        "f": "2026-12-11",
+        "v": false
       }
     ],
     "75SL": [
