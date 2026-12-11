@@ -55,6 +55,11 @@
       "id": "otros",
       "nombre": "Otros",
       "emoji": "📦"
+    },
+    {
+      "id": "combustibles-y-lubricantes",
+      "nombre": "Combustibles y Lubricantes",
+      "emoji": "📦"
     }
   ],
   "maxFotos": 4,
