@@ -12,6 +12,7 @@
 
   const estado = {
     items: [],
+    categorias: [],
     cat: 'Todas',
     q: '',
     actual: null,
@@ -111,6 +112,14 @@
     $('grid').innerHTML = lista.map(tarjeta).join('');
     $('grid').hidden = lista.length === 0;
     $('vacio').hidden = lista.length > 0;
+    if (lista.length === 0 && estado.items.length === 0) {
+      $('vacio').innerHTML = `<div class="vacio-caja">
+        <span class="vacio-marca">3B</span>
+        <h3>Sé el primero en publicar</h3>
+        <p>Todavía no hay anuncios. Publica lo que ya no uses y 3B lo recoge en tu casa.</p>
+        <a class="btn-principal" href="/vende">Publicar un artículo</a>
+      </div>`;
+    }
   }
 
   function renderChips() {
@@ -122,11 +131,21 @@
     for (const item of estado.items) {
       cuenta.set(item.cat, (cuenta.get(item.cat) || 0) + 1);
     }
-    const categorias = ['Todas', ...Array.from(cuenta.keys()).sort((a, b) => a.localeCompare(b, 'es'))];
+    const nombres = [];
+    for (const nombre of [...estado.categorias, ...Array.from(cuenta.keys())]) {
+      if (nombre && !nombres.includes(nombre)) nombres.push(nombre);
+    }
+    nombres.sort((a, b) => a.localeCompare(b, 'es'));
+    const categorias = ['Todas', ...nombres];
     if (!categorias.includes(estado.cat)) estado.cat = 'Todas';
     $('chips').innerHTML = categorias.map((cat) => {
       const n = cat === 'Todas' ? estado.items.length : (cuenta.get(cat) || 0);
-      return `<button type="button" class="chip${cat === estado.cat ? ' activo' : ''}" data-cat="${esc(cat)}">${esc(cat)} <span>${n}</span></button>`;
+      const letra = cat === 'Todas' ? 'T' : cat.trim().charAt(0).toUpperCase();
+      return `<button type="button" class="chip${cat === estado.cat ? ' activo' : ''}" data-cat="${esc(cat)}" aria-pressed="${cat === estado.cat ? 'true' : 'false'}">
+        <span class="chip-letra">${esc(letra)}</span>
+        <span class="chip-nombre">${esc(cat)}</span>
+        <span class="chip-cuenta">${n}</span>
+      </button>`;
     }).join('');
   }
 
@@ -259,12 +278,12 @@
         botonGrupo.href = grupo;
         botonGrupo.classList.remove('deshabilitado');
         botonGrupo.removeAttribute('aria-disabled');
-        botonGrupo.textContent = '💬 Unirme al grupo de WhatsApp';
+        botonGrupo.querySelector('.btn-texto').textContent = 'Unirme al grupo de WhatsApp';
       } else {
         botonGrupo.removeAttribute('href');
         botonGrupo.classList.add('deshabilitado');
         botonGrupo.setAttribute('aria-disabled', 'true');
-        botonGrupo.textContent = '💬 Grupo de WhatsApp: próximamente';
+        botonGrupo.querySelector('.btn-texto').textContent = 'Grupo de WhatsApp: próximamente';
         botonGrupo.title = 'El grupo se está creando; el enlace se activa desde el panel.';
       }
     }
@@ -302,6 +321,9 @@
           : [];
         estado.activo = datos.activo === true;
         estado.items = estado.activo && Array.isArray(datos.items) ? datos.items : [];
+        estado.categorias = estado.activo && Array.isArray(datos.categorias)
+          ? datos.categorias.map((c) => c && c.nombre).filter(Boolean)
+          : [];
         configurarComunidad(datos, catalogo);
         renderChips();
         render();

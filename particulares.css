@@ -8,16 +8,16 @@
 }
 
 :root {
-  --tinta: #1a2a2c;
-  --papel: #f5f0e7;
-  --tarjeta: #fffdf8;
-  --verde: #0e7078;
-  --verde-oscuro: #0a444a;
-  --menta: #d9eef0;
-  --oro: #d4664c;
-  --linea: #d9cec0;
-  --rojo: #a4262c;
-  --gris: #5d6b6a;
+  --tinta: #2e1065;
+  --papel: #faf5ff;
+  --tarjeta: #ffffff;
+  --verde: #7c3aed;
+  --verde-oscuro: #4c1d95;
+  --menta: #f3e8ff;
+  --oro: #15803d;
+  --linea: #ddd6fe;
+  --rojo: #dc2626;
+  --gris: #6b7280;
   --radio: 14px;
 }
 
@@ -259,22 +259,22 @@ textarea { resize: vertical; }
 }
 
 .boton-principal {
-  border: 1px solid var(--verde-oscuro);
-  background: var(--verde);
+  border: 1px solid #14532d;
+  background: var(--oro);
   color: #fff;
   font-size: 1.05rem;
-  box-shadow: 0 5px 0 var(--verde-oscuro), 0 8px 18px rgba(10, 68, 74, 0.18);
+  box-shadow: 0 5px 0 #14532d, 0 8px 18px rgba(22, 163, 74, 0.20);
 }
 
 .boton-principal:hover {
-  background: var(--verde-oscuro);
+  background: #14532d;
   transform: translateY(-2px);
-  box-shadow: 0 7px 0 #062f33, 0 10px 20px rgba(10, 68, 74, 0.22);
+  box-shadow: 0 7px 0 #052e16, 0 10px 20px rgba(22, 163, 74, 0.24);
 }
 
 .boton-principal:active {
   transform: translateY(3px);
-  box-shadow: 0 2px 0 #062f33;
+  box-shadow: 0 2px 0 #052e16;
 }
 
 .boton-principal:disabled {
@@ -285,16 +285,16 @@ textarea { resize: vertical; }
 }
 
 .boton-secundario {
-  border: 1px solid var(--oro);
-  background: #fff8f1;
+  border: 1px solid var(--verde);
+  background: #ffffff;
   color: var(--verde-oscuro);
-  box-shadow: 0 5px 0 var(--oro);
+  box-shadow: 0 5px 0 var(--verde);
 }
 
 .boton-secundario:hover {
-  background: var(--oro-suave);
+  background: var(--menta);
   transform: translateY(-2px);
-  box-shadow: 0 7px 0 #b54b35;
+  box-shadow: 0 7px 0 #5b21b6;
 }
 
 .letra-fina {
