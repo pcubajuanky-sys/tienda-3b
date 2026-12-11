@@ -34,7 +34,7 @@ test('la CSP permite Turnstile en Vercel y en Cloudflare', () => {
 test('el formulario carga sus archivos y no depende de Turnstile', () => {
   assert.match(html, /<form id="formulario"/);
   assert.match(html, /href="\/particulares\.css"/);
-  assert.match(html, /src="\/particulares\.js"/);
+  assert.match(html, /src="\/particulares\.js(\?[^"]*)?"/);
   assert.strictEqual(html.includes('turnstile'), false);
   assert.match(html, /No necesitas resolver ningún captcha/);
   assert.match(html, /id="fotos"/);
