@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T17:20:37.167Z",
+  "generado": "2026-12-11T18:19:08.753Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1053,7 +1053,11 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1788814692844,
-      "regreso": 1796340508117.5183
+      "regreso": 1796340508117.5183,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1796331967773",
@@ -1886,9 +1890,11 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 1,
         "MARRÓN": 3
       },
+      "esperaOpciones": [
+        "NEGRO"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2149,7 +2155,7 @@
       },
       "maxOpciones": {
         "CHOCOLATE": 2,
-        "NEGRO": 2
+        "NEGRO": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -4842,7 +4848,11 @@
       },
       "envioGratis": true,
       "creado": 1788539890691,
-      "regreso": 1795734776710.1235
+      "regreso": 1795734776710.1235,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1780451802473",
@@ -5906,7 +5916,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 7,
+      "max": 6,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -9706,6 +9716,15 @@
     }
   ],
   "opiniones": {
+    "C76G": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "",
+        "f": "2026-12-09",
+        "v": false
+      }
+    ],
     "GHDW": [
       {
         "nombre": "Lazarita",
@@ -9730,6 +9749,15 @@
         "e": 5,
         "t": "Encantada con mis gafas",
         "f": "2026-12-11",
+        "v": false
+      }
+    ],
+    "A9ZJ": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "",
+        "f": "2026-12-09",
         "v": false
       }
     ],
@@ -9856,6 +9884,21 @@
         "conGestor": false,
         "cats": [],
         "personal": false,
+        "primera": false
+      },
+      {
+        "h": "13274b42786b9c198a39b41dbd88fa01df837fa92d97c4b91c4d8a4e78752e95",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1799601637087,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
         "primera": false
       }
     ]
