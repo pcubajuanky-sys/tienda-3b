@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T01:42:58.793Z",
+  "generado": "2026-12-11T03:34:05.405Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1203,6 +1203,26 @@
       "creado": 1787497741914
     },
     {
+      "id": "p_1787498450640",
+      "codigo": "S55V",
+      "name": "Aretitos de fantasía",
+      "cat": "Relojes y Prendas",
+      "subcat": "",
+      "notes": "El precio es por el cartoncillo de los 6 pares del conjunto inferior",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787498339/productos/qerjq0wjoh09c54jwder.jpg",
+      "precioUSD": 1,
+      "precioCUP": 980,
+      "moneda": "cup",
+      "enOferta": false,
+      "destacado": false,
+      "max": 1,
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1787498450640
+    },
+    {
       "id": "p_1787498656646",
       "codigo": "YY9F",
       "name": "Argollas de fantasía",
@@ -1886,7 +1906,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 2,
+        "NEGRO": 1,
         "MARRÓN": 3
       },
       "envio": {
@@ -2264,26 +2284,6 @@
       },
       "envioGratis": true,
       "creado": 1786969504250
-    },
-    {
-      "id": "p_1788049609744",
-      "codigo": "49N3",
-      "name": "Cierre de seguridad",
-      "cat": "Ferretería y Seguridad",
-      "subcat": "",
-      "notes": "Fácil instalación adhesiva sin herramientas con un fuerte agarre para nevera, gabinete, puerta de despensa y electrodomésticos de cocina | Cerraduras seguras para puertas y gabinetes para la seguridad del hogar y la cocina - Seguro para mascotas y familiares",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788049482/productos/axnjnxg6zuntczll5kc9.jpg",
-      "precioUSD": 1.2,
-      "precioCUP": 1176,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1788049609744
     },
     {
       "id": "p_1781005646366",
@@ -2666,7 +2666,7 @@
       "cat": "Relojes y Prendas",
       "subcat": "",
       "notes": "El conjunto consta de todos los diseños de la imagen. Elegible entre dorado o plateado Aleación de zinc",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794754143/productos/rn6qmuswrlmsbsteodhz.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796953316/productos/up5ltdhlt5dmqpvnneaf.jpg",
       "precioUSD": 3.8,
       "precioCUP": 3724,
       "moneda": "usd",
@@ -2685,13 +2685,14 @@
           "Color"
         ],
         "opciones": [
-          "PLATEADO",
+          "PLATEADO"
+        ],
+        "agotadas": [
           "DORADO"
         ]
       },
       "maxOpciones": {
-        "PLATEADO": 1,
-        "DORADO": 1
+        "PLATEADO": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -5192,7 +5193,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6566,7 +6567,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 7,
+      "max": 6,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6586,6 +6587,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "max": 6,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6942,6 +6944,7 @@
         "NEGRO / S": 1,
         "NEGRO / M": 1,
         "GRIS / S": 1,
+        "GRIS / M": 1,
         "BEIGE / S": 1,
         "BEIGE / M": 1,
         "VERDE / S": 1,
@@ -6957,9 +6960,6 @@
         "AZUL MARINO / M": 1,
         "AZUL MARINO / L": 1
       },
-      "esperaOpciones": [
-        "GRIS / M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7379,6 +7379,27 @@
       "creado": 1788551044899
     },
     {
+      "id": "p_1781213598622",
+      "codigo": "2JPR",
+      "name": "Reloj inteligente Negro",
+      "cat": "Relojes y Prendas",
+      "subcat": "",
+      "notes": "Reloj inteligente de pantalla grande compatible con iPhone y Android, reloj inteligente sin varillas con llamadas/SMS inalámbricos, monitor de actividad física, control remoto de cámara, reloj inteligente recargable por USB apto para hombres y mujeres, pantalla nítida, diseño moderno para regalo de papá\nColor negro, Manilla de silicona",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781213510/productos/yipf6w3xkmgluh4tk5ad.jpg",
+      "precioUSD": 18,
+      "precioCUP": 17640,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 1,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1781213598622
+    },
+    {
       "id": "p_1789489238446",
       "codigo": "MPP5",
       "name": "Reloj y prendas de hombre",
@@ -7426,21 +7447,20 @@
           "ROJO",
           "CELESTE",
           "VERDE CLARO",
-          "AMARILLO",
           "NARANJA"
         ],
         "agotadas": [
           "MARRÓN",
           "NEGRO",
           "BEIGE",
-          "VERDE"
+          "VERDE",
+          "AMARILLO"
         ]
       },
       "maxOpciones": {
         "ROJO": 1,
         "CELESTE": 1,
         "VERDE CLARO": 1,
-        "AMARILLO": 1,
         "NARANJA": 1
       },
       "envio": {
@@ -7778,11 +7798,9 @@
         "NEGRO / 38 39": 1,
         "MARRÓN / 36 37": 2,
         "MARRÓN / 38 39": 1,
+        "BLANCO / 36 37": 1,
         "BLANCO / 38 39": 2
       },
-      "esperaOpciones": [
-        "BLANCO / 36 37"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7964,7 +7982,7 @@
       },
       "maxOpciones": {
         "NEGRO / M": 2,
-        "GRIS / M": 1,
+        "GRIS / M": 2,
         "AZUL MARINO / M": 2,
         "AZUL MARINO / L": 1
       },
@@ -8539,12 +8557,6 @@
       "cat": "Relojes y Prendas"
     },
     {
-      "codigo": "S55V",
-      "name": "Aretitos de fantasía",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787498339/productos/qerjq0wjoh09c54jwder.jpg",
-      "cat": "Relojes y Prendas"
-    },
-    {
       "codigo": "DQMN",
       "name": "Aro de luz",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788553013/productos/jszpxp6ll0ymemeilcjd.jpg",
@@ -8699,6 +8711,12 @@
       "name": "Cesta organizadora",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788842125/productos/le7zv3buhoescjdcu4em.jpg",
       "cat": "Muebles y Organizadores"
+    },
+    {
+      "codigo": "49N3",
+      "name": "Cierre de seguridad",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788049482/productos/axnjnxg6zuntczll5kc9.jpg",
+      "cat": "Ferretería y Seguridad"
     },
     {
       "codigo": "RHH5",
@@ -9514,12 +9532,6 @@
       "codigo": "GVA7",
       "name": "Reloj inteligente",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781212975/productos/etq4es8z4cjkhhz98cjq.jpg",
-      "cat": "Relojes y Prendas"
-    },
-    {
-      "codigo": "2JPR",
-      "name": "Reloj inteligente Negro",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781213510/productos/yipf6w3xkmgluh4tk5ad.jpg",
       "cat": "Relojes y Prendas"
     },
     {
