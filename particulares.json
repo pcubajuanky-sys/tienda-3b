@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797027882964,
+  "generado": 1797028241196,
   "activo": true,
   "grupoWhatsApp": "",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "RZCQ",
+      "nombre": "Camiseta de Fútbol",
+      "precio": 23.5,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "Real Madrid Visitante temporada 2026/2027 (actual) -Bellingham Talla M -Mbappé talla S",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797028112/particulares/ns4hkhnrql9tyzxv22sa.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797028112/particulares/drshszu5pkzq0l9xp1xu.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797028112/particulares/dqwr18nk16nfmaecq86c.jpg"
+      ],
+      "creado": 1797028112832,
+      "publicado": 1797028237527
+    },
     {
       "codigo": "ZUM4",
       "nombre": "Licras",
