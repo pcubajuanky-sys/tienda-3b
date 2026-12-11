@@ -9,8 +9,6 @@
   const estado = {
     config: { categorias: [], turnstileSiteKey: '', maxFotos: MAX_FOTOS_DEFECTO },
     fotos: [],
-    captcha: '',
-    widget: null,
   };
 
   function limpiarMensajes() {
@@ -132,7 +130,6 @@
     if (datos.fotos.length < 1) return 'Pon al menos una foto.';
     if (datos.fotos.length > maxFotos()) return `Máximo ${maxFotos()} fotos.`;
     if (!datos.aceptaDeclaracion) return 'Tienes que marcar la declaración.';
-    if (datos.captchaRequerido && !datos.captcha) return 'Completa la verificación anti-robots.';
     return '';
   }
 
@@ -164,39 +161,12 @@
     }
   }
 
-  function iniciarTurnstile() {
-    const clave = String(estado.config.turnstileSiteKey || '').trim();
-    if (!clave) {
-      $('captcha-aviso').hidden = false;
-      return;
-    }
-    const script = document.createElement('script');
-    script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
-    script.async = true;
-    script.defer = true;
-    script.onload = () => {
-      if (!window.turnstile) {
-        $('captcha-aviso').hidden = false;
-        return;
-      }
-      estado.widget = window.turnstile.render('#turnstile', {
-        sitekey: clave,
-        callback: (token) => { estado.captcha = String(token || ''); },
-        'expired-callback': () => { estado.captcha = ''; },
-        'error-callback': () => { estado.captcha = ''; },
-      });
-    };
-    script.onerror = () => { $('captcha-aviso').hidden = false; };
-    document.head.appendChild(script);
-  }
-
   function cargarConfig() {
     fetch('/vende-config.json', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((cfg) => {
         if (cfg && typeof cfg === 'object') estado.config = { ...estado.config, ...cfg };
         pintarCategorias();
-        iniciarTurnstile();
         if (estado.config.activo === false) {
           if ($('enviar')) $('enviar').disabled = true;
           mostrarError('El marketplace está apagado. Vuelve pronto.');
@@ -259,8 +229,6 @@
       descripcion: $('descripcion').value.trim(),
       fotos: estado.fotos.slice(),
       aceptaDeclaracion: $('declaracion').checked,
-      captcha: estado.captcha,
-      captchaRequerido: !!String(estado.config.turnstileSiteKey || '').trim(),
       website: $('website').value,
     };
 
@@ -287,7 +255,6 @@
           descripcion: datos.descripcion,
           fotos: datos.fotos,
           aceptaDeclaracion: datos.aceptaDeclaracion,
-          captcha: datos.captcha,
           website: datos.website,
         }),
       });
@@ -304,12 +271,8 @@
       $('resultado').textContent = `${cuerpo.mensaje} Te avisaremos. Seguimiento: ${String(cuerpo.id).slice(0, 8)}`;
       $('formulario').reset();
       estado.fotos.length = 0;
-      estado.captcha = '';
       pintarFotos();
       contarDescripcion();
-      if (estado.widget && window.turnstile) {
-        try { window.turnstile.reset(estado.widget); } catch (_) { /* nada */ }
-      }
     } catch (e) {
       mostrarError('No pude conectar con 3B. Revisa tu conexión e inténtalo de nuevo.');
     } finally {

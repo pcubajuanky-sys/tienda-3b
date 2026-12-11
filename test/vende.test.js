@@ -131,12 +131,15 @@ test('rechaza el honeypot antes de llamar a nadie', async () => {
   assert.strictEqual(fake.llamadas.length, 0);
 });
 
-test('exige el captcha si hay secreto de Turnstile', async () => {
-  const { handler } = handlerCon();
+test('sin captcha se acepta y queda marcado para revisión', async () => {
+  const { handler, fake } = handlerCon();
   const r = res();
   await handler(req(cuerpo({ captcha: '' })), r);
-  assert.strictEqual(r.statusCode, 400);
-  assert.match(r.json().error, /anti-robots/);
+  assert.strictEqual(r.statusCode, 202, r.body);
+  const cola = fake.llamadas.find((x) => x.url.includes('api.github.com'));
+  const sobre = JSON.parse(cola.init.body);
+  const item = JSON.parse(Buffer.from(sobre.content, 'base64').toString('utf8'));
+  assert.strictEqual(item.captchaOmitido, true);
 });
 
 test('un captcha inválido se rechaza', async () => {
@@ -154,12 +157,11 @@ test('si Turnstile no responde, 502', async () => {
   assert.strictEqual(r.statusCode, 502);
 });
 
-test('en producción, sin secreto de Turnstile no se acepta nada', async () => {
+test('sin secreto de Turnstile también se acepta (modo móvil)', async () => {
   const { handler } = handlerCon({ env: { TURNSTILE_SECRET: '' } });
   const r = res();
   await handler(req(cuerpo()), r);
-  assert.strictEqual(r.statusCode, 503);
-  assert.match(r.json().error, /anti-robots/);
+  assert.strictEqual(r.statusCode, 202, r.body);
 });
 
 test('en desarrollo, sin secreto de Turnstile se permite (API local)', async () => {

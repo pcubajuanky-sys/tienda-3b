@@ -166,18 +166,15 @@ function hashIp(ip, env) {
 
 async function verificarTurnstile(token, ip, env, f) {
   const secret = String(env.TURNSTILE_SECRET || '').trim();
-  if (!secret) {
-    if (String(env.NODE_ENV || '') === 'production') {
-      return { ok: false, status: 503, error: 'La verificación anti-robots no está configurada.' };
-    }
-    return { ok: true };
-  }
-  if (typeof token !== 'string' || !token.trim()) {
-    return { ok: false, status: 400, error: 'Falta la verificación anti-robots.' };
-  }
+  // El widget puede fallar en datos móviles. El alta sigue protegida por
+  // honeypot, límites por IP, cola privada, revisión manual y verificación
+  // por WhatsApp; por eso un token ausente NO bloquea la publicación.
+  if (!secret) return { ok: true, omitido: true };
+  if (typeof token !== 'string' || !token.trim()) return { ok: true, omitido: true };
   try {
+    // Sin `remoteip`: en datos móviles la IP puede cambiar entre el widget
+    // y el POST, y Turnstile rechazaría un token válido.
     const cuerpo = new URLSearchParams({ secret, response: token });
-    if (ip) cuerpo.set('remoteip', ip);
     const r = await f('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -186,7 +183,7 @@ async function verificarTurnstile(token, ip, env, f) {
     if (!r || !r.ok) return { ok: false, status: 502, error: 'No pude verificar el captcha.' };
     const j = await r.json();
     if (!j || j.success !== true) return { ok: false, status: 400, error: 'La verificación anti-robots falló.' };
-    return { ok: true };
+    return { ok: true, omitido: false };
   } catch (_) {
     return { ok: false, status: 502, error: 'No pude verificar el captcha.' };
   }
@@ -320,6 +317,7 @@ function crearHandler(deps = {}) {
       datos,
       fotos,
       telefonoVerificado: false,
+      captchaOmitido: turnstile.omitido === true,
       ipHash: hashIp(ip, env),
       ua: limpiar(req.headers && req.headers['user-agent']).slice(0, 200),
     };
