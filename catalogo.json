@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T20:19:08.965Z",
+  "generado": "2026-12-11T20:20:07.763Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1839,6 +1839,48 @@
       },
       "envioGratis": true,
       "creado": 1795056605817
+    },
+    {
+      "id": "p_1795055987052",
+      "codigo": "EMGB",
+      "name": "Bolso de hombre",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055784/productos/ve0ugwr8oiqcg9hqatk5.jpg",
+      "precioUSD": 8,
+      "precioCUP": 7840,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "colecciones": [
+        "apagones"
+      ],
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055804/productos/secv4rfmyvpyxauyjkph.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055823/productos/spnweindh5kyytu1uklr.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055838/productos/nk0zayxtmmnbuiafda0u.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055849/productos/c4sl1dovt3ln4nnymdyu.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "NEGRO",
+          "MARRÓN"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO": 2,
+        "MARRÓN": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1795055987052
     },
     {
       "id": "p_1790797351647",
