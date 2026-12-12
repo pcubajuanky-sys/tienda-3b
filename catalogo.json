@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T18:40:19.824Z",
+  "generado": "2026-12-12T18:45:19.846Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1015,7 +1015,7 @@
     {
       "id": "p_1788814692844",
       "codigo": "C76G",
-      "name": "Ajusta invisible sin tirantes",
+      "name": "Ajustador invisible sin tirantes",
       "cat": "Ropa Interior",
       "subcat": "",
       "notes": "Útil e imprescindible prenda, reutilizable y comoda. Brinda un soporte muy estético a pechos sin importar talla,forma o edad.Colores disponibles, beige y negro.",
@@ -1043,9 +1043,7 @@
           "BEIGE / B"
         ]
       },
-      "maxOpciones": {
-        "NEGRO / B": 2
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1639,16 +1637,11 @@
           "Color"
         ],
         "opciones": [
-          "S / NEGRO",
-          "S / BLANCO",
-          "S / AZUL",
-          "S / ROSA",
-          "S / BEIGE",
           "L / NEGRO",
-          "L / GRIS",
           "L / AZUL",
           "L / ROSA",
-          "L / BEIGE"
+          "L / BEIGE",
+          "L / GRIS"
         ],
         "agotadas": [
           "M / NEGRO",
@@ -1656,16 +1649,11 @@
         ]
       },
       "maxOpciones": {
-        "S / NEGRO": 3,
-        "S / BLANCO": 1,
-        "S / AZUL": 1,
-        "S / ROSA": 1,
-        "S / BEIGE": 1,
         "L / NEGRO": 2,
-        "L / GRIS": 1,
         "L / AZUL": 2,
         "L / ROSA": 2,
-        "L / BEIGE": 3
+        "L / BEIGE": 3,
+        "L / GRIS": 1
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3152,7 +3140,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 6
+        "TRANSPARENTE": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
