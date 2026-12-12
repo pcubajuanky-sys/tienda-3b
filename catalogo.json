@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T18:20:20.046Z",
+  "generado": "2026-12-12T18:40:19.824Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1830,9 +1830,11 @@
       },
       "maxOpciones": {
         "S / CELESTE": 1,
-        "S / VERDE CLARO": 1,
         "S / BLANCO HUESO": 1
       },
+      "esperaOpciones": [
+        "S / VERDE CLARO"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2403,16 +2405,7 @@
           "GRIS"
         ]
       },
-      "maxOpciones": {
-        "AZUL OSCURO": 1,
-        "ROJO": 1,
-        "VINO": 1
-      },
-      "esperaOpciones": [
-        "VERDE",
-        "BEIGE",
-        "ROSA"
-      ],
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6855,9 +6848,11 @@
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "GRIS / S": 1,
-        "GRIS / L": 1
+        "GRIS / S": 1
       },
+      "esperaOpciones": [
+        "GRIS / L"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6917,7 +6912,6 @@
         "BEIGE / M": 1,
         "VERDE / S": 1,
         "VERDE / M": 1,
-        "VERDE / L": 1,
         "ROJO / S": 1,
         "ROJO / M": 1,
         "ROJO / L": 1,
@@ -6925,9 +6919,12 @@
         "AZUL / M": 1,
         "AZUL / L": 1,
         "AZUL MARINO / S": 1,
-        "AZUL MARINO / M": 1,
-        "AZUL MARINO / L": 1
+        "AZUL MARINO / M": 1
       },
+      "esperaOpciones": [
+        "VERDE / L",
+        "AZUL MARINO / L"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7057,7 +7054,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8423,7 +8420,7 @@
       },
       "maxOpciones": {
         "S / MORADO": 1,
-        "M / VERDE": 3
+        "M / VERDE": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
