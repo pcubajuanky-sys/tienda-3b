@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T14:19:22.123Z",
+  "generado": "2026-12-12T16:21:36.159Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5245,27 +5245,6 @@
       "creado": 1785183311846
     },
     {
-      "id": "p_1785006026614",
-      "codigo": "PYWJ",
-      "name": "Organizador Rodante",
-      "cat": "Muebles y Organizadores",
-      "subcat": "",
-      "notes": "Organizador rodante (solo quedan negro)  de 3 niveles. Estante de almacenamiento multiusos con ruedas, ideal como organizador de oficina,cocina,vestidores etc . Diseño flexible y práctico para optimizar el espacio.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785005561/productos/f38m61h7y1oudaa6np9v.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1785006026615
-    },
-    {
       "id": "p_1794450502682",
       "codigo": "4ZYB",
       "name": "Oxímetro",
@@ -9260,6 +9239,12 @@
       "name": "Organizador de fregadero",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787956605/productos/p1a4znh4eauvckzv0jni.jpg",
       "cat": "Cocina"
+    },
+    {
+      "codigo": "PYWJ",
+      "name": "Organizador Rodante",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785005561/productos/f38m61h7y1oudaa6np9v.jpg",
+      "cat": "Muebles y Organizadores"
     },
     {
       "codigo": "KPM5",
