@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T03:44:19.555Z",
+  "generado": "2026-12-12T03:49:19.459Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7602,11 +7602,13 @@
       },
       "maxOpciones": {
         "HELADO": 3,
-        "CONEJO": 1,
-        "CACHORRO": 2,
-        "POLLITO": 3,
-        "ASTRONAUTA": 1
+        "CACHORRO": 1,
+        "POLLITO": 3
       },
+      "esperaOpciones": [
+        "CONEJO",
+        "ASTRONAUTA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7639,9 +7641,7 @@
           "F"
         ]
       },
-      "maxOpciones": {
-        "C": 1
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
