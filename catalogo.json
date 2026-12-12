@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T19:35:20.398Z",
+  "generado": "2026-12-12T20:35:54.147Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -309,7 +309,8 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-12|t2"
+        "2026-12-12|t2",
+        "2026-12-12|t3"
       ]
     }
   },
@@ -3142,7 +3143,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 5
+        "TRANSPARENTE": 4
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
