@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797028241196,
+  "generado": 1797035440414,
   "activo": true,
   "grupoWhatsApp": "",
   "comisionPct": 10,
@@ -92,6 +92,22 @@
     }
   ],
   "items": [
+    {
+      "codigo": "9E33",
+      "nombre": "Mani",
+      "precio": 400,
+      "moneda": "CUP",
+      "cat": "Comida elaborada",
+      "catId": "comida-elaborada",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Maní molido",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797035336/particulares/k0l5vskxkrvusnv7e2w9.jpg"
+      ],
+      "creado": 1797035337088,
+      "publicado": 1797035438403
+    },
     {
       "codigo": "RZCQ",
       "nombre": "Camiseta de Fútbol",
