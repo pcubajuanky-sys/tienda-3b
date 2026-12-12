@@ -66,7 +66,7 @@
   "maxPorIP": 10,
   "maxPorHora": 20,
   "turnstileSiteKey": "0x4AAAAAAGmWob2VbgFo2Jrx",
-  "grupoWhatsApp": "",
+  "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
   "gestorPct": 5
 }
