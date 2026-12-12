@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T00:44:18.589Z",
+  "generado": "2026-12-12T00:49:17.722Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1122,7 +1122,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1895,7 +1895,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 4,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2195,7 +2195,7 @@
       },
       "maxOpciones": {
         "CHOCOLATE": 1,
-        "NEGRO": 1
+        "NEGRO": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -6870,11 +6870,9 @@
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "GRIS / S": 1
+        "GRIS / S": 1,
+        "GRIS / L": 1
       },
-      "esperaOpciones": [
-        "GRIS / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8079,41 +8077,6 @@
       },
       "envioGratis": true,
       "creado": 1790975712068
-    },
-    {
-      "id": "p_1790793838226",
-      "codigo": "MKET",
-      "name": "Soportes de celular",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Apollos plásticos para celulares o tablets. Colores disponibles: 🩷 y 💙",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790793416/productos/rpc68jeplxinlu5sylnt.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Colores"
-        ],
-        "opciones": [
-          "AZUL💙"
-        ],
-        "agotadas": [
-          "ROSA🩷"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1790793838226,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
     },
     {
       "id": "p_1785533206456",
@@ -9699,6 +9662,12 @@
       "cat": "Celulares y Audio"
     },
     {
+      "codigo": "MKET",
+      "name": "Soportes de celular",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790793416/productos/rpc68jeplxinlu5sylnt.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
       "codigo": "MAQ8",
       "name": "Soportes para teléfono en forma de silla",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785092261/productos/hbmgly5aw4zcolnpjeun.jpg",
@@ -9827,15 +9796,6 @@
         "t": "Muy prácticas y cómodas ...muchas gracias x sus servicios ✨✨🤗",
         "f": "2026-12-03",
         "v": false
-      }
-    ],
-    "MKET": [
-      {
-        "nombre": "Saira",
-        "e": 5,
-        "t": "",
-        "f": "2026-12-05",
-        "v": true
       }
     ]
   },
