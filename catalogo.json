@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T20:35:54.147Z",
+  "generado": "2026-12-12T22:45:21.714Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1275,12 +1275,12 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 1,
         "AZUL": 2,
-        "BLANCO CON GRIS": 6,
+        "BLANCO CON GRIS": 5,
         "AMARILLO": 6
       },
       "esperaOpciones": [
+        "NEGRO",
         "ROSA"
       ],
       "envio": {
@@ -3143,7 +3143,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 4
+        "TRANSPARENTE": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3635,7 +3635,7 @@
       },
       "maxOpciones": {
         "DORADO": 3,
-        "PLATEADO": 3
+        "PLATEADO": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
