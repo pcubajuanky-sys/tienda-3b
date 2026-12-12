@@ -331,7 +331,10 @@
 
         const params = new URLSearchParams(location.search);
         estado.ref = String(params.get('ref') || '').trim().toUpperCase().slice(0, 12);
-        if (estado.activo && params.get('pedir') === '1' && estado.items[0]) {
+        const codigo = String(params.get('codigo') || '').trim().toUpperCase();
+        if (estado.activo && codigo && porCodigo(codigo)) {
+          abrirDetalle(codigo);
+        } else if (estado.activo && params.get('pedir') === '1' && estado.items[0]) {
           abrirPedido(estado.items[0].codigo);
         } else if (estado.activo && params.get('abrir') === '1' && estado.items[0]) {
           abrirDetalle(estado.items[0].codigo);
