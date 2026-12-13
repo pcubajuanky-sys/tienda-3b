@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T23:19:19.693Z",
+  "generado": "2026-12-13T23:26:36.545Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6830,13 +6830,10 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / S": 1,
         "NEGRO / M": 1,
-        "GRIS / S": 1,
         "BEIGE / S": 1,
         "VERDE / S": 1,
         "ROJO / S": 1,
-        "AZUL / S": 1,
         "AZUL / M": 1,
         "AZUL / L": 1,
         "AZUL MARINO / S": 1,
@@ -6844,11 +6841,14 @@
         "AZUL MARINO / L": 1
       },
       "esperaOpciones": [
+        "NEGRO / S",
+        "GRIS / S",
         "GRIS / M",
         "BEIGE / M",
         "VERDE / M",
         "ROJO / M",
-        "ROJO / L"
+        "ROJO / L",
+        "AZUL / S"
       ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
