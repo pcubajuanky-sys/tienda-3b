@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797124057379,
+  "generado": 1797186808146,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "FBBX",
+      "nombre": "Camiseta de Fútbol",
+      "precio": 22,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "Barcelona Local - Temporada Actual Raphinha Talla M Pedri Talla L",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797186669/particulares/mooy1iohilrei2ovn6cd.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797186669/particulares/qy5c3tiwgiutoz0p33qa.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797186669/particulares/wheesdie8uudnmltbrou.jpg"
+      ],
+      "creado": 1797186669971,
+      "publicado": 1797186804206
+    },
     {
       "codigo": "EWG7",
       "nombre": "Breke DC para Tu instalacion solar",
