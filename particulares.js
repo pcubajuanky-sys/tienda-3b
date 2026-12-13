@@ -122,12 +122,9 @@
     const s = String(valor || '').trim();
     if (!s || !/^[+()\d\s-]+$/.test(s)) return false;
     const digitos = s.replace(/\D/g, '');
-    if (digitos.length < 7 || digitos.length > 15) return false;
-    // El móvil cubano son 8 dígitos y empieza por 5. Un 6 suele ser fijo y no
-    // tiene WhatsApp; se avisa antes de mandar el alta a revisión.
-    const nacional = digitos.startsWith('53') ? digitos.slice(2) : digitos;
-    if (nacional.length === 8 && !nacional.startsWith('5')) return false;
-    return true;
+    // Acepta 8 dígitos locales (cualquier prefijo cubano, también 6) o el
+    // número con 53. Stock+ añade el 53 por dentro si falta.
+    return digitos.length >= 7 && digitos.length <= 15;
   }
 
   function validarCliente(datos) {
