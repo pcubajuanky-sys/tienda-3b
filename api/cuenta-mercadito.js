@@ -87,7 +87,6 @@ module.exports = async function handler(req, res) {
   } catch (e) {
     const detalle = String((e && e.message) || '');
     console.error('cuenta-mercadito:', detalle);
-    const codigo = (detalle.match(/GitHub (\d{3})/) || [])[1] || 'error';
-    return json(res, 502, { ok: false, error: 'No pude consultar la cuenta. Inténtalo de nuevo.', codigo, detalle: detalle.slice(0, 160) });
+    return json(res, 502, { ok: false, error: 'No pude consultar la cuenta. Inténtalo de nuevo.' });
   }
 };
