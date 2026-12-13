@@ -18,6 +18,8 @@
     actual: null,
     tasa: 0,
     zonas: [],
+    grupoLink: '',
+    mensajeriaCUP: 150,
     ref: '',
     activo: false,
   };
@@ -52,6 +54,144 @@
       return `$${USD.format(precio)} USD${tasa > 0 ? ` (≈ ${NUM.format(Math.round(precio * tasa))} CUP)` : ''}`;
     }
     return `${NUM.format(precio)} CUP${tasa > 0 ? ` (≈ $${USD.format(precio / tasa)} USD)` : ''}`;
+  }
+
+  function urlFicha(item) {
+    return new URL(`/mercadito?codigo=${encodeURIComponent(item.codigo || '')}`, location.origin).href;
+  }
+
+  function textoCompartir(item, url) {
+    const lineas = [
+      '🛍️ *3B Mercadito*',
+      `📦 *${item.nombre || ''}*`,
+      `💵 ${precioTexto(item)}`,
+      `🏷️ ${item.cat || 'Otros'} · ${item.estado || 'usado'}`,
+      `📍 ${item.zona || 'San Antonio'}`,
+    ];
+    if (item.descripcion) lineas.push('', String(item.descripcion).trim());
+    lineas.push('', `🛵 Mensajería: ${NUM.format(Number(estado.mensajeriaCUP) || 150)} CUP`);
+    lineas.push('', `👉 Mira la ficha: ${url}`);
+    if (estado.grupoLink) {
+      lineas.push('', '💬 *¿Quieres ver lo que sube cada día?*');
+      lineas.push(`Únete al grupo de 3B Mercadito: ${estado.grupoLink}`);
+    }
+    return lineas.join('\n');
+  }
+
+  let temporizadorCompartir = null;
+  function avisoCompartir(texto) {
+    const el = $('compartir-aviso');
+    if (!el) return;
+    el.textContent = texto;
+    clearTimeout(temporizadorCompartir);
+    temporizadorCompartir = setTimeout(() => { el.textContent = ''; }, 3500);
+  }
+
+  function copiarAlPortapapeles(texto) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(texto).then(() => true).catch(() => false);
+      }
+    } catch (_) { /* sigue el respaldo */ }
+    return new Promise((resolve) => {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = texto;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand('copy');
+        ta.remove();
+        resolve(!!ok);
+      } catch (_) { resolve(false); }
+    });
+  }
+
+  function descargarBlob(blob, nombre) {
+    return new Promise((resolve) => {
+      const lector = new FileReader();
+      lector.onload = () => {
+        try {
+          const a = document.createElement('a');
+          a.href = String(lector.result);
+          a.download = nombre;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          resolve(true);
+        } catch (_) { resolve(false); }
+      };
+      lector.onerror = () => resolve(false);
+      lector.readAsDataURL(blob);
+    });
+  }
+
+  async function compartirFoto() {
+    const item = estado.actual;
+    if (!item) return;
+    const url = urlFicha(item);
+    const texto = textoCompartir(item, url);
+    const copia = copiarAlPortapapeles(texto);
+    const foto = fotoDe(item);
+    if (!foto) {
+      await copia;
+      avisoCompartir('Este anuncio no tiene foto; comparte el enlace.');
+      return;
+    }
+    avisoCompartir('Preparando la foto…');
+    try {
+      const r = await fetch(foto, { mode: 'cors' });
+      if (!r.ok) throw new Error('foto');
+      const blob = await r.blob();
+      const tipo = blob.type || 'image/jpeg';
+      const nombre = `3b-mercadito-${item.codigo || 'anuncio'}.jpg`;
+      if (navigator.share && navigator.canShare) {
+        const archivo = new File([blob], nombre, { type: tipo });
+        if (navigator.canShare({ files: [archivo] })) {
+          await navigator.share({ files: [archivo], text: texto });
+          avisoCompartir(await copia
+            ? 'Foto lista. El texto ya está copiado para el pie.'
+            : 'Foto lista. Escribe el texto en el estado.');
+          return;
+        }
+      }
+      const guardada = await descargarBlob(blob, nombre);
+      await copia;
+      avisoCompartir(guardada
+        ? 'Foto guardada. Súbela a tu estado y pega el texto.'
+        : 'No pude guardar la foto; comparte el enlace.');
+    } catch (e) {
+      await copia;
+      if (e && e.name === 'AbortError') return;
+      avisoCompartir('No pude preparar la foto; comparte el enlace.');
+    }
+  }
+
+  function compartirWhatsApp() {
+    const item = estado.actual;
+    if (!item) return;
+    const texto = textoCompartir(item, urlFicha(item));
+    window.open(`https://wa.me/?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+  }
+
+  function compartirFacebook() {
+    const item = estado.actual;
+    if (!item) return;
+    const url = urlFicha(item);
+    const copia = copiarAlPortapapeles(textoCompartir(item, url));
+    window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, '_blank', 'noopener');
+    copia.then((ok) => avisoCompartir(ok
+      ? 'Texto copiado. Pégalo en tu publicación de Facebook.'
+      : 'No se pudo copiar el texto; escríbelo en Facebook.'));
+  }
+
+  function compartirEnlace() {
+    const item = estado.actual;
+    if (!item) return;
+    copiarAlPortapapeles(urlFicha(item))
+      .then((ok) => avisoCompartir(ok ? 'Enlace copiado.' : 'No se pudo copiar el enlace.'));
   }
 
   function hace(ts) {
@@ -208,6 +348,8 @@
     $('modal-precio').innerHTML = precioHtml(item);
     $('modal-meta').textContent = `${capital(item.estado)} · ${item.zona} · ${item.cat}`;
     $('modal-desc').textContent = item.descripcion || 'Sin descripción.';
+    const aviso = $('compartir-aviso');
+    if (aviso) aviso.textContent = '';
     $('modal').hidden = false;
     actualizarScroll();
     $('modal').querySelector('.modal-cerrar').focus();
@@ -321,6 +463,8 @@
           : [];
         estado.activo = datos.activo === true;
         estado.items = estado.activo && Array.isArray(datos.items) ? datos.items : [];
+        estado.grupoLink = String(datos.grupoWhatsApp || '').trim();
+        estado.mensajeriaCUP = Number(datos.recogidaCUP) || 150;
         estado.categorias = estado.activo && Array.isArray(datos.categorias)
           ? datos.categorias.map((c) => c && c.nombre).filter(Boolean)
           : [];
@@ -381,6 +525,11 @@
   $('modal-pedir').addEventListener('click', () => {
     if (estado.actual) abrirPedido(estado.actual.codigo);
   });
+
+  $('compartir-foto').addEventListener('click', compartirFoto);
+  $('compartir-wa').addEventListener('click', compartirWhatsApp);
+  $('compartir-fb').addEventListener('click', compartirFacebook);
+  $('compartir-link').addEventListener('click', compartirEnlace);
 
   document.addEventListener('keydown', (evento) => {
     if (evento.key !== 'Escape') return;

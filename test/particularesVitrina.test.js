@@ -82,6 +82,17 @@ test('la vitrina usa el logo de 3B Mercadito', () => {
   assert.ok(fs.existsSync(path.join(RAIZ, 'logo-mercadito.png')));
 });
 
+test('la ficha se puede compartir a WhatsApp, Facebook, foto y enlace', () => {
+  for (const id of ['compartir-foto', 'compartir-wa', 'compartir-fb', 'compartir-link', 'compartir-aviso']) {
+    assert.match(html, new RegExp(`id="${id}"`), id);
+  }
+  assert.match(js, /navigator\.share/);
+  assert.match(js, /wa\.me\/\?text=/);
+  assert.match(js, /facebook\.com\/sharer\/sharer\.php/);
+  assert.match(js, /mercadito\?codigo=/);
+  assert.match(js, /estado\.grupoLink/);
+});
+
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
 });

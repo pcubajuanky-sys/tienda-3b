@@ -5,10 +5,16 @@
   const MAX_FOTO_BYTES = 2 * 1024 * 1024;
   const TIPOS = ['image/png', 'image/jpeg', 'image/webp'];
   const $ = (id) => document.getElementById(id);
+  const NUM = new Intl.NumberFormat('es-MX');
+  const USD = new Intl.NumberFormat('es-MX', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
 
   const estado = {
     config: { categorias: [], turnstileSiteKey: '', maxFotos: MAX_FOTOS_DEFECTO },
     fotos: [],
+    tasa: 0,
   };
 
   function limpiarMensajes() {
@@ -161,21 +167,72 @@
     }
   }
 
+  function calcularRecibes() {
+    const precio = Number($('precio').value);
+    const moneda = $('moneda').value === 'USD' ? 'USD' : 'CUP';
+    const cfg = estado.config || {};
+    const servicio = Number(cfg.comisionPct);
+    const gestor = Number(cfg.gestorPct);
+    const comisionPct = (Number.isFinite(servicio) ? servicio : 0)
+      + (Number.isFinite(gestor) ? gestor : 0);
+    const recogida = Number.isFinite(Number(cfg.recogidaCUP)) ? Number(cfg.recogidaCUP) : 150;
+    const tasa = Number(estado.tasa) || 0;
+    const poner = (id, texto) => { const el = $(id); if (el) el.textContent = texto; };
+    const nota = $('calc-nota');
+
+    if (!Number.isFinite(precio) || precio <= 0) {
+      poner('calc-precio', '—');
+      poner('calc-comision', '—');
+      poner('calc-recogida', '—');
+      poner('calc-recibe', '—');
+      if (nota) nota.textContent = 'Escribe el precio para calcularlo. El comprador paga además la mensajería.';
+      return;
+    }
+
+    const precioCUP = moneda === 'USD' ? precio * tasa : precio;
+    if (moneda === 'USD' && !(tasa > 0)) {
+      poner('calc-precio', `$${USD.format(precio)} USD`);
+      poner('calc-comision', '—');
+      poner('calc-recogida', '—');
+      poner('calc-recibe', '—');
+      if (nota) nota.textContent = 'No pude leer la tasa del día. La calculadora en CUP se muestra al recargar.';
+      return;
+    }
+
+    const precioTxt = moneda === 'USD'
+      ? `$${USD.format(precio)} USD ≈ ${NUM.format(Math.round(precioCUP))} CUP`
+      : `${NUM.format(Math.round(precioCUP))} CUP`;
+    const comision = Math.round(precioCUP * comisionPct / 100);
+    const neto = Math.max(0, Math.round(precioCUP - comision - recogida));
+    poner('calc-precio', precioTxt);
+    poner('calc-comision', `− ${NUM.format(comision)} CUP (${comisionPct}%)`);
+    poner('calc-recogida', recogida > 0 ? `− ${NUM.format(recogida)} CUP` : '0 CUP');
+    poner('calc-recibe', `${NUM.format(neto)} CUP`);
+    if (nota) nota.textContent = 'El comprador paga el precio + mensajería. La comisión y la recogida se descuentan de tu precio.';
+  }
+
   function cargarConfig() {
-    fetch('/vende-config.json', { cache: 'no-store' })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((cfg) => {
-        if (cfg && typeof cfg === 'object') estado.config = { ...estado.config, ...cfg };
-        pintarCategorias();
-        if (estado.config.activo === false) {
-          if ($('enviar')) $('enviar').disabled = true;
-          mostrarError('El marketplace está apagado. Vuelve pronto.');
-        }
-      })
-      .catch(() => {
-        pintarCategorias();
-        mostrarError('No pude cargar las categorías. Recarga la página.');
-      });
+    Promise.all([
+      fetch('/vende-config.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
+      fetch('/catalogo.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
+    ]).then(([cfg, catalogo]) => {
+      if (cfg && typeof cfg === 'object') estado.config = { ...estado.config, ...cfg };
+      estado.tasa = Number(catalogo && catalogo.tasa) || 0;
+      pintarCategorias();
+      calcularRecibes();
+      if (estado.config.activo === false) {
+        if ($('enviar')) $('enviar').disabled = true;
+        mostrarError('El marketplace está apagado. Vuelve pronto.');
+      }
+    }).catch(() => {
+      pintarCategorias();
+      calcularRecibes();
+      mostrarError('No pude cargar las categorías. Recarga la página.');
+    });
   }
 
   $('fotos').addEventListener('change', async (evento) => {
@@ -280,6 +337,9 @@
       boton.textContent = 'Publicar anuncio';
     }
   });
+
+  $('precio').addEventListener('input', calcularRecibes);
+  $('moneda').addEventListener('change', calcularRecibes);
 
   contarDescripcion();
   cargarConfig();

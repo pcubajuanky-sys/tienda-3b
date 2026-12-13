@@ -60,7 +60,17 @@ test('la configuración tiene las categorías y el máximo de fotos', () => {
   assert.ok(config.categorias.some((c) => c.id === 'comida-elaborada'));
   assert.ok(config.categorias.some((c) => c.id === 'comida-sin-elaborar'));
   assert.strictEqual(config.maxFotos, 4);
+  assert.strictEqual(config.recogidaCUP, 150);
   assert.strictEqual(typeof config.activo, 'boolean');
+});
+
+test('el formulario explica lo que recibe el vendedor y lo calcula', () => {
+  assert.match(html, /id="calc-recibe"/);
+  assert.match(html, /id="calc-comision"/);
+  assert.match(html, /id="calc-recogida"/);
+  assert.match(js, /calcularRecibes/);
+  assert.match(js, /comisionPct/);
+  assert.match(js, /recogidaCUP/);
 });
 
 test('particulares.js compila (sin ejecutarlo)', () => {
