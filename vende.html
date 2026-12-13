@@ -113,6 +113,18 @@
           <span>Declaro que el artículo es mío, que es lícito y que no está en la lista de prohibidos.</span>
         </label>
 
+        <div class="dos">
+          <div>
+            <label for="clave">Clave para “Mis anuncios”</label>
+            <input id="clave" name="clave" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="4 dígitos (opcional)" autocomplete="new-password">
+          </div>
+          <div>
+            <label for="clave2">Repite la clave</label>
+            <input id="clave2" name="clave2" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" placeholder="Repite la clave" autocomplete="new-password">
+          </div>
+        </div>
+        <p class="ayuda"><strong>3B nunca te pedirá esta clave por WhatsApp.</strong> Es solo para entrar a “Mis anuncios”. Si no la creas ahora, pídesela a 3B.</p>
+
         <p class="ayuda">Cada anuncio pasa por revisión de 3B antes de publicarse. No necesitas resolver ningún captcha.</p>
 
         <div class="oculto" aria-hidden="true">
@@ -132,10 +144,10 @@
   <footer class="pie">
     <div class="contenedor">
       <p>3B recoge en casa del vendedor y entrega al comprador. El pago se hace al recibir.</p>
-      <p><a href="/">Volver a la tienda</a> · <a href="/mercadito">Ver 3B Mercadito</a></p>
+      <p><a href="/">Volver a la tienda</a> · <a href="/mercadito">Ver 3B Mercadito</a> · <a href="/mercadito/mis-anuncios">Mis anuncios</a></p>
     </div>
   </footer>
 
-  <script src="/particulares.js?v=3" defer></script>
+  <script src="/particulares.js?v=4" defer></script>
 </body>
 </html>

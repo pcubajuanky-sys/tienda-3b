@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7C3AED">
+  <meta name="robots" content="noindex">
+  <title>Mis anuncios — 3B Mercadito</title>
+  <link rel="stylesheet" href="/particulares-vitrina.css">
+  <link rel="stylesheet" href="/mis-anuncios.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="contenedor topbar-in">
+      <a class="marca" href="/mercadito" aria-label="3B Mercadito, inicio">
+        <img class="marca-logo" src="/logo-mercadito.png" alt="3B Mercadito">
+        <span class="marca-sub">3B Mercadito</span>
+      </a>
+      <nav class="topnav" aria-label="Principal">
+        <a href="/mercadito">Ver Mercadito</a>
+        <a href="/" class="btn-volver">← Volver a la tienda</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor mis-main">
+    <section id="login" class="mis-login">
+      <p class="seccion-eyebrow">VENDEDORES</p>
+      <h1>Mis anuncios</h1>
+      <p class="mis-intro">Entra con el teléfono que usaste al publicar y la clave de 4 dígitos que creaste.</p>
+
+      <form id="login-form" novalidate>
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="+53 5555 1234" required>
+
+        <label for="clave">Clave de 4 dígitos</label>
+        <input id="clave" type="password" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="current-password" placeholder="••••" required>
+
+        <button id="entrar" class="btn-principal btn-bloque" type="submit">Entrar</button>
+        <p id="login-error" class="errores" role="alert"></p>
+      </form>
+
+      <div class="mis-aviso">
+        <strong>3B nunca te pedirá un código por WhatsApp para entrar.</strong>
+        <p>Tu clave la creaste tú al publicar. Si alguien te pide un código, es un fraude.</p>
+        <p><a href="https://wa.me/5354978966?text=Hola%2C%20necesito%20ayuda%20con%20mi%20clave%20de%20Mis%20anuncios" target="_blank" rel="noopener">¿Olvidaste tu clave? Escríbenos por WhatsApp</a></p>
+      </div>
+    </section>
+
+    <section id="panel" class="mis-panel" hidden>
+      <div class="mis-cab">
+        <div>
+          <p class="seccion-eyebrow">TUS PUBLICACIONES</p>
+          <h1>Mis anuncios</h1>
+          <p id="mis-telefono" class="mis-intro"></p>
+        </div>
+        <button id="salir" class="btn-mini" type="button">Cerrar sesión</button>
+      </div>
+      <p id="mis-cuenta" class="mis-intro"></p>
+      <div id="mis-lista" class="mis-lista"></div>
+      <p id="mis-vacio" class="vacio" hidden>Todavía no tienes anuncios publicados.</p>
+      <p id="mis-error" class="errores" role="alert"></p>
+    </section>
+  </main>
+
+  <script src="/mis-anuncios.js?v=1" defer></script>
+</body>
+</html>

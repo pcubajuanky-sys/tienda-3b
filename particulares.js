@@ -136,6 +136,8 @@
     if (datos.fotos.length < 1) return 'Pon al menos una foto.';
     if (datos.fotos.length > maxFotos()) return `Máximo ${maxFotos()} fotos.`;
     if (!datos.aceptaDeclaracion) return 'Tienes que marcar la declaración.';
+    if (datos.clave && !/^\d{4}$/.test(datos.clave)) return 'La clave de “Mis anuncios” debe tener 4 dígitos.';
+    if (datos.clave !== datos.clave2) return 'Las dos claves no coinciden.';
     return '';
   }
 
@@ -286,6 +288,8 @@
       descripcion: $('descripcion').value.trim(),
       fotos: estado.fotos.slice(),
       aceptaDeclaracion: $('declaracion').checked,
+      clave: String($('clave').value || '').trim(),
+      clave2: String($('clave2').value || '').trim(),
       website: $('website').value,
     };
 
@@ -312,6 +316,7 @@
           descripcion: datos.descripcion,
           fotos: datos.fotos,
           aceptaDeclaracion: datos.aceptaDeclaracion,
+          clave: datos.clave,
           website: datos.website,
         }),
       });

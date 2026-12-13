@@ -290,6 +290,13 @@ function crearHandler(deps = {}) {
     const v = validarDatos(body, config);
     if (!v.ok) return json(res, 400, { ok: false, errores: v.errores });
 
+    // Clave opcional de "Mis anuncios": solo 4 dígitos. Se guarda en la cola
+    // privada; Stock+ la convierte en hash DESPUÉS de verificar el teléfono.
+    const cuentaClave = String(body.clave == null ? '' : body.clave).trim();
+    if (cuentaClave && !/^\d{4}$/.test(cuentaClave)) {
+      return json(res, 400, { ok: false, error: 'La clave de Mis anuncios debe tener 4 dígitos.' });
+    }
+
     const faltanCloud = ['CLOUDINARY_CLOUD_NAME', 'CLOUDINARY_API_KEY', 'CLOUDINARY_API_SECRET']
       .filter((k) => !String(env[k] || '').trim());
     if (faltanCloud.length) {
@@ -318,6 +325,7 @@ function crearHandler(deps = {}) {
       fotos,
       telefonoVerificado: false,
       captchaOmitido: turnstile.omitido === true,
+      cuentaClave,
       ipHash: hashIp(ip, env),
       ua: limpiar(req.headers && req.headers['user-agent']).slice(0, 200),
     };

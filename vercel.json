@@ -3,6 +3,7 @@
     { "source": "/p/:codigo", "destination": "/api/producto?c=:codigo" },
     { "source": "/vende", "destination": "/vende.html" },
     { "source": "/mercadito", "destination": "/mercadito.html" },
+    { "source": "/mercadito/mis-anuncios", "destination": "/mis-anuncios.html" },
     { "source": "/particulares", "destination": "/mercadito.html" },
     { "source": "/taxi", "destination": "/taxi.html" },
     { "source": "/electripower", "destination": "/electripower.html" },

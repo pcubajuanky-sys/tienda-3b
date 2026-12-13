@@ -1,0 +1,169 @@
+.mis-main {
+  max-width: 900px;
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.mis-login {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.4rem;
+  border: 1px solid var(--linea);
+  border-radius: 22px;
+  background: var(--tarjeta);
+  box-shadow: var(--sombra-suave);
+}
+
+.mis-login h1,
+.mis-panel h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+  letter-spacing: -0.03em;
+}
+
+.mis-intro {
+  margin: 0.35rem 0 1rem;
+  color: var(--gris);
+  font-size: 0.92rem;
+}
+
+.mis-login label {
+  display: block;
+  margin: 0.7rem 0 0.25rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.mis-login input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--tinta);
+  font: inherit;
+}
+
+.mis-login input:focus-visible {
+  outline: 3px solid var(--verde);
+  outline-offset: 2px;
+}
+
+.btn-bloque {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.mis-aviso {
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linea);
+  color: var(--gris);
+  font-size: 0.8rem;
+}
+
+.mis-aviso strong { color: var(--verde-oscuro); }
+.mis-aviso p { margin: 0.35rem 0 0; }
+.mis-aviso a { color: var(--verde); font-weight: 700; }
+
+.mis-cab {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.mis-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.mis-card {
+  overflow: hidden;
+  border: 1px solid var(--linea);
+  border-radius: 18px;
+  background: var(--tarjeta);
+  box-shadow: var(--sombra-suave);
+}
+
+.mis-foto {
+  aspect-ratio: 16 / 10;
+  background: var(--menta);
+}
+
+.mis-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mis-cuerpo { padding: 0.9rem; }
+.mis-cuerpo h2 { margin: 0; font-size: 1rem; }
+.mis-codigo { margin: 0.15rem 0 0; color: var(--gris); font-size: 0.75rem; }
+.mis-precio { margin: 0.35rem 0 0; color: #15803d; font-weight: 800; }
+.mis-meta { margin: 0.25rem 0 0; color: var(--gris); font-size: 0.78rem; }
+
+.mis-estado {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: var(--menta);
+  color: var(--verde-oscuro);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.mis-estado.reservado { background: #fef3c7; color: #92400e; }
+.mis-estado.vendido { background: #dcfce7; color: #14532d; }
+.mis-estado.caducado,
+.mis-estado.retirado,
+.mis-estado.rechazado { background: #fee2e2; color: #991b1b; }
+
+.mis-pie {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.mis-pie a,
+.mis-pie button {
+  min-height: 38px;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--verde-oscuro);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.mis-pie a:hover,
+.mis-pie button:hover { background: var(--menta); border-color: var(--verde); }
+
+.errores {
+  min-height: 1.2rem;
+  margin: 0.6rem 0 0;
+  color: var(--rojo);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 600px) {
+  .mis-main { padding-top: 1rem; }
+  .mis-login { margin: 0.5rem auto; }
+  .mis-cab { align-items: flex-start; }
+}

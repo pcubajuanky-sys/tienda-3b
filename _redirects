@@ -3,6 +3,7 @@
 # Si se cambia una regla aqui o alla, hay que replicarla en el otro archivo.
 /vende  /vende.html  200
 /mercadito  /mercadito.html  200
+/mercadito/mis-anuncios  /mis-anuncios.html  200
 /particulares  /mercadito.html  200
 /taxi  /taxi.html  200
 # La ruta /p/<codigo> NO tiene gemelo aqui: la sirve una funcion de Vercel

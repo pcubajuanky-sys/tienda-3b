@@ -15,8 +15,10 @@ const redirects = fs.readFileSync(path.join(RAIZ, '_redirects'), 'utf8');
 
 test('/mercadito abre la vitrina y /particulares queda como atajo', () => {
   assert.match(vercel, /"source": "\/mercadito", "destination": "\/mercadito\.html"/);
+  assert.match(vercel, /"source": "\/mercadito\/mis-anuncios", "destination": "\/mis-anuncios\.html"/);
   assert.match(vercel, /"source": "\/particulares", "destination": "\/mercadito\.html"/);
   assert.match(redirects, /^\/mercadito\s+\/mercadito\.html\s+200/m);
+  assert.match(redirects, /^\/mercadito\/mis-anuncios\s+\/mis-anuncios\.html\s+200/m);
   assert.match(redirects, /^\/particulares\s+\/mercadito\.html\s+200/m);
 });
 
