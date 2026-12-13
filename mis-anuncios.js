@@ -62,6 +62,7 @@
         <p class="mis-codigo">${esc(a.codigo)} · ${esc(fecha(a.creado))}</p>
         <p class="mis-precio">${esc(precio(a))}</p>
         <p class="mis-meta">${esc(a.cat)} · ${esc(a.zona)}</p>
+        <p class="mis-meta">Disponibles: ${esc(String(a.stockDisponible != null ? a.stockDisponible : 1))}${a.stockCantidad ? ` de ${esc(String(a.stockCantidad))}` : ''}</p>
         <span class="mis-estado ${esc(a.status)}">${esc(estado(a))}</span>
         <div class="mis-pie">
           <a href="${esc(url)}" target="_blank" rel="noopener">Ver ficha</a>
