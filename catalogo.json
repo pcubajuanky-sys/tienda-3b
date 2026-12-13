@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T00:45:22.171Z",
+  "generado": "2026-12-13T00:50:22.001Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1234,13 +1234,11 @@
         ]
       },
       "maxOpciones": {
+        "NEGRO": 1,
         "AZUL": 2,
         "BLANCO CON GRIS": 5,
         "AMARILLO": 6
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1289,7 +1287,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 1,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1777,11 +1775,9 @@
       },
       "maxOpciones": {
         "S / CELESTE": 1,
+        "S / VERDE CLARO": 1,
         "S / BLANCO HUESO": 1
       },
-      "esperaOpciones": [
-        "S / VERDE CLARO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2338,7 +2334,6 @@
           "Colores"
         ],
         "opciones": [
-          "AZUL OSCURO",
           "VERDE",
           "BEIGE",
           "ROJO",
@@ -2347,19 +2342,17 @@
         ],
         "agotadas": [
           "NEGRO",
-          "GRIS"
+          "GRIS",
+          "AZUL OSCURO"
         ]
       },
       "maxOpciones": {
         "VERDE": 1,
         "BEIGE": 1,
+        "ROJO": 1,
+        "VINO": 1,
         "ROSA": 1
       },
-      "esperaOpciones": [
-        "AZUL OSCURO",
-        "ROJO",
-        "VINO"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5805,11 +5798,11 @@
           "I",
           "K",
           "N",
-          "O",
           "P"
         ],
         "agotadas": [
-          "L"
+          "L",
+          "O"
         ]
       },
       "maxOpciones": {
@@ -5819,12 +5812,9 @@
         "G": 1,
         "I": 1,
         "K": 1,
-        "N": 1
+        "N": 1,
+        "P": 1
       },
-      "esperaOpciones": [
-        "O",
-        "P"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6725,22 +6715,19 @@
         ],
         "opciones": [
           "NEGRO / S",
-          "GRIS / S",
-          "GRIS / L"
+          "GRIS / S"
         ],
         "agotadas": [
           "NEGRO / M",
           "NEGRO / L",
-          "GRIS / M"
+          "GRIS / M",
+          "GRIS / L"
         ]
       },
       "maxOpciones": {
         "NEGRO / S": 1,
         "GRIS / S": 1
       },
-      "esperaOpciones": [
-        "GRIS / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6779,7 +6766,6 @@
           "BEIGE / M",
           "VERDE / S",
           "VERDE / M",
-          "VERDE / L",
           "ROJO / S",
           "ROJO / M",
           "ROJO / L",
@@ -6789,6 +6775,9 @@
           "AZUL MARINO / S",
           "AZUL MARINO / M",
           "AZUL MARINO / L"
+        ],
+        "agotadas": [
+          "VERDE / L"
         ]
       },
       "maxOpciones": {
@@ -6807,12 +6796,9 @@
         "AZUL / M": 1,
         "AZUL / L": 1,
         "AZUL MARINO / S": 1,
-        "AZUL MARINO / M": 1
+        "AZUL MARINO / M": 1,
+        "AZUL MARINO / L": 1
       },
-      "esperaOpciones": [
-        "VERDE / L",
-        "AZUL MARINO / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6928,27 +6914,6 @@
       },
       "envioGratis": true,
       "creado": 1793997729489
-    },
-    {
-      "id": "p_1792719971889",
-      "codigo": "EW26",
-      "name": "Pulover de hombres \"Perro mejor amigo\"",
-      "cat": "Pulóveres y Ropa de Hombre",
-      "subcat": "",
-      "notes": "Tela algodonada elastizada",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792719851/productos/jef8mcbd3ew2cdk00h1v.jpg",
-      "precioUSD": 6,
-      "precioCUP": 5880,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1792719971889
     },
     {
       "id": "p_1793997236819",
@@ -7312,7 +7277,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7596,7 +7561,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055390/productos/prxoyj5aai8ea5qdnmfn.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055399/productos/cvxc1via4jynxjxpvrdr.jpg"
       ],
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -9330,6 +9295,12 @@
       "codigo": "KAVV",
       "name": "Pulover de hombre letra \"J'",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791836834/productos/dd4oggnothhnu08vqclx.jpg",
+      "cat": "Pulóveres y Ropa de Hombre"
+    },
+    {
+      "codigo": "EW26",
+      "name": "Pulover de hombres \"Perro mejor amigo\"",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792719851/productos/jef8mcbd3ew2cdk00h1v.jpg",
       "cat": "Pulóveres y Ropa de Hombre"
     },
     {
