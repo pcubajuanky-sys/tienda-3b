@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797093199048,
+  "generado": 1797124057379,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,23 @@
     }
   ],
   "items": [
+    {
+      "codigo": "EWG7",
+      "nombre": "Breke DC para Tu instalacion solar",
+      "precio": 12,
+      "moneda": "USD",
+      "cat": "Herramientas",
+      "catId": "herramientas",
+      "estado": "nuevo",
+      "zona": "Centro",
+      "descripcion": "Brekes de DC de 16,20,25,32,40,50,63ah y demas",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797123908/particulares/j7gdzdq0melpaxbkq1yz.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797123908/particulares/cqclbgv0opc7nmurch6z.jpg"
+      ],
+      "creado": 1797123908540,
+      "publicado": 1797124054373
+    },
     {
       "codigo": "9E33",
       "nombre": "Mani",
