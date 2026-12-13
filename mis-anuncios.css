@@ -180,6 +180,52 @@
 .mis-acciones button:hover { background: var(--menta); border-color: var(--verde); }
 .mis-acciones button:disabled { opacity: 0.6; cursor: wait; }
 
+.mis-stock {
+  margin-top: 0.6rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--linea);
+}
+
+.mis-stock label {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--gris);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.mis-stock-fila {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.mis-stock-fila input {
+  width: 70px;
+  min-height: 38px;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--tinta);
+  font: inherit;
+}
+
+.mis-stock-fila button {
+  min-height: 38px;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--verde-oscuro);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mis-stock-fila button:hover { background: var(--menta); border-color: var(--verde); }
+.mis-stock-fila button:disabled { opacity: 0.6; cursor: wait; }
+
 .mis-aviso-accion {
   min-height: 1.1rem;
   margin: 0.35rem 0 0;

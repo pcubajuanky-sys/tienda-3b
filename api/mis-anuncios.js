@@ -62,8 +62,12 @@ module.exports = async function handler(req, res) {
 
   const accion = String(body.accion || '').trim();
   const codigo = String(body.codigo || '').trim().toUpperCase();
-  if (!['renovar', 'vendido', 'retirar'].includes(accion) || !/^[A-Z0-9]{4,8}$/.test(codigo)) {
+  const cantidad = Math.floor(Number(body.cantidad));
+  if (!['renovar', 'vendido', 'retirar', 'stock'].includes(accion) || !/^[A-Z0-9]{4,8}$/.test(codigo)) {
     return json(res, 400, { ok: false, error: 'Acción inválida.' });
+  }
+  if (accion === 'stock' && (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 99)) {
+    return json(res, 400, { ok: false, error: 'La cantidad debe ser un número entre 1 y 99.' });
   }
 
   try {
@@ -74,18 +78,21 @@ module.exports = async function handler(req, res) {
 
     const permitido = (accion === 'renovar' && anuncio.status === 'caducado')
       || (accion === 'vendido' && ['publicado', 'reservado'].includes(anuncio.status))
-      || (accion === 'retirar' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status));
+      || (accion === 'retirar' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status))
+      || (accion === 'stock' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status));
     if (!permitido) return json(res, 409, { ok: false, error: 'Ese anuncio ya no permite esa acción.' });
 
     const nombre = `${Date.now()}-${crypto.randomBytes(5).toString('hex')}.json`;
-    await auth.escribirRepo(process.env, `acciones-mercadito/${nombre}`, {
+    const accionGuardada = {
       v: 1,
       telefono: v.telefono,
       codigo,
       accion,
       ts: Date.now(),
       origen: 'mis-anuncios',
-    }, `mercadito: ${accion} ${codigo}`);
+    };
+    if (accion === 'stock') accionGuardada.cantidad = cantidad;
+    await auth.escribirRepo(process.env, `acciones-mercadito/${nombre}`, accionGuardada, `mercadito: ${accion} ${codigo}`);
     return json(res, 202, { ok: true, mensaje: 'Acción recibida. Se aplicará en el próximo minuto.' });
   } catch (e) {
     return json(res, 502, { ok: false, error: 'No pude procesar la acción. Inténtalo de nuevo.' });

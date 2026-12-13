@@ -52,6 +52,18 @@
     return botones.length ? `<div class="mis-acciones">${botones.join('')}</div>` : '';
   }
 
+  function editorStock(a) {
+    if (!['publicado', 'reservado', 'pausado'].includes(a.status)) return '';
+    const n = Math.max(0, Math.floor(Number(a.stockDisponible != null ? a.stockDisponible : 1)));
+    return `<div class="mis-stock">
+      <label>Unidades disponibles</label>
+      <div class="mis-stock-fila">
+        <input type="number" min="1" max="99" step="1" value="${n || 1}" data-stock-input="${esc(a.codigo)}">
+        <button type="button" data-stock-guardar="${esc(a.codigo)}">Guardar</button>
+      </div>
+    </div>`;
+  }
+
   function tarjeta(a) {
     const foto = Array.isArray(a.fotos) && a.fotos[0] ? a.fotos[0] : '';
     const url = new URL(`/mercadito?codigo=${encodeURIComponent(a.codigo || '')}`, location.origin).href;
@@ -69,6 +81,7 @@
           <button type="button" data-copiar="${esc(url)}">Copiar enlace</button>
         </div>
         ${accionesDe(a)}
+        ${editorStock(a)}
       </div>
     </article>`;
   }
@@ -145,6 +158,34 @@
   });
 
   $('mis-lista').addEventListener('click', async (evento) => {
+    const guardar = evento.target.closest('[data-stock-guardar]');
+    if (guardar) {
+      const codigo = guardar.dataset.stockGuardar;
+      const input = document.querySelector(`[data-stock-input="${codigo}"]`);
+      const cantidad = Math.floor(Number(input && input.value));
+      if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 99) {
+        $('mis-aviso').textContent = 'La cantidad debe ser entre 1 y 99.';
+        return;
+      }
+      guardar.disabled = true;
+      guardar.textContent = 'Guardando…';
+      try {
+        const r = await fetch('/api/mis-anuncios', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ codigo, accion: 'stock', cantidad }),
+        });
+        const j = await r.json();
+        if (!r.ok || !j.ok) throw new Error(j.error || 'No pude guardar la cantidad.');
+        $('mis-aviso').textContent = j.mensaje || 'Cantidad enviada. Se aplicará en el próximo minuto.';
+        setTimeout(cargar, 5000);
+      } catch (e) {
+        $('mis-aviso').textContent = e.message || 'No pude guardar la cantidad.';
+        guardar.disabled = false;
+        guardar.textContent = 'Guardar';
+      }
+      return;
+    }
     const accion = evento.target.closest('[data-accion]');
     if (accion) {
       const codigo = accion.dataset.codigo;
