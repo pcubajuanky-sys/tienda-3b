@@ -122,7 +122,12 @@
     const s = String(valor || '').trim();
     if (!s || !/^[+()\d\s-]+$/.test(s)) return false;
     const digitos = s.replace(/\D/g, '');
-    return digitos.length >= 7 && digitos.length <= 15;
+    if (digitos.length < 7 || digitos.length > 15) return false;
+    // El móvil cubano son 8 dígitos y empieza por 5. Un 6 suele ser fijo y no
+    // tiene WhatsApp; se avisa antes de mandar el alta a revisión.
+    const nacional = digitos.startsWith('53') ? digitos.slice(2) : digitos;
+    if (nacional.length === 8 && !nacional.startsWith('5')) return false;
+    return true;
   }
 
   function validarCliente(datos) {
@@ -132,7 +137,7 @@
     if (!datos.estado) return 'Elige si es nuevo o usado.';
     if (datos.zona.length < 2) return 'Escribe la zona.';
     if (datos.direccion.length < 5) return 'Escribe la dirección de recogida.';
-    if (!telefonoValido(datos.telefono)) return 'El teléfono no es válido.';
+    if (!telefonoValido(datos.telefono)) return 'El teléfono no es válido. Usa tu móvil cubano: 8 dígitos y empieza por 5.';
     if (datos.fotos.length < 1) return 'Pon al menos una foto.';
     if (datos.fotos.length > maxFotos()) return `Máximo ${maxFotos()} fotos.`;
     if (!datos.aceptaDeclaracion) return 'Tienes que marcar la declaración.';
