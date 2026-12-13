@@ -365,13 +365,33 @@
     const item = porCodigo(codigo);
     if (!item) return;
     estado.actual = item;
-    $('pedido-resumen').textContent = `Vas a pedir «${item.nombre}» por ${precioTexto(item)}.`;
+    const stock = Math.max(1, Math.min(99, Math.floor(Number(item.stockDisponible != null ? item.stockDisponible : item.stockCantidad) || 1)));
+    $('p-cantidad').max = String(stock);
+    $('p-cantidad').value = '1';
+    $('p-stock').textContent = stock === 1 ? 'Queda 1 unidad' : `Quedan ${stock} unidades`;
+    actualizarTotalPedido();
     $('pedido-form').hidden = false;
     $('pedido-ok').hidden = true;
     $('p-error').textContent = '';
     $('pedido').hidden = false;
     actualizarScroll();
     $('p-nombre').focus();
+  }
+
+  function actualizarTotalPedido() {
+    const item = estado.actual;
+    if (!item) return;
+    const cantidad = Math.max(1, Math.floor(Number($('p-cantidad').value) || 1));
+    const max = Number($('p-cantidad').max) || 1;
+    const n = Math.min(max, cantidad);
+    const precio = Number(item.precio) || 0;
+    const moneda = item.moneda === 'USD' ? 'USD' : 'CUP';
+    const total = precio * n;
+    const fmt = moneda === 'USD'
+      ? `$${total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} USD`
+      : `${total.toLocaleString('es-MX')} CUP`;
+    $('pedido-resumen').textContent = `Vas a pedir «${item.nombre}» × ${n}.`;
+    if ($('p-total')) $('p-total').textContent = `Artículo: ${fmt} + mensajería`;
   }
 
   function cerrarPedido() {
@@ -530,6 +550,7 @@
   $('compartir-wa').addEventListener('click', compartirWhatsApp);
   $('compartir-fb').addEventListener('click', compartirFacebook);
   $('compartir-link').addEventListener('click', compartirEnlace);
+  $('p-cantidad').addEventListener('input', actualizarTotalPedido);
 
   document.addEventListener('keydown', (evento) => {
     if (evento.key !== 'Escape') return;
@@ -544,9 +565,16 @@
     const direccion = $('p-dir').value.trim();
     const zona = $('p-zona') ? $('p-zona').value.trim() : '';
     const horario = $('p-horario').value;
+    const cantidad = Math.floor(Number($('p-cantidad').value) || 1);
+    const maxCantidad = Number($('p-cantidad').max) || 1;
     const error = $('p-error');
     error.textContent = '';
 
+    if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > maxCantidad) {
+      error.textContent = maxCantidad === 1 ? 'Solo hay 1 unidad disponible.' : `Elige entre 1 y ${maxCantidad} unidades.`;
+      $('p-cantidad').focus();
+      return;
+    }
     if (nombre.length < 2) {
       error.textContent = 'Escribe tu nombre.';
       $('p-nombre').focus();
@@ -593,6 +621,7 @@
           direccion,
           zona,
           horario,
+          cantidad,
           nota: '',
           ref: estado.ref,
           website: '',

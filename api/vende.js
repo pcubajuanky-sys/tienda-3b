@@ -75,6 +75,11 @@ function validarDatos(body, config = CONFIG) {
   const descripcion = limpiar(b.descripcion);
   if (descripcion.length > 300) errores.push('La descripción no puede pasar de 300 caracteres.');
 
+  const cantidad = Math.floor(Number(b.cantidad == null ? 1 : b.cantidad));
+  if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 99) {
+    errores.push('La cantidad disponible debe ser un número entre 1 y 99.');
+  }
+
   if (b.aceptaDeclaracion !== true) errores.push('Falta la declaración del vendedor.');
 
   const fotos = Array.isArray(b.fotos) ? b.fotos : [];
@@ -106,6 +111,7 @@ function validarDatos(body, config = CONFIG) {
       direccion,
       telefono,
       descripcion,
+      cantidad,
       fotos,
       aceptaDeclaracion: b.aceptaDeclaracion === true,
     },

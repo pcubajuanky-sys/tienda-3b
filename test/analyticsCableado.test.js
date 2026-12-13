@@ -20,7 +20,7 @@ test('las tres cáscaras cargan analytics.js antes de app.js', () => {
 test('el service worker cachea analytics.js y subió la versión', () => {
   const sw = leer('sw.js');
   assert.ok(sw.includes("'/analytics.js'"), 'falta analytics.js en ARMAZON');
-  assert.ok(sw.includes("const CACHE = 'tienda-3b-v79'"));
+  assert.ok(sw.includes("const CACHE = 'tienda-3b-v80'"));
 });
 
 test('app.js mide producto, carrito, checkout, búsquedas y compartir', () => {

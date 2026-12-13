@@ -186,6 +186,13 @@
       <h2 id="pedido-titulo">Pedir con 3B</h2>
       <p id="pedido-resumen" class="pedido-resumen"></p>
       <form id="pedido-form" novalidate>
+        <label for="p-cantidad">Cantidad</label>
+        <div class="cantidad-fila">
+          <input id="p-cantidad" type="number" min="1" max="1" step="1" value="1" inputmode="numeric" required>
+          <span id="p-stock" class="p-stock"></span>
+        </div>
+        <p id="p-total" class="pedido-total"></p>
+
         <label for="p-nombre">Nombre</label>
         <input id="p-nombre" type="text" required autocomplete="name" placeholder="Tu nombre">
 
@@ -223,6 +230,6 @@
     </div>
   </div>
 
-  <script src="/particulares-vitrina.js?v=3" defer></script>
+  <script src="/particulares-vitrina.js?v=4" defer></script>
 </body>
 </html>

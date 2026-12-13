@@ -109,6 +109,15 @@ test('la ficha se puede compartir a WhatsApp, Facebook, foto y enlace', () => {
   assert.match(css, /\.compartir-btn\s*\{[^}]*border-radius:\s*999px/s);
 });
 
+test('el pedido elige cantidad y respeta el stock disponible', () => {
+  assert.match(html, /id="p-cantidad"/);
+  assert.match(html, /id="p-stock"/);
+  assert.match(html, /id="p-total"/);
+  assert.match(js, /stockDisponible/);
+  assert.match(js, /cantidad/);
+  assert.match(js, /actualizarTotalPedido/);
+});
+
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
 });

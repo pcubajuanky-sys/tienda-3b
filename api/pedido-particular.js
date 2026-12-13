@@ -43,6 +43,10 @@ function validarPedido(body) {
   if (zona.length < 2) errores.push('Elige la zona de entrega.');
   const horario = limpiar(b.horario, 80);
   if (horario.length < 2) errores.push('Elige un horario para recibir.');
+  const cantidad = Math.floor(Number(b.cantidad == null ? 1 : b.cantidad));
+  if (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 99) {
+    errores.push('La cantidad debe ser un número entre 1 y 99.');
+  }
   const nota = limpiar(b.nota, 200);
   const ref = limpiar(b.ref, 12).toUpperCase();
   if (ref && !/^[A-Z0-9]{2,12}$/.test(ref)) errores.push('El código de gestor no es válido.');
@@ -50,7 +54,7 @@ function validarPedido(body) {
   return {
     ok: errores.length === 0,
     errores,
-    datos: { codigo, nombre, telefono, direccion, zona, horario, nota, ref },
+    datos: { codigo, nombre, telefono, direccion, zona, horario, cantidad, nota, ref },
   };
 }
 

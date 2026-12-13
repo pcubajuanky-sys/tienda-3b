@@ -130,6 +130,7 @@
   function validarCliente(datos) {
     if (datos.nombre.length < 3) return 'El nombre del artículo es demasiado corto.';
     if (!Number.isFinite(datos.precio) || datos.precio < 1) return 'Pon un precio válido.';
+    if (!Number.isInteger(datos.cantidad) || datos.cantidad < 1 || datos.cantidad > 99) return 'La cantidad debe ser un número entre 1 y 99.';
     if (!datos.cat) return 'Elige una categoría.';
     if (!datos.estado) return 'Elige si es nuevo o usado.';
     if (datos.zona.length < 2) return 'Escribe la zona.';
@@ -281,6 +282,7 @@
     const datos = {
       nombre: $('nombre').value.trim(),
       precio: Number($('precio').value),
+      cantidad: Number($('cantidad').value),
       moneda: $('moneda').value,
       cat: $('cat').value,
       estado: $('estado').value,
@@ -309,6 +311,7 @@
         body: JSON.stringify({
           nombre: datos.nombre,
           precio: datos.precio,
+          cantidad: datos.cantidad,
           moneda: datos.moneda,
           cat: datos.cat,
           estado: datos.estado,

@@ -1230,6 +1230,31 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
   font-weight: 600;
 }
 
+.cantidad-fila {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.cantidad-fila input {
+  width: 90px !important;
+  min-height: 44px;
+  margin-top: 0.3rem;
+}
+
+.p-stock {
+  margin-top: 0.3rem;
+  color: var(--gris);
+  font-size: 0.78rem;
+}
+
+.pedido-total {
+  margin: 0.35rem 0 0.2rem;
+  color: var(--verde-oscuro);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
 #pedido-form label {
   display: block;
   margin-top: 0.8rem;
