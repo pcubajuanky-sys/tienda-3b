@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T18:47:18.461Z",
+  "generado": "2026-12-13T21:04:25.861Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1176,7 +1176,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796943494/productos/qbwtvszg1nuyr2vcqvgr.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -4860,7 +4860,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 6,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7329,7 +7329,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
