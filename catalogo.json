@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T22:45:21.714Z",
+  "generado": "2026-12-13T00:25:22.049Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1268,10 +1268,12 @@
         ],
         "opciones": [
           "NEGRO",
-          "ROSA",
           "AZUL",
           "BLANCO CON GRIS",
           "AMARILLO"
+        ],
+        "agotadas": [
+          "ROSA"
         ]
       },
       "maxOpciones": {
@@ -1280,8 +1282,7 @@
         "AMARILLO": 6
       },
       "esperaOpciones": [
-        "NEGRO",
-        "ROSA"
+        "NEGRO"
       ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -2467,47 +2468,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1796586156339
-    },
-    {
-      "id": "p_1792294682081",
-      "codigo": "VQ93",
-      "name": "Cintos finos de mujer",
-      "cat": "Gafas y Accesorios",
-      "subcat": "",
-      "notes": "Variedad de diseños de cinturones de mujer\nMedidas: Entre 1.2 y 1.6cm de ancho y 105cm de largo",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792294486/productos/qzzq64eve7avlh6k1n6c.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792294517/productos/repccjnnucigamomlz26.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792294523/productos/rfh8e1hazkti0kg6w7yk.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Diseño"
-        ],
-        "opciones": [
-          "C"
-        ],
-        "agotadas": [
-          "A",
-          "B",
-          "E"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1792294682081,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
     },
     {
       "id": "p_1787947439148",
@@ -5911,32 +5871,6 @@
       "creado": 1791633427118
     },
     {
-      "id": "p_1795061567569",
-      "codigo": "PR93",
-      "name": "Pareja de neblineros diseño Búho",
-      "cat": "Motos y Bicicletas",
-      "subcat": "",
-      "notes": "2pcs Faros de Motocicleta de Doble Color Diseño Búho 4 Modos Focos Auxiliares Scooter de Motocicleta Lámpara Antiniebla Luces de Circulación, Luces de Motocicleta, Accesorios de Motocicleta, Iluminación de Motocicleta, Luces de Motocicleta Elegantes, Diseño de Luz de Búho, Luz Resistente a la Intemperie",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061443/productos/jczniwdpwaf4llcuitlv.jpg",
-      "precioUSD": 13,
-      "precioCUP": 12740,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061449/productos/vck5lw39zrg7cvogbm0a.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061455/productos/hjunjcwh1urc9l1qfwvn.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061463/productos/xdf1zsumpplw8r8cvakb.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1795061567569
-    },
-    {
       "id": "p_1785012145699",
       "codigo": "SFQC",
       "name": "Pareja de Neblineros sin conmutador",
@@ -7517,12 +7451,12 @@
           "Diseño"
         ],
         "opciones": [
-          "D",
           "E"
         ],
         "agotadas": [
           "A",
           "C",
+          "D",
           "G",
           "H"
         ]
@@ -7530,9 +7464,6 @@
       "maxOpciones": {
         "E": 2
       },
-      "esperaOpciones": [
-        "D"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7569,57 +7500,23 @@
           "HELADO",
           "CONEJO",
           "CACHORRO",
-          "POLLITO",
+          "POLLITO"
+        ],
+        "agotadas": [
           "ASTRONAUTA"
         ]
       },
       "maxOpciones": {
         "HELADO": 3,
-        "CACHORRO": 1,
+        "CONEJO": 1,
+        "CACHORRO": 2,
         "POLLITO": 3
       },
-      "esperaOpciones": [
-        "CONEJO",
-        "ASTRONAUTA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1794059743222
-    },
-    {
-      "id": "p_1788199586927",
-      "codigo": "AUAQ",
-      "name": "Relojes digitales de niños colores fuertes",
-      "cat": "Niños y Escuela",
-      "subcat": "",
-      "notes": "Hermosos diseños y colores.\nTodos disponibles a excepción del negro astronauta",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791641462/productos/ywhlxrewc4vm3cx1rt4f.jpg",
-      "precioUSD": 1.75,
-      "precioCUP": 1715,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Diseño"
-        ],
-        "opciones": [
-          "C"
-        ],
-        "agotadas": [
-          "A",
-          "D",
-          "F"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1788199586927
     },
     {
       "id": "p_1788151078303",
@@ -8725,6 +8622,12 @@
       "cat": "Gafas y Accesorios"
     },
     {
+      "codigo": "VQ93",
+      "name": "Cintos finos de mujer",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792294486/productos/qzzq64eve7avlh6k1n6c.jpg",
+      "cat": "Gafas y Accesorios"
+    },
+    {
       "codigo": "KYGQ",
       "name": "Cintos finos variados",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787756837/productos/sxwqjer7oekvpoxsp8ky.jpg",
@@ -9343,6 +9246,12 @@
       "cat": "Motos y Bicicletas"
     },
     {
+      "codigo": "PR93",
+      "name": "Pareja de neblineros diseño Búho",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061443/productos/jczniwdpwaf4llcuitlv.jpg",
+      "cat": "Motos y Bicicletas"
+    },
+    {
       "codigo": "W7BG",
       "name": "Pareja de Pellizcos medianos negros",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792706088/productos/apwy8zxlsjbe04kreobw.jpg",
@@ -9553,6 +9462,12 @@
       "cat": "Relojes y Prendas"
     },
     {
+      "codigo": "AUAQ",
+      "name": "Relojes digitales de niños colores fuertes",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791641462/productos/ywhlxrewc4vm3cx1rt4f.jpg",
+      "cat": "Niños y Escuela"
+    },
+    {
       "codigo": "QW8P",
       "name": "Repuestos de máquina de afeitar",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782340949/productos/icgyi1gsdr1hd3mrng2u.jpg",
@@ -9731,15 +9646,6 @@
         "e": 5,
         "t": "Muy práctico y de buena calidad, además de grande!",
         "f": "2026-12-02",
-        "v": true
-      }
-    ],
-    "VQ93": [
-      {
-        "nombre": "Cliente",
-        "e": 5,
-        "t": "Me compré uno y me encantó, brinda mucha elegancia al vestuario tanto en pantalones como vestidos y tienen buena calidad...los recomiendoo!!!🥰",
-        "f": "2026-12-03",
         "v": true
       }
     ],
