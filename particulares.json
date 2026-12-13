@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797194801516,
+  "generado": 1797196872135,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,23 +92,6 @@
     }
   ],
   "items": [
-    {
-      "codigo": "P8S8",
-      "nombre": "Asiento deportivo negro",
-      "precio": 6,
-      "moneda": "USD",
-      "cat": "Deportes",
-      "catId": "deportes",
-      "estado": "usado",
-      "zona": "SAB",
-      "descripcion": "🚴‍♂️🔥 ¡RENUEVA EL ASIENTO DE TU BICICLETA! ¿Buscas darle un nuevo estilo a tu bici? 😎 Tenemos disponible este asiento deportivo negro, con un diseño moderno, detalles antideslizantes y acabado elegante. ✅ Diseño deportivo. ✅ Superficie texturizada. ✅ Estructura con rieles metálicos. ✅ Ideal para",
-      "fotos": [
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797194658/particulares/p3wihjdwzmsrqjiz4wsr.jpg",
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797194658/particulares/avpocgmgf48x5y3jmjel.jpg"
-      ],
-      "creado": 1797194658342,
-      "publicado": 1797194799388
-    },
     {
       "codigo": "FBBX",
       "nombre": "Camiseta de Fútbol",
