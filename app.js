@@ -74,6 +74,10 @@ function normaliza(s) {
   return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 }
 
+function metrica(nombre, datos) {
+  try { if (window.TiendaAnalytics) window.TiendaAnalytics.evento(nombre, datos || {}); } catch (e) { /* nunca rompe la tienda */ }
+}
+
 function escapeHtml(s) {
   return (s || '').toString()
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -1171,6 +1175,17 @@ function renderGrid() {
   // para no duplicar ids. Al buscar o filtrar no hay carrusel, así que entran.
   const base = buscando ? items : items.filter((p) => !p.destacado);
   const lista = window.Orden.ordenar(window.Orden.filtrar(base, soloEnvioGratis), ordenSel);
+  // Búsquedas sin resultado: solo una vez por combinación de búsqueda/filtros, para no
+  // llenar la analítica con el mismo evento cada vez que se repinta la parrilla.
+  if (buscando && lista.length === 0) {
+    const claveBusqueda = busqueda.trim().toLowerCase() + '|' + filtroCat + '|' + (filtroOferta ? 'oferta' : '') + '|' + (soloEnvioGratis ? 'envio' : '');
+    if (window.__ultimaBusquedaSinResultados !== claveBusqueda) {
+      window.__ultimaBusquedaSinResultados = claveBusqueda;
+      metrica('busqueda_sin_resultados', { q: busqueda.trim(), cat: filtroCat || '' });
+    }
+  } else {
+    window.__ultimaBusquedaSinResultados = '';
+  }
   // El aviso de «sin resultados» se decide con la lista FINAL, ya filtrada y ordenada, y
   // el chip de mensajería cuenta como filtro: si no, al dejar la parrilla vacía solo con
   // el chip, el cliente se queda ante una pantalla en blanco sin explicación.
@@ -1507,6 +1522,7 @@ function neveraHtml(p) {
 function mostrarDetalle(id) {
   const p = (CAT.items || []).find((x) => x.id === id);
   if (!p) return;
+  metrica('producto_visto', { codigo: p.codigo, cat: p.cat, negocio: p.negocio || '3b' });
   productoModal = id;
   recientes = window.Buscar.anotarReciente(recientes, id);
   guardarRecientes();
@@ -1756,6 +1772,7 @@ function compartirWhatsApp() {
   const p = productoDe(productoModal);
   if (!p) return;
   const url = urlProducto(p);
+  metrica('compartir_whatsapp', { codigo: p.codigo });
   // wa.me SIN numero: WhatsApp pregunta a quien, y el gestor elige chat, grupo o estado.
   window.open('https://wa.me/?text=' + encodeURIComponent(textoCompartir(p, url)), '_blank', 'noopener');
 }
@@ -1764,6 +1781,7 @@ function compartirFacebook() {
   const p = productoDe(productoModal);
   if (!p) return;
   const url = urlProducto(p);
+  metrica('compartir_facebook', { codigo: p.codigo });
   // El orden importa y no es casual:
   // 1) la copia se LANZA ya, mientras el documento sigue enfocado (si se hiciera
   //    despues de abrir la ventana, el portapapeles falla por falta de foco);
@@ -1782,6 +1800,7 @@ function compartirFacebook() {
 function compartirEnlace() {
   const p = productoDe(productoModal);
   if (!p) return;
+  metrica('compartir_enlace', { codigo: p.codigo });
   copiarAlPortapapeles(urlProducto(p))
     .then((ok) => avisoCompartir(ok ? 'Enlace copiado' : 'No se pudo copiar el enlace'));
 }
@@ -1793,6 +1812,7 @@ function compartirEnlace() {
 async function compartirFoto() {
   const p = productoDe(productoModal);
   if (!p) return;
+  metrica('compartir_foto', { codigo: p.codigo });
   const boton = document.getElementById('compartir-foto');
   // Solo se LANZA aqui; su resultado (true/false) se espera al final para no mentir en el aviso.
   const copia = copiarAlPortapapeles(textoCompartir(p, urlProducto(p)));
@@ -1917,6 +1937,8 @@ function addCarrito(clave) {
   if (tope !== null && (base[clave] || 0) >= tope) { refrescarAcciones(id); return; }   // el + ya sale apagado: esto es la red
   base[clave] = (base[clave] || 0) + 1;
   if (!soloEste) guardarCarrito();   // en modo solo NO se toca el carrito guardado
+  const prod = productoDe(id);
+  metrica('agregar_carrito', { codigo: prod ? prod.codigo : '', cat: prod ? prod.cat : '', clave });
   refrescarAcciones(idDeClave(clave)); renderCarrito();
 }
 
@@ -2887,7 +2909,7 @@ function vaciarPedido() {
   limpiarCarrito();
 }
 
-function abrirCarrito() { abrirCapa({ tipo: 'carrito' }); }
+function abrirCarrito() { metrica('abrir_carrito'); abrirCapa({ tipo: 'carrito' }); }
 function cerrarCarrito() { pedirCierreCapa('carrito'); }
 
 // Pinta el carrito. NO toca el historial: la llama sincronizarCapas.
@@ -3265,6 +3287,11 @@ function enviarPorWhatsApp(ev) {
   const textoPedido = window.Buzon.conCodigo(lineas.join('\n'), idBuzon);
   window.Buzon.enviar('pedido', idBuzon, textoPedido);
   window.open(`https://api.whatsapp.com/send?phone=${destino}&text=${encodeURIComponent(textoPedido)}`, '_blank');
+  metrica('pedido_whatsapp', {
+    unidades: unidadesEnCarrito(),
+    lineas: items.length,
+    vendedor: v ? v.code : '',
+  });
 
   // Ya se fue a WhatsApp. Ahora si: guardar sus datos si lo pidio, y dejar la marca para
   // preguntarle al volver si llego a enviarlo.
@@ -3378,8 +3405,12 @@ function renderFooterExtra() {
   if (t.email && t.email.trim()) {
     piezas.push(`<a class="footer-link" href="mailto:${escapeHtml(t.email)}">✉️ ${escapeHtml(t.email)}</a>`);
   }
+  // Instalar la tienda (2026-12-13). El botón se esconde solo si ya está instalada o el
+  // navegador no ofrece instalación; nunca ocupa espacio en balde.
+  piezas.push('<button type="button" class="footer-link" id="pie-instalar" hidden>📲 Instalar tienda</button>');
   links.innerHTML = piezas.join('');
   contactoSec.hidden = piezas.length === 0;
+  pintarBotonInstalar();
 
   document.getElementById('footer-grid').hidden = !tieneQuienes && !tieneZonas && piezas.length === 0;
 }
@@ -3522,7 +3553,71 @@ async function revalidarCierre() {
   await cargarCatalogo();
 }
 
+// ── Instalar la tienda como app (2026-12-13) ──
+// La PWA ya existe (manifest + service worker). Esto solo FACILITA instalarla desde el pie.
+let pwaPromptEvent = null;
+let pwaInstalada = false;
+
+function pwaEnModoApp() {
+  try {
+    return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  } catch (e) { return false; }
+}
+
+function pwaEsIOS() {
+  const ua = String(navigator.userAgent || '');
+  return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+
+function pintarBotonInstalar() {
+  const b = document.getElementById('pie-instalar');
+  if (!b) return;
+  const mostrar = !pwaInstalada && !pwaEnModoApp() && (!!pwaPromptEvent || pwaEsIOS());
+  b.hidden = !mostrar;
+  if (mostrar) b.textContent = '📲 Instalar tienda';
+}
+
+function initInstaladorPWA() {
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    pwaPromptEvent = e;
+    metrica('instalar_pwa_disponible');
+    pintarBotonInstalar();
+  });
+  window.addEventListener('appinstalled', () => {
+    pwaInstalada = true;
+    pwaPromptEvent = null;
+    metrica('instalar_pwa_instalado');
+    pintarBotonInstalar();
+  });
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('#pie-instalar');
+    if (!b) return;
+    metrica('instalar_pwa_click');
+    if (pwaPromptEvent) {
+      const prompt = pwaPromptEvent;
+      pwaPromptEvent = null;
+      try {
+        prompt.prompt();
+        const eleccion = await prompt.userChoice;
+        if (eleccion && eleccion.outcome === 'accepted') metrica('instalar_pwa_aceptado');
+      } catch (_) { /* el navegador decidió no abrir el diálogo */ }
+      pintarBotonInstalar();
+      return;
+    }
+    if (pwaEsIOS()) {
+      mostrarAvisoTexto('En iPhone: toca Compartir (□↑) y elige «Añadir a pantalla de inicio».');
+      metrica('instalar_pwa_instrucciones', { plataforma: 'ios' });
+      return;
+    }
+    mostrarAvisoTexto('Abre el menú del navegador y elige «Instalar aplicación» o «Añadir a pantalla de inicio».');
+    metrica('instalar_pwa_instrucciones', { plataforma: 'otra' });
+  });
+  pintarBotonInstalar();
+}
+
 async function iniciar() {
+  initInstaladorPWA();
   // Buscador: accesible (label real ya en el HTML) y con debounce de 150ms.
   let temporizadorBusqueda = null;
   document.getElementById('buscador').addEventListener('input', (e) => {
@@ -3825,6 +3920,8 @@ async function iniciar() {
   await cargarCatalogo();
   renderMundos();
   prepararHistorial();
+  const vRef = resolverVendedor();
+  if (vRef) metrica('vendedor_ref', { code: vRef.code });
   if (codFicha) abrirFichaPorCodigo(codFicha);   // despues de cargarCatalogo: necesita CAT.items
 }
 
