@@ -50,7 +50,7 @@ function headers(token) {
   };
 }
 
-async function leerRepo(env, ruta, f) {
+async function leerRepo(env, ruta, f = globalThis.fetch) {
   const { repo, token } = repoDe(env);
   if (!repo || !token) return null;
   const url = `${API}/repos/${repo}/contents/${ruta.split('/').map(encodeURIComponent).join('/')}`;
@@ -65,13 +65,13 @@ async function leerRepo(env, ruta, f) {
   }
 }
 
-async function leerCuenta(telefono, env, f) {
+async function leerCuenta(telefono, env, f = globalThis.fetch) {
   const hash = hashTelefono(telefono, env);
   const cuenta = await leerRepo(env, `mercadito-cuentas/${hash}.json`, f);
   return { hash, cuenta };
 }
 
-async function leerSnapshot(env, f) {
+async function leerSnapshot(env, f = globalThis.fetch) {
   return leerRepo(env, 'mercadito-vendedores.json', f);
 }
 
