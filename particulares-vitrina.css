@@ -121,14 +121,7 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  min-height: 44px;
-  padding: 0.45rem 0.75rem;
-  border: 1px solid var(--verde);
-  border-radius: 10px;
-  background: var(--menta);
-  color: var(--verde-oscuro);
-  font-weight: 800;
-  box-shadow: 0 3px 0 var(--verde);
+  text-decoration: none !important;
 }
 
 .btn-mis svg {
@@ -142,19 +135,20 @@ a { color: inherit; }
   stroke-linejoin: round;
 }
 
-.btn-mis:hover {
-  text-decoration: none !important;
-  background: #fff;
-  transform: translateY(-1px);
-}
-
 @media (max-width: 620px) {
   .topnav { gap: 0.4rem; }
   .btn-volver { font-size: 0.78rem; padding: 0.4rem 0.5rem; }
-  .btn-mis { font-size: 0.78rem; padding: 0.4rem 0.55rem; }
+}
+
+@media (max-width: 560px) {
+  /* El logo ya lleva a la tienda; así Mis anuncios y Publicar quedan alineados. */
+  .btn-volver { display: none; }
 }
 
 .btn-volver {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 0.45rem 0.7rem;
   border: 1px solid var(--linea);
   border-radius: 10px;
@@ -170,13 +164,18 @@ a { color: inherit; }
 }
 
 .btn-mini {
-  padding: 0.5rem 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
   min-height: 44px;
+  padding: 0.5rem 0.9rem;
   border-radius: 999px;
   background: var(--oro);
   color: #fff !important;
   text-decoration: none !important;
   border: 1px solid #14532d;
+  line-height: 1;
   box-shadow: 0 4px 0 #14532d;
   transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
 }
@@ -1083,7 +1082,7 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
 .compartir-botones {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.5rem;
+  gap: 0.55rem;
   margin-top: 1rem;
 }
 
@@ -1092,23 +1091,23 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  min-height: 44px;
+  min-height: 46px;
   padding: 0.55rem 0.65rem;
-  border: 1px solid var(--linea);
-  border-radius: 12px;
-  background: var(--tarjeta);
-  color: var(--verde-oscuro);
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: #fff;
   font: inherit;
-  font-size: 0.8rem;
-  font-weight: 700;
+  font-size: 0.78rem;
+  font-weight: 800;
+  line-height: 1;
   cursor: pointer;
-  box-shadow: 0 3px 0 rgba(76, 29, 149, 0.12);
-  transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.22);
+  transition: transform 0.12s ease, filter 0.12s ease, box-shadow 0.12s ease;
 }
 
 .compartir-btn svg {
-  width: 17px;
-  height: 17px;
+  width: 18px;
+  height: 18px;
   flex: none;
   fill: none;
   stroke: currentColor;
@@ -1117,10 +1116,44 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
   stroke-linejoin: round;
 }
 
-.compartir-btn:hover {
-  background: var(--menta);
+.compartir-btn .icono-marca {
+  fill: currentColor;
+  stroke: none;
+}
+
+#compartir-wa {
+  background: #075e54;
+  border-color: #054c44;
+  box-shadow: 0 4px 0 #043f39;
+}
+
+#compartir-fb {
+  background: #0b5fcc;
+  border-color: #084a9e;
+  box-shadow: 0 4px 0 #063a7a;
+}
+
+#compartir-foto {
+  background: #5b21b6;
+  border-color: #4c1d95;
+  box-shadow: 0 4px 0 #3b0f83;
+}
+
+#compartir-link {
+  background: #fff;
   border-color: var(--verde);
+  color: var(--verde-oscuro);
+  box-shadow: 0 4px 0 #c4b5fd;
+}
+
+.compartir-btn:hover {
+  filter: brightness(1.04);
   transform: translateY(-1px);
+}
+
+.compartir-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
 }
 
 .compartir-btn:focus-visible {

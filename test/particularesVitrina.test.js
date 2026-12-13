@@ -77,11 +77,14 @@ test('la portada de la tienda enlaza 3B Mercadito junto a Taxi', () => {
   assert.match(ref, /\/mercadito\?ref=/);
 });
 
-test('Mis anuncios está arriba, al lado de Publicar, sin el duplicado Vende lo tuyo', () => {
-  assert.match(html, /class="btn-mis"/);
+test('Mis anuncios está arriba, al lado de Publicar, con el mismo botón', () => {
+  assert.match(html, /class="btn-mini btn-mis"/);
   assert.match(html, /href="\/mercadito\/mis-anuncios"/);
   assert.match(html, /href="\/vende" class="btn-mini">Publicar/);
   assert.strictEqual(html.includes('Vende lo tuyo'), false);
+  assert.match(css, /\.btn-mini\s*\{[^}]*display:\s*inline-flex/s);
+  assert.match(css, /\.btn-mis\s*\{[^}]*display:\s*inline-flex/s);
+  assert.strictEqual(/\.btn-mis\s*\{[^}]*background:/s.test(css), false, 'Mis anuncios debe heredar el botón de Publicar');
 });
 
 test('la vitrina usa el logo de 3B Mercadito', () => {
@@ -100,6 +103,10 @@ test('la ficha se puede compartir a WhatsApp, Facebook, foto y enlace', () => {
   assert.match(js, /facebook\.com\/sharer\/sharer\.php/);
   assert.match(js, /mercadito\?codigo=/);
   assert.match(js, /estado\.grupoLink/);
+  assert.strictEqual((html.match(/icono-marca/g) || []).length, 2, 'WhatsApp y Facebook llevan logo de marca');
+  assert.match(css, /#compartir-wa\s*\{[^}]*background:/s);
+  assert.match(css, /#compartir-fb\s*\{[^}]*background:/s);
+  assert.match(css, /\.compartir-btn\s*\{[^}]*border-radius:\s*999px/s);
 });
 
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
