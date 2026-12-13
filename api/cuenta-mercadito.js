@@ -85,6 +85,9 @@ module.exports = async function handler(req, res) {
     const token = auth.crearSesion(hash, process.env);
     return json(res, 200, { ok: true }, { 'Set-Cookie': auth.cookieSesion(token, true) });
   } catch (e) {
-    return json(res, 502, { ok: false, error: 'No pude consultar la cuenta. Inténtalo de nuevo.' });
+    const detalle = String((e && e.message) || '');
+    console.error('cuenta-mercadito:', detalle);
+    const codigo = (detalle.match(/GitHub (\d{3})/) || [])[1] || 'error';
+    return json(res, 502, { ok: false, error: 'No pude consultar la cuenta. Inténtalo de nuevo.', codigo });
   }
 };
