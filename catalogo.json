@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T21:11:28.283Z",
+  "generado": "2026-12-13T21:21:34.076Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3166,7 +3166,7 @@
         ]
       },
       "maxOpciones": {
-        "A": 2,
+        "A": 3,
         "B": 1,
         "D": 1
       },
@@ -3576,7 +3576,7 @@
       },
       "maxOpciones": {
         "DORADO": 3,
-        "PLATEADO": 1
+        "PLATEADO": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
