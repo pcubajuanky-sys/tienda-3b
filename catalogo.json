@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T00:25:22.049Z",
+  "generado": "2026-12-13T00:45:22.171Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1014,49 +1014,6 @@
       "creado": 1795047312705
     },
     {
-      "id": "p_1788814692844",
-      "codigo": "C76G",
-      "name": "Ajustador invisible sin tirantes",
-      "cat": "Ropa Interior",
-      "subcat": "",
-      "notes": "Útil e imprescindible prenda, reutilizable y comoda. Brinda un soporte muy estético a pechos sin importar talla,forma o edad.Colores disponibles, beige y negro.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794082991/productos/eg46ndosac3s44krsrdd.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333671/productos/yb9dh5clwqyxqldo5zm1.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333679/productos/ahgsneise4kcu0ibw9w5.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333684/productos/goad7n8wluovjsjo4lvw.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color",
-          "Diseño"
-        ],
-        "opciones": [
-          "NEGRO / B"
-        ],
-        "agotadas": [
-          "BEIGE / B"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1788814692844,
-      "regreso": 1796340508117.5183,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
-    },
-    {
       "id": "p_1796331967773",
       "codigo": "BHNR",
       "name": "Alarma con sensor de movimiento y panel solar",
@@ -1864,11 +1821,9 @@
         ]
       },
       "maxOpciones": {
+        "NEGRO": 1,
         "MARRÓN": 1
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2395,7 +2350,16 @@
           "GRIS"
         ]
       },
-      "espera": true,
+      "maxOpciones": {
+        "VERDE": 1,
+        "BEIGE": 1,
+        "ROSA": 1
+      },
+      "esperaOpciones": [
+        "AZUL OSCURO",
+        "ROJO",
+        "VINO"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2516,20 +2480,17 @@
         ],
         "opciones": [
           "B",
-          "C",
           "D"
         ],
         "agotadas": [
-          "A"
+          "A",
+          "C"
         ]
       },
       "maxOpciones": {
         "B": 1,
         "D": 1
       },
-      "esperaOpciones": [
-        "C"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8436,6 +8397,12 @@
       "cat": "Barbería"
     },
     {
+      "codigo": "C76G",
+      "name": "Ajustador invisible sin tirantes",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
+      "cat": "Ropa Interior"
+    },
+    {
       "codigo": "EJBN",
       "name": "Aretes antialérgicos de piedra brillante",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787495514/productos/lbtgzyyjjpfw4cipo1ih.jpg",
@@ -9631,15 +9598,6 @@
     }
   ],
   "opiniones": {
-    "C76G": [
-      {
-        "nombre": "Cliente",
-        "e": 5,
-        "t": "",
-        "f": "2026-12-09",
-        "v": false
-      }
-    ],
     "GHDW": [
       {
         "nombre": "Lazarita",
