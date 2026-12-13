@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T21:04:25.861Z",
+  "generado": "2026-12-13T21:11:28.283Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8367,7 +8367,8 @@
       "codigo": "U6H2",
       "name": "Adornos Metálicos dorados",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785275613/productos/xjzrx441mcuppgdye2y5.jpg",
-      "cat": "Cabello"
+      "cat": "Cabello",
+      "esperando": 1
     },
     {
       "codigo": "5QEY",
@@ -8409,13 +8410,15 @@
       "codigo": "N59Y",
       "name": "Aspiradora recargable",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794190107/productos/x9hjc0vrzjvtdefdxjaj.jpg",
-      "cat": "Electrodomésticos"
+      "cat": "Electrodomésticos",
+      "esperando": 1
     },
     {
       "codigo": "FWQH",
       "name": "Atrapa insectos Eléctrico",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786918213/productos/tjklhmiqhwxolqzqirrc.jpg",
-      "cat": "Electrodomésticos"
+      "cat": "Electrodomésticos",
+      "esperando": 2
     },
     {
       "codigo": "PJ4H",
@@ -8457,7 +8460,8 @@
       "codigo": "DU4A",
       "name": "Audífonos inalámbricos X15",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786803730/productos/p34guyzzkxjrpwyw39ya.jpg",
-      "cat": "Celulares y Audio"
+      "cat": "Celulares y Audio",
+      "esperando": 1
     },
     {
       "codigo": "QD4E",
@@ -8469,7 +8473,8 @@
       "codigo": "J97W",
       "name": "Auriculares de Bluetooth",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417160/productos/jmd8co2wcwf2kp3grv3i.jpg",
-      "cat": "Celulares y Audio"
+      "cat": "Celulares y Audio",
+      "esperando": 1
     },
     {
       "codigo": "KS3Q",
@@ -8529,7 +8534,8 @@
       "codigo": "ULAC",
       "name": "Camiseta corta",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789229886/productos/cwtxkhbn1axa0pypz24r.jpg",
-      "cat": "Ropa de Mujer"
+      "cat": "Ropa de Mujer",
+      "esperando": 3
     },
     {
       "codigo": "JAVN",
@@ -8559,7 +8565,8 @@
       "codigo": "RHH5",
       "name": "Cintos 1",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786998257/productos/gogjyz4xkuai2twsk7l6.jpg",
-      "cat": "Gafas y Accesorios"
+      "cat": "Gafas y Accesorios",
+      "esperando": 1
     },
     {
       "codigo": "PWSW",
@@ -8571,7 +8578,8 @@
       "codigo": "VQ93",
       "name": "Cintos finos de mujer",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792294486/productos/qzzq64eve7avlh6k1n6c.jpg",
-      "cat": "Gafas y Accesorios"
+      "cat": "Gafas y Accesorios",
+      "esperando": 2
     },
     {
       "codigo": "KYGQ",
@@ -8601,7 +8609,8 @@
       "codigo": "BNMS",
       "name": "Collar y accesorios dorados",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787501728/productos/eh3psubx3a0fzqndvqk4.jpg",
-      "cat": "Relojes y Prendas"
+      "cat": "Relojes y Prendas",
+      "esperando": 1
     },
     {
       "codigo": "EC4V",
@@ -8655,7 +8664,8 @@
       "codigo": "6AGD",
       "name": "Cortina de luces \"Cuento de hadas\"",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791229887/productos/wcgjp0rqkewy5yqyy1jx.jpg",
-      "cat": "Decoración y Fiestas"
+      "cat": "Decoración y Fiestas",
+      "esperando": 1
     },
     {
       "codigo": "TCUU",
@@ -8691,7 +8701,8 @@
       "codigo": "D5Q2",
       "name": "Espejo de flor giratorio",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788211960/productos/frgnqs3xs1uy6lzojds7.jpg",
-      "cat": "Hogar y Limpieza"
+      "cat": "Hogar y Limpieza",
+      "esperando": 2
     },
     {
       "codigo": "BGWX",
@@ -8703,7 +8714,8 @@
       "codigo": "5C2M",
       "name": "Espumero recargable",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784915845/productos/emuspncwcxiww5haay85.jpg",
-      "cat": "Electrodomésticos"
+      "cat": "Electrodomésticos",
+      "esperando": 2
     },
     {
       "codigo": "8UHU",
@@ -8727,7 +8739,8 @@
       "codigo": "Y2AH",
       "name": "Faro frontal",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791631877/productos/w7ddcadgayefzohyohwv.jpg",
-      "cat": "Electrodomésticos"
+      "cat": "Electrodomésticos",
+      "esperando": 1
     },
     {
       "codigo": "8WWY",
@@ -8799,7 +8812,8 @@
       "codigo": "SG25",
       "name": "Gafas metálicas Calidad Premium",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792595902/productos/lq8dcqxixbiuzwzui3i6.jpg",
-      "cat": "Gafas y Accesorios"
+      "cat": "Gafas y Accesorios",
+      "esperando": 1
     },
     {
       "codigo": "DKCM",
@@ -8841,7 +8855,8 @@
       "codigo": "3QRG",
       "name": "Guantillas Calidad Premium",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098869/productos/brnb7uui5qodsuvg91lf.jpg",
-      "cat": "Salud y Gym"
+      "cat": "Salud y Gym",
+      "esperando": 1
     },
     {
       "codigo": "Q6E7",
@@ -8889,7 +8904,8 @@
       "codigo": "SEJX",
       "name": "Lámpara de techo corta",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785769141/productos/ecuea6rhnqy7bejz0lkk.jpg",
-      "cat": "Decoración y Fiestas"
+      "cat": "Decoración y Fiestas",
+      "esperando": 2
     },
     {
       "codigo": "636Y",
@@ -8913,7 +8929,8 @@
       "codigo": "K4UQ",
       "name": "Licra levanta/glúteos larga",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789235438/productos/pp8qmssraxnetipkstgx.jpg",
-      "cat": "Ropa de Mujer"
+      "cat": "Ropa de Mujer",
+      "esperando": 1
     },
     {
       "codigo": "JVMW",
@@ -8937,7 +8954,8 @@
       "codigo": "RTWL",
       "name": "Luces leds 5m",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785616491/productos/gz0uvxamvv29qn8j9png.jpg",
-      "cat": "Decoración y Fiestas"
+      "cat": "Decoración y Fiestas",
+      "esperando": 1
     },
     {
       "codigo": "WDQV",
@@ -8967,7 +8985,8 @@
       "codigo": "YP64",
       "name": "Merenguera mezcladora",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789506301/productos/sa7kwkxe59m4lmbtwb8f.jpg",
-      "cat": "Electrodomésticos"
+      "cat": "Electrodomésticos",
+      "esperando": 2
     },
     {
       "codigo": "LVHN",
@@ -9045,7 +9064,8 @@
       "codigo": "GTZK",
       "name": "Mueble de puertas 5 pisos",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788897736/productos/tiyjgnltdqhxewtva8zb.jpg",
-      "cat": "Muebles y Organizadores"
+      "cat": "Muebles y Organizadores",
+      "esperando": 2
     },
     {
       "codigo": "E8WV",
@@ -9135,7 +9155,8 @@
       "codigo": "8DEM",
       "name": "Paquete de 4 pellizcos de perlitas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786930842/productos/wzpik5gw8tzabbppxhn1.jpg",
-      "cat": "Cabello"
+      "cat": "Cabello",
+      "esperando": 1
     },
     {
       "codigo": "FD8Z",
@@ -9159,7 +9180,8 @@
       "codigo": "2WU6",
       "name": "Paquete de 52 Globos graciosos",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791230365/productos/kqklyqnajcdquugbjx9c.jpg",
-      "cat": "Decoración y Fiestas"
+      "cat": "Decoración y Fiestas",
+      "esperando": 2
     },
     {
       "codigo": "SDLS",
@@ -9219,7 +9241,8 @@
       "codigo": "V2Y8",
       "name": "Pelota de futbol profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450114/productos/vb8urgpi8l3hywtrdxks.jpg",
-      "cat": "Niños y Escuela"
+      "cat": "Niños y Escuela",
+      "esperando": 1
     },
     {
       "codigo": "B3FW",
@@ -9303,7 +9326,8 @@
       "codigo": "A72E",
       "name": "Pulover de hombre elastizados",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786919512/productos/zoc681vdfrwq7ggzbns1.jpg",
-      "cat": "Pulóveres y Ropa de Hombre"
+      "cat": "Pulóveres y Ropa de Hombre",
+      "esperando": 1
     },
     {
       "codigo": "KAVV",
@@ -9339,7 +9363,8 @@
       "codigo": "KHXC",
       "name": "Pulover Unisex Navideño \"JESÚS\"",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789241807/productos/nvc54lxofwfrczxstfar.jpg",
-      "cat": "Pulóveres y Ropa de Hombre"
+      "cat": "Pulóveres y Ropa de Hombre",
+      "esperando": 1
     },
     {
       "codigo": "4QLL",
@@ -9363,7 +9388,8 @@
       "codigo": "WPV9",
       "name": "Pulseras rígidas doradas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787942111/productos/mqaao6xugcariaxnsr1v.jpg",
-      "cat": "Relojes y Prendas"
+      "cat": "Relojes y Prendas",
+      "esperando": 1
     },
     {
       "codigo": "QG6J",
@@ -9387,13 +9413,15 @@
       "codigo": "GVA7",
       "name": "Reloj inteligente",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781212975/productos/etq4es8z4cjkhhz98cjq.jpg",
-      "cat": "Relojes y Prendas"
+      "cat": "Relojes y Prendas",
+      "esperando": 1
     },
     {
       "codigo": "TJZE",
       "name": "Reloj inteligente Premium",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781213281/productos/t15rudt47vefqmhllm3n.jpg",
-      "cat": "Relojes y Prendas"
+      "cat": "Relojes y Prendas",
+      "esperando": 1
     },
     {
       "codigo": "4SD3",
@@ -9423,7 +9451,8 @@
       "codigo": "EYNJ",
       "name": "Relojes digitales de niños colores pastel",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792238033/productos/gklefbybffulzxh47bvy.jpg",
-      "cat": "Niños y Escuela"
+      "cat": "Niños y Escuela",
+      "esperando": 1
     },
     {
       "codigo": "QW8P",
@@ -9435,7 +9464,8 @@
       "codigo": "G739",
       "name": "Rizador de pestañas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782340886/productos/y3yicmtgoxayzf4grayn.jpg",
-      "cat": "Belleza y Cuidado"
+      "cat": "Belleza y Cuidado",
+      "esperando": 1
     },
     {
       "codigo": "UP4H",
@@ -9537,7 +9567,8 @@
       "codigo": "DAMG",
       "name": "Tacitas 12 piezas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789411058/productos/xhdokldz5nbz707deyqs.jpg",
-      "cat": "Cocina"
+      "cat": "Cocina",
+      "esperando": 1
     },
     {
       "codigo": "YUTD",
@@ -9567,7 +9598,8 @@
       "codigo": "D95V",
       "name": "Trípode manual con mando a distancia",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788542693/productos/umskj5gg4isekmlakjfg.jpg",
-      "cat": "Celulares y Audio"
+      "cat": "Celulares y Audio",
+      "esperando": 1
     },
     {
       "codigo": "2RXL",
