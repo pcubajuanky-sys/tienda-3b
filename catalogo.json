@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T11:50:19.914Z",
+  "generado": "2026-12-13T17:07:15.990Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2492,6 +2492,31 @@
       "creado": 1795062786203
     },
     {
+      "id": "p_1797179842428",
+      "codigo": "NPGR",
+      "name": "Conjunto de 5 Carpetas plásticas",
+      "cat": "Niños y Escuela",
+      "subcat": "",
+      "notes": "El conjunto consta de 5 Carpetas Plásticas reutilizables con colores variados ( Rojo, Amarillo, Azul, Verde, Blanco)",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179635/productos/ukn8vs1evx5cvxarbplc.jpg",
+      "precioUSD": 2,
+      "precioCUP": 1960,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179635/productos/eujjifwpgnxytzqzcimz.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179670/productos/kmxqv12ya8yctaa4phof.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179676/productos/l5bjgsgazqxdvxjgfpk5.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1797179842428
+    },
+    {
       "id": "p_1782340847017",
       "codigo": "EL4S",
       "name": "Conjunto de 5 Perfiladores",
@@ -3057,7 +3082,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 5
+        "TRANSPARENTE": 4
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -4793,6 +4818,32 @@
       },
       "envioGratis": true,
       "creado": 1781005462535
+    },
+    {
+      "id": "p_1795063665440",
+      "codigo": "SGUA",
+      "name": "Mini juego de dominó",
+      "cat": "Niños y Escuela",
+      "subcat": "",
+      "notes": "Set de Mini Dominó en Caja de Madera - Juego de Dominó Tradicional de Doble 6 para Reuniones, Viajes y Noches de Juego para Adultos - Set de Regalo a Granel para Fiestas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795063561/productos/ihxzkqinceoxcgnuvb8u.jpg",
+      "precioUSD": 4,
+      "precioCUP": 3920,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795063519/productos/bp30yjxondqyoix9sgi6.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795063534/productos/pp059c5pfmjoivxlwexh.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795063546/productos/rp4qq6hnzs8xzewp7c19.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1795063665440
     },
     {
       "id": "p_1788539890691",
@@ -7424,62 +7475,24 @@
         ],
         "opciones": [
           "HELADO",
-          "CONEJO",
           "CACHORRO",
           "POLLITO"
         ],
         "agotadas": [
+          "CONEJO",
           "ASTRONAUTA"
         ]
       },
       "maxOpciones": {
-        "HELADO": 3,
-        "CONEJO": 1,
-        "CACHORRO": 2,
-        "POLLITO": 3
+        "HELADO": 2,
+        "CACHORRO": 1,
+        "POLLITO": 2
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1794059743222
-    },
-    {
-      "id": "p_1788151078303",
-      "codigo": "EYNJ",
-      "name": "Relojes digitales de niños colores pastel",
-      "cat": "Niños y Escuela",
-      "subcat": "",
-      "notes": "Hermosos diseños y colores.\nTodos exepto el negro🐼 y el beige 🐿️",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792238033/productos/gklefbybffulzxh47bvy.jpg",
-      "precioUSD": 1.75,
-      "precioCUP": 1715,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Diseño"
-        ],
-        "opciones": [
-          "D"
-        ],
-        "agotadas": [
-          "A",
-          "B",
-          "C",
-          "E",
-          "F"
-        ]
-      },
-      "maxOpciones": {
-        "D": 1
-      },
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1788151078303
     },
     {
       "id": "p_1791228633743",
@@ -9403,6 +9416,12 @@
       "codigo": "AUAQ",
       "name": "Relojes digitales de niños colores fuertes",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791641462/productos/ywhlxrewc4vm3cx1rt4f.jpg",
+      "cat": "Niños y Escuela"
+    },
+    {
+      "codigo": "EYNJ",
+      "name": "Relojes digitales de niños colores pastel",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792238033/productos/gklefbybffulzxh47bvy.jpg",
       "cat": "Niños y Escuela"
     },
     {
