@@ -207,14 +207,11 @@
           <option value="">Elige…</option>
         </select>
 
-        <label for="p-horario">Horario para recibir</label>
-        <select id="p-horario" required>
+        <label for="p-turno">Turno de entrega</label>
+        <select id="p-turno" required>
           <option value="">Elige…</option>
-          <option>En la mañana</option>
-          <option>En la tarde</option>
-          <option>Todo el día en casa</option>
-          <option>A cualquier hora</option>
         </select>
+        <p id="p-turno-aviso" class="ayuda"></p>
 
         <p id="p-error" class="error" role="alert"></p>
         <button type="submit" class="btn-principal" id="p-enviar">Enviar pedido</button>
@@ -230,6 +227,7 @@
     </div>
   </div>
 
-  <script src="/particulares-vitrina.js?v=4" defer></script>
+  <script src="/entregas.js" defer></script>
+  <script src="/particulares-vitrina.js?v=5" defer></script>
 </body>
 </html>

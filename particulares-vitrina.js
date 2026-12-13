@@ -18,6 +18,7 @@
     actual: null,
     tasa: 0,
     zonas: [],
+    entregas: null,
     grupoLink: '',
     mensajeriaCUP: 150,
     ref: '',
@@ -310,6 +311,38 @@
     }
   }
 
+  function pintarTurnos() {
+    const sel = $('p-turno');
+    if (!sel) return;
+    sel.textContent = '';
+    const vacia = document.createElement('option');
+    vacia.value = '';
+    vacia.textContent = 'Elige…';
+    sel.appendChild(vacia);
+
+    const e = estado.entregas;
+    let opciones = [];
+    if (window.Entregas && e) {
+      try {
+        const o = window.Entregas.opciones(e, Date.now(), e.llenos);
+        opciones = (o.hoy || []).concat(o.proximo && o.proximo.turnos ? o.proximo.turnos : []);
+        if ($('p-turno-aviso')) $('p-turno-aviso').textContent = o.aviso || '';
+      } catch (_) { opciones = []; }
+    }
+    for (const t of opciones) {
+      const o = document.createElement('option');
+      o.value = t.clave;
+      o.textContent = t.texto;
+      sel.appendChild(o);
+    }
+    if (!opciones.length || (e && e.otroHorario !== false)) {
+      const otro = document.createElement('option');
+      otro.value = 'otro';
+      otro.textContent = 'Otro horario (a convenir)';
+      sel.appendChild(otro);
+    }
+  }
+
   function porCodigo(codigo) {
     return estado.items.find((item) => item && item.codigo === codigo) || null;
   }
@@ -481,6 +514,7 @@
         estado.zonas = Array.isArray(catalogo && catalogo.tienda && catalogo.tienda.zonasMensajeria)
           ? catalogo.tienda.zonasMensajeria
           : [];
+        estado.entregas = catalogo && catalogo.tienda ? catalogo.tienda.entregas : null;
         estado.activo = datos.activo === true;
         estado.items = estado.activo && Array.isArray(datos.items) ? datos.items : [];
         estado.grupoLink = String(datos.grupoWhatsApp || '').trim();
@@ -492,6 +526,7 @@
         renderChips();
         render();
         pintarZonas();
+        pintarTurnos();
 
         const params = new URLSearchParams(location.search);
         estado.ref = String(params.get('ref') || '').trim().toUpperCase().slice(0, 12);
@@ -564,7 +599,10 @@
     const telefono = $('p-tel').value.trim();
     const direccion = $('p-dir').value.trim();
     const zona = $('p-zona') ? $('p-zona').value.trim() : '';
-    const horario = $('p-horario').value;
+    const turnoClave = $('p-turno') ? $('p-turno').value : '';
+    const horario = $('p-turno') && $('p-turno').selectedOptions[0]
+      ? $('p-turno').selectedOptions[0].textContent.trim()
+      : '';
     const cantidad = Math.floor(Number($('p-cantidad').value) || 1);
     const maxCantidad = Number($('p-cantidad').max) || 1;
     const error = $('p-error');
@@ -595,9 +633,9 @@
       $('p-zona').focus();
       return;
     }
-    if (!horario) {
-      error.textContent = 'Elige un horario para recibir.';
-      $('p-horario').focus();
+    if (!turnoClave) {
+      error.textContent = 'Elige un turno para recibir.';
+      $('p-turno').focus();
       return;
     }
     if (!estado.actual) {
@@ -620,6 +658,7 @@
           telefono,
           direccion,
           zona,
+          turnoClave,
           horario,
           cantidad,
           nota: '',

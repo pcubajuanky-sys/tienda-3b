@@ -118,6 +118,14 @@ test('el pedido elige cantidad y respeta el stock disponible', () => {
   assert.match(js, /actualizarTotalPedido/);
 });
 
+test('el pedido usa los turnos reales de la tienda', () => {
+  assert.match(html, /id="p-turno"/);
+  assert.match(html, /entregas\.js/);
+  assert.match(js, /pintarTurnos/);
+  assert.match(js, /turnoClave/);
+  assert.strictEqual(html.includes('id="p-horario"'), false);
+});
+
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
 });
