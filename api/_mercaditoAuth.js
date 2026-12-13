@@ -75,6 +75,36 @@ async function leerSnapshot(env, f = globalThis.fetch) {
   return leerRepo(env, 'mercadito-vendedores.json', f);
 }
 
+async function escribirRepo(env, ruta, objeto, mensaje, f = globalThis.fetch) {
+  const { repo, token } = repoDe(env);
+  if (!repo || !token) throw new Error('Falta la cola privada.');
+  const url = `${API}/repos/${repo}/contents/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+  for (let intento = 0; intento < 2; intento += 1) {
+    let sha = null;
+    const actual = await f(url, { headers: headers(token) });
+    if (actual.status === 200) {
+      const j = await actual.json();
+      sha = j.sha || null;
+    } else if (actual.status !== 404) {
+      throw new Error(`GitHub ${actual.status}`);
+    }
+    const cuerpo = {
+      message: mensaje || 'mercadito accion',
+      content: Buffer.from(JSON.stringify(objeto), 'utf8').toString('base64'),
+    };
+    if (sha) cuerpo.sha = sha;
+    const r = await f(url, {
+      method: 'PUT',
+      headers: { ...headers(token), 'Content-Type': 'application/json' },
+      body: JSON.stringify(cuerpo),
+    });
+    if (r.status === 200 || r.status === 201) return true;
+    if (r.status === 409 && intento === 0) continue;
+    throw new Error(`GitHub ${r.status}`);
+  }
+  return false;
+}
+
 function base64url(buf) {
   return Buffer.from(buf).toString('base64url');
 }
@@ -142,6 +172,7 @@ module.exports = {
   iguales,
   leerCuenta,
   leerSnapshot,
+  escribirRepo,
   crearSesion,
   leerSesion,
   cookiesDe,

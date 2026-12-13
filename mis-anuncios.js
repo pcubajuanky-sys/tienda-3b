@@ -38,6 +38,20 @@
     catch (_) { return ''; }
   }
 
+  function accionesDe(a) {
+    const botones = [];
+    if (a.status === 'caducado') {
+      botones.push('<button type="button" data-accion="renovar" data-codigo="' + esc(a.codigo) + '">Renovar</button>');
+    }
+    if (['publicado', 'reservado'].includes(a.status)) {
+      botones.push('<button type="button" data-accion="vendido" data-codigo="' + esc(a.codigo) + '">Marcar vendido</button>');
+    }
+    if (['publicado', 'reservado', 'pausado'].includes(a.status)) {
+      botones.push('<button type="button" data-accion="retirar" data-codigo="' + esc(a.codigo) + '">Retirar</button>');
+    }
+    return botones.length ? `<div class="mis-acciones">${botones.join('')}</div>` : '';
+  }
+
   function tarjeta(a) {
     const foto = Array.isArray(a.fotos) && a.fotos[0] ? a.fotos[0] : '';
     const url = new URL(`/mercadito?codigo=${encodeURIComponent(a.codigo || '')}`, location.origin).href;
@@ -53,6 +67,7 @@
           <a href="${esc(url)}" target="_blank" rel="noopener">Ver ficha</a>
           <button type="button" data-copiar="${esc(url)}">Copiar enlace</button>
         </div>
+        ${accionesDe(a)}
       </div>
     </article>`;
   }
@@ -129,6 +144,37 @@
   });
 
   $('mis-lista').addEventListener('click', async (evento) => {
+    const accion = evento.target.closest('[data-accion]');
+    if (accion) {
+      const codigo = accion.dataset.codigo;
+      const tipo = accion.dataset.accion;
+      const pregunta = tipo === 'vendido'
+        ? `¿Marcar ${codigo} como vendido? Ya no volverá a la vitrina.`
+        : tipo === 'retirar'
+          ? `¿Retirar ${codigo} de la vitrina?`
+          : '';
+      if (pregunta && !window.confirm(pregunta)) return;
+      const original = accion.textContent;
+      accion.disabled = true;
+      accion.textContent = 'Enviando…';
+      $('mis-aviso').textContent = '';
+      try {
+        const r = await fetch('/api/mis-anuncios', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ codigo, accion: tipo }),
+        });
+        const j = await r.json();
+        if (!r.ok || !j.ok) throw new Error(j.error || 'No pude enviar la acción.');
+        $('mis-aviso').textContent = j.mensaje || 'Acción enviada. Se aplicará en el próximo minuto.';
+        setTimeout(cargar, 5000);
+      } catch (e) {
+        $('mis-aviso').textContent = e.message || 'No pude enviar la acción.';
+        accion.disabled = false;
+        accion.textContent = original;
+      }
+      return;
+    }
     const boton = evento.target.closest('[data-copiar]');
     if (!boton) return;
     try {

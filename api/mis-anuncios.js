@@ -1,4 +1,5 @@
 'use strict';
+const crypto = require('node:crypto');
 const auth = require('./_mercaditoAuth');
 
 function json(res, status, objeto) {
@@ -8,22 +9,85 @@ function json(res, status, objeto) {
   res.end(JSON.stringify(objeto));
 }
 
-module.exports = async function handler(req, res) {
-  if (!req || req.method !== 'GET') return json(res, 405, { ok: false, error: 'Método no permitido.' });
+async function leerCuerpo(req) {
+  const b = req && req.body;
+  if (b && typeof b === 'object' && !Buffer.isBuffer(b)) return b;
+  if (Buffer.isBuffer(b) || typeof b === 'string') {
+    try { return JSON.parse(Buffer.isBuffer(b) ? b.toString('utf8') : b); } catch (_) { return null; }
+  }
+  if (!req || typeof req.on !== 'function') return null;
+  return new Promise((resolve) => {
+    const trozos = [];
+    let total = 0;
+    req.on('data', (c) => {
+      total += c.length;
+      if (total > 4096) { resolve(null); return; }
+      trozos.push(c);
+    });
+    req.on('end', () => {
+      try { resolve(JSON.parse(Buffer.concat(trozos).toString('utf8'))); } catch (_) { resolve(null); }
+    });
+    req.on('error', () => resolve(null));
+  });
+}
+
+async function vendedorDe(req) {
   const token = auth.cookiesDe(req)[auth.COOKIE];
   const sesion = auth.leerSesion(token, process.env);
-  if (!sesion) return json(res, 401, { ok: false, error: 'Entra con tu teléfono y tu clave.' });
+  if (!sesion) return null;
+  const snap = await auth.leerSnapshot(process.env);
+  const v = snap && snap.vendedores && snap.vendedores[sesion.hash];
+  return v || null;
+}
+
+module.exports = async function handler(req, res) {
+  if (!req) return json(res, 400, { ok: false, error: 'Solicitud inválida.' });
+  if (req.method === 'GET') {
+    try {
+      const v = await vendedorDe(req);
+      if (!v) return json(res, 401, { ok: false, error: 'Entra con tu teléfono y tu clave.' });
+      return json(res, 200, {
+        ok: true,
+        telefono: v.telefono || '',
+        anuncios: Array.isArray(v.anuncios) ? v.anuncios : [],
+      });
+    } catch (e) {
+      return json(res, 502, { ok: false, error: 'No pude leer tus anuncios. Inténtalo de nuevo.' });
+    }
+  }
+
+  if (req.method !== 'POST') return json(res, 405, { ok: false, error: 'Método no permitido.' });
+  const body = await leerCuerpo(req);
+  if (!body || typeof body !== 'object') return json(res, 400, { ok: false, error: 'Solicitud inválida.' });
+
+  const accion = String(body.accion || '').trim();
+  const codigo = String(body.codigo || '').trim().toUpperCase();
+  if (!['renovar', 'vendido', 'retirar'].includes(accion) || !/^[A-Z0-9]{4,8}$/.test(codigo)) {
+    return json(res, 400, { ok: false, error: 'Acción inválida.' });
+  }
 
   try {
-    const snap = await auth.leerSnapshot(process.env);
-    const vendedor = snap && snap.vendedores && snap.vendedores[sesion.hash];
-    if (!vendedor) return json(res, 200, { ok: true, anuncios: [], telefono: '' });
-    return json(res, 200, {
-      ok: true,
-      telefono: vendedor.telefono || '',
-      anuncios: Array.isArray(vendedor.anuncios) ? vendedor.anuncios : [],
-    });
+    const v = await vendedorDe(req);
+    if (!v) return json(res, 401, { ok: false, error: 'Entra con tu teléfono y tu clave.' });
+    const anuncio = (v.anuncios || []).find((a) => String(a.codigo || '').toUpperCase() === codigo);
+    if (!anuncio) return json(res, 404, { ok: false, error: 'Ese anuncio no es tuyo.' });
+
+    const permitido = (accion === 'renovar' && anuncio.status === 'caducado')
+      || (accion === 'vendido' && ['publicado', 'reservado'].includes(anuncio.status))
+      || (accion === 'retirar' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status));
+    if (!permitido) return json(res, 409, { ok: false, error: 'Ese anuncio ya no permite esa acción.' });
+
+    const nombre = `${Date.now()}-${crypto.randomBytes(5).toString('hex')}.json`;
+    await auth.escribirRepo(process.env, `acciones-mercadito/${nombre}`, {
+      v: 1,
+      telefono: v.telefono,
+      codigo,
+      accion,
+      ts: Date.now(),
+      origen: 'mis-anuncios',
+    }, `mercadito: ${accion} ${codigo}`);
+    return json(res, 202, { ok: true, mensaje: 'Acción recibida. Se aplicará en el próximo minuto.' });
   } catch (e) {
-    return json(res, 502, { ok: false, error: 'No pude leer tus anuncios. Inténtalo de nuevo.' });
+    return json(res, 502, { ok: false, error: 'No pude procesar la acción. Inténtalo de nuevo.' });
   }
 };
