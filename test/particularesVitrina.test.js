@@ -77,6 +77,13 @@ test('la portada de la tienda enlaza 3B Mercadito junto a Taxi', () => {
   assert.match(ref, /\/mercadito\?ref=/);
 });
 
+test('Mis anuncios está arriba, al lado de Publicar, sin el duplicado Vende lo tuyo', () => {
+  assert.match(html, /class="btn-mis"/);
+  assert.match(html, /href="\/mercadito\/mis-anuncios"/);
+  assert.match(html, /href="\/vende" class="btn-mini">Publicar/);
+  assert.strictEqual(html.includes('Vende lo tuyo'), false);
+});
+
 test('la vitrina usa el logo de 3B Mercadito', () => {
   assert.match(html, /class="marca-logo"/);
   assert.match(html, /src="\/logo-mercadito\.png"/);
