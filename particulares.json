@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797253303483,
+  "generado": 1797258472296,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,25 @@
     }
   ],
   "items": [
+    {
+      "codigo": "CTBL",
+      "nombre": "MPPT PowMr de 100amp",
+      "precio": 226,
+      "moneda": "USD",
+      "cat": "Herramientas",
+      "catId": "herramientas",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "MPPT PowMr de 100amp, excelente marca y calidad premium la mejor opción para su sistema solar",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797258330/particulares/eonxzdzkj4xk0i4ea3yg.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797258330/particulares/rmyrxmx9zh17xizqlk3u.jpg"
+      ],
+      "creado": 1797258331227,
+      "publicado": 1797258466567,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "LZ83",
       "nombre": "Batería LiFePO4 Buknuwo 12.8V 150Ah con Bluetooth",
