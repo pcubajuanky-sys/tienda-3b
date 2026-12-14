@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T01:34:16.698Z",
+  "generado": "2026-12-14T09:04:14.839Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1132,7 +1132,7 @@
         ]
       },
       "maxOpciones": {
-        "PLATEADO": 6
+        "PLATEADO": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -2180,10 +2180,10 @@
       "subcat": "",
       "notes": "Cesto de tela de alta calidad y Súper Gran Capacidad. Agarraderas metálicas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791728837/productos/la1c8t3m8fmm5pybllmq.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
+      "precioUSD": 6.65,
+      "precioCUP": 6517,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 1,
       "envio": {
@@ -2192,6 +2192,8 @@
       },
       "envioGratis": true,
       "creado": 1791729019839,
+      "precioNormalUSD": 7,
+      "precioNormalCUP": 6860,
       "estrellas": {
         "prom": 5,
         "n": 1
@@ -2543,7 +2545,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 8
+        "NEGRO": 7
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3619,10 +3621,10 @@
       "subcat": "",
       "notes": "Hamaca de uso personal con capacidad para adultos y niños",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
-      "precioUSD": 11.4,
-      "precioCUP": 11172,
+      "precioUSD": 12,
+      "precioCUP": 11760,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 1,
       "envio": {
@@ -3630,9 +3632,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785008058883,
-      "precioNormalUSD": 12,
-      "precioNormalCUP": 11760
+      "creado": 1785008058883
     },
     {
       "id": "p_1792886712538",
@@ -3703,7 +3703,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895935/productos/d9kvlfrhshmchtj9web6.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895944/productos/g7pydfe8laof737kiuw5.jpg"
       ],
-      "max": 6,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4144,7 +4144,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 7,
+      "max": 6,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8400,7 +8400,8 @@
       "codigo": "DQMN",
       "name": "Aro de luz",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788553013/productos/jszpxp6ll0ymemeilcjd.jpg",
-      "cat": "Celulares y Audio"
+      "cat": "Celulares y Audio",
+      "esperando": 1
     },
     {
       "codigo": "Q9SZ",
@@ -9670,8 +9671,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "BSLH",
-    "hasta": 1797220800000
+    "codigo": "GHDW",
+    "hasta": 1797307200000
   },
   "cupones": {
     "visibles": [],
