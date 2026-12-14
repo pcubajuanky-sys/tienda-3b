@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T01:29:16.557Z",
+  "generado": "2026-12-14T01:34:16.698Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6834,6 +6834,7 @@
         "NEGRO / M": 1,
         "BEIGE / S": 1,
         "VERDE / S": 1,
+        "VERDE / M": 1,
         "ROJO / S": 1,
         "AZUL / M": 1,
         "AZUL / L": 1,
@@ -6846,7 +6847,6 @@
         "GRIS / S",
         "GRIS / M",
         "BEIGE / M",
-        "VERDE / M",
         "ROJO / M",
         "ROJO / L",
         "AZUL / S"
