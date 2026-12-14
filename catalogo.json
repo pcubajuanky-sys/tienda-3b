@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T14:44:22.807Z",
+  "generado": "2026-12-14T17:19:23.363Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -897,7 +897,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 6,
+      "max": 4,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1287,7 +1287,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 2,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1363,7 +1363,6 @@
           "Sabores"
         ],
         "opciones": [
-          "MELÓN",
           "MELOCOTÓN",
           "MANGO",
           "LIMÓN",
@@ -1374,21 +1373,19 @@
           "CEREZA",
           "CAFÉ",
           "MENTA"
-        ],
-        "agotadas": [
-          "FRAMBUESA"
         ]
       },
       "maxOpciones": {
-        "MELÓN": 8,
-        "MELOCOTÓN": 9,
-        "MANGO": 8,
-        "LIMÓN": 9,
-        "VAINILLA": 7,
-        "ALOE": 6,
-        "CEREZA": 7,
-        "CAFÉ": 8,
-        "MENTA": 5
+        "MELOCOTÓN": 1,
+        "MANGO": 2,
+        "LIMÓN": 7,
+        "COCO": 8,
+        "VAINILLA": 1,
+        "ALOE": 4,
+        "ROSA": 3,
+        "CEREZA": 1,
+        "CAFÉ": 6,
+        "MENTA": 2
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -2538,14 +2535,15 @@
           "Color"
         ],
         "opciones": [
-          "NEGRO"
-        ],
-        "agotadas": [
-          "ROSA"
+          "ROSA",
+          "NEGRO",
+          "NEGRO CON ROSA"
         ]
       },
       "maxOpciones": {
-        "NEGRO": 7
+        "ROSA": 2,
+        "NEGRO": 4,
+        "NEGRO CON ROSA": 1
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -2863,25 +2861,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1789256890851
-    },
-    {
-      "id": "p_1787088450511",
-      "codigo": "TF6K",
-      "name": "Esponjas de baño",
-      "cat": "Hogar y Limpieza",
-      "subcat": "",
-      "notes": "Esponjas de baño de variedad de colores 🌈",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791646509/productos/hpgyka4hnhygbxsumvre.jpg",
-      "precioUSD": 0.6,
-      "precioCUP": 588,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1787088450518
     },
     {
       "id": "p_1785733992043",
@@ -3323,8 +3302,7 @@
           "Tonos"
         ],
         "opciones": [
-          "C",
-          "D"
+          "C"
         ],
         "agotadas": [
           "A",
@@ -3332,8 +3310,7 @@
         ]
       },
       "maxOpciones": {
-        "C": 3,
-        "D": 2
+        "C": 1
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3887,7 +3864,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450851/productos/awo1p9njjlmbjuucki0t.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450864/productos/zeuyvnnyokggwendberf.jpg"
       ],
-      "max": 5,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3913,7 +3890,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062131/productos/aeuybg7kiuvpnmlvvydk.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062137/productos/pesyxwpp8ytkaxaflynp.jpg"
       ],
-      "max": 9,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4049,6 +4026,26 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1795063354984
+    },
+    {
+      "id": "p_1786916805434",
+      "codigo": "2ZW2",
+      "name": "Kit de 8 Mini Bloques-Lima de uñas",
+      "cat": "Belleza y Cuidado",
+      "subcat": "",
+      "notes": "El paquete contiene 8 bloquesitos de uñas negros. Medidas exactas en la imagen",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786916683/productos/nmkkdiogx2oxwgwc0hcx.jpg",
+      "precioUSD": 1,
+      "precioCUP": 980,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 6,
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1786916805434
     },
     {
       "id": "p_1792342171217",
@@ -4460,7 +4457,7 @@
       "name": "Lima de pies",
       "cat": "Belleza y Cuidado",
       "subcat": "",
-      "notes": "Lima de pies de acero inoxidable con juego de repuesto gratuito, herramienta profesional para eliminar piel muerta, con mango antideslizante y apta para uso en seco y húmedo",
+      "notes": "Lima de pies de acero inoxidable con juego de repuesto gratuito, herramienta profesional para eliminar piel muerta, con mango antideslizante y apta para uso en seco y húmedo. El Kit incluye el Mango de acero, la lija de acero, cuchillas y 10 repuestos de cuchillas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782339455/productos/f44wmt0fyjhno0mjzndp.jpg",
       "precioUSD": 4,
       "precioCUP": 3920,
@@ -4652,7 +4649,6 @@
         "opciones": [
           "NEGRA",
           "BLANCA",
-          "GRIS",
           "CELESTE",
           "NARANJA"
         ],
@@ -4662,8 +4658,8 @@
         ]
       },
       "maxOpciones": {
-        "BLANCA": 8,
-        "GRIS": 4,
+        "NEGRA": 9,
+        "BLANCA": 3,
         "CELESTE": 1,
         "NARANJA": 1
       },
@@ -4714,27 +4710,6 @@
       "creado": 1791925032570
     },
     {
-      "id": "p_1782259680772",
-      "codigo": "4NDS",
-      "name": "Mascarilla para puntos negros",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "Mascarilla facial negra de carbón de bambú,  limpieza profunda de la piel facial para puntos negros y blancos, extractos naturales, ingrediente suave, hidratante y control de grasa, ilumina la piel, apta para todo tipo de piel, la piel luce visiblemente rejuvenecida",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259607/productos/vyo6dwsbzxnipbsgrtc9.jpg",
-      "precioUSD": 3,
-      "precioCUP": 2940,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1782259680772
-    },
-    {
       "id": "p_1789255852331",
       "codigo": "YL97",
       "name": "Medias Negras (2 pares)",
@@ -4779,26 +4754,6 @@
       },
       "envioGratis": true,
       "creado": 1790795440877
-    },
-    {
-      "id": "p_1786916805434",
-      "codigo": "2ZW2",
-      "name": "Mini Bloques-Lima de uñas",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "El paquete contiene 8 bloquesitos de uñas negros. Medidas exactas en la imagen",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786916683/productos/nmkkdiogx2oxwgwc0hcx.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 6,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1786916805434
     },
     {
       "id": "p_1781005462535",
@@ -5390,7 +5345,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792805484/productos/uf3w8weiz5x8nizrx2mv.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792805488/productos/cuggdqz7vr5r4finmwdv.jpg"
       ],
-      "max": 4,
+      "max": 2,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5415,7 +5370,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792976334/productos/yotrahzlps1slucnirrd.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792976339/productos/w25vhihfiwibjxrszpsi.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5822,6 +5777,48 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1788234402388
+    },
+    {
+      "id": "p_1787088450511",
+      "codigo": "TF6K",
+      "name": "Pareja de Esponjas de baño",
+      "cat": "Hogar y Limpieza",
+      "subcat": "",
+      "notes": "Esponjas de baño de variedad de colores 🌈. El precio es por 2 unidades",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791646509/productos/hpgyka4hnhygbxsumvre.jpg",
+      "precioUSD": 1,
+      "precioCUP": 980,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Colores"
+        ],
+        "opciones": [
+          "ROJO",
+          "ROSA",
+          "MORADO",
+          "AZUL",
+          "VERDE",
+          "BLANCO",
+          "ROJO CON VERDE"
+        ]
+      },
+      "maxOpciones": {
+        "ROJO": 3,
+        "ROSA": 8,
+        "MORADO": 4,
+        "AZUL": 5,
+        "VERDE": 7,
+        "BLANCO": 7,
+        "ROJO CON VERDE": 1
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1787088450518
     },
     {
       "id": "p_1791633427118",
@@ -6464,7 +6461,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 4,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7716,15 +7713,15 @@
     {
       "id": "p_1786917303962",
       "codigo": "M4CQ",
-      "name": "Set de uñas",
+      "name": "Set de uñas de 3 piezas",
       "cat": "Belleza y Cuidado",
       "subcat": "",
-      "notes": "Conjunto de 4 productos escenciales para el cuidado de las uñas. El kit contiene Deshidratador - Primer - Base - Top Coat\nTodo lo necesario para una perfecta aplicación de manicura en gel, tanto casera como profesional",
+      "notes": "Conjunto de 3 productos escenciales para el cuidado de las uñas. El kit contiene - Primer - Base - Top Coat\nTodo lo necesario para una perfecta aplicación de manicura en gel, tanto casera como profesional",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786917082/productos/qz13ovqg9b20lilzffk9.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
+      "precioUSD": 6,
+      "precioCUP": 5880,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "colecciones": [
         "regalar"
@@ -7735,7 +7732,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1786917303963
+      "creado": 1786917303963,
+      "precioNormalUSD": 8,
+      "precioNormalCUP": 7840
     },
     {
       "id": "p_1794060931787",
@@ -8019,7 +8018,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8902,6 +8901,12 @@
       "name": "Máquina de Pelar Profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896104/productos/pxnnsadz8grhw3sdhrkq.jpg",
       "cat": "Barbería"
+    },
+    {
+      "codigo": "4NDS",
+      "name": "Mascarilla para puntos negros",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259607/productos/vyo6dwsbzxnipbsgrtc9.jpg",
+      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "F4HN",
