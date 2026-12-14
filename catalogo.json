@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T13:54:22.153Z",
+  "generado": "2026-12-14T14:44:22.807Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1287,7 +1287,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 1,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2582,11 +2582,9 @@
         ]
       },
       "maxOpciones": {
-        "AZUL": 2
+        "AZUL": 2,
+        "NEGRA": 1
       },
-      "esperaOpciones": [
-        "NEGRA"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6814,7 +6812,6 @@
           "GRIS / M",
           "BEIGE / S",
           "BEIGE / M",
-          "VERDE / S",
           "VERDE / M",
           "ROJO / S",
           "ROJO / M",
@@ -6823,24 +6820,22 @@
           "AZUL / M",
           "AZUL / L",
           "AZUL MARINO / S",
-          "AZUL MARINO / M",
-          "AZUL MARINO / L"
+          "AZUL MARINO / M"
         ],
         "agotadas": [
+          "VERDE / S",
           "VERDE / L"
         ]
       },
       "maxOpciones": {
         "NEGRO / M": 1,
         "BEIGE / S": 1,
-        "VERDE / S": 1,
         "VERDE / M": 1,
         "ROJO / S": 1,
         "AZUL / M": 1,
         "AZUL / L": 1,
         "AZUL MARINO / S": 1,
-        "AZUL MARINO / M": 1,
-        "AZUL MARINO / L": 1
+        "AZUL MARINO / M": 1
       },
       "esperaOpciones": [
         "NEGRO / S",
@@ -6857,76 +6852,6 @@
       },
       "envioGratis": true,
       "creado": 1796765731190
-    },
-    {
-      "id": "p_1796765738344",
-      "codigo": "44M8",
-      "name": "Pulover de hombre con líneas en hombros",
-      "cat": "Pulóveres y Ropa de Hombre",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765467/productos/oh3d2iefdrounhryduxl.jpg",
-      "precioUSD": 5,
-      "precioCUP": 4900,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765470/productos/epcyidm1kbciigwdkjzx.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796765478/productos/vocsxnbztmqn4hiktoj8.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color",
-          "Talla"
-        ],
-        "opciones": [
-          "NEGRO / S",
-          "NEGRO / M",
-          "GRIS / S",
-          "GRIS / M",
-          "BEIGE / S",
-          "BEIGE / M",
-          "VERDE / S",
-          "VERDE / M",
-          "VERDE / L",
-          "ROJO / S",
-          "ROJO / M",
-          "ROJO / L",
-          "AZUL / S",
-          "AZUL / M",
-          "AZUL / L",
-          "AZUL MARINO / S",
-          "AZUL MARINO / M",
-          "AZUL MARINO / L"
-        ]
-      },
-      "maxOpciones": {
-        "NEGRO / S": 1,
-        "NEGRO / M": 1,
-        "GRIS / S": 1,
-        "GRIS / M": 1,
-        "BEIGE / S": 1,
-        "BEIGE / M": 1,
-        "VERDE / S": 1,
-        "VERDE / M": 1,
-        "VERDE / L": 1,
-        "ROJO / S": 1,
-        "ROJO / M": 1,
-        "ROJO / L": 1,
-        "AZUL / S": 1,
-        "AZUL / M": 1,
-        "AZUL / L": 1,
-        "AZUL MARINO / S": 1,
-        "AZUL MARINO / M": 1,
-        "AZUL MARINO / L": 1
-      },
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796765738344
     },
     {
       "id": "p_1793997729489",
@@ -8859,7 +8784,7 @@
       "name": "Guantillas Calidad Premium",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098869/productos/brnb7uui5qodsuvg91lf.jpg",
       "cat": "Salud y Gym",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "Q6E7",
