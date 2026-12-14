@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T23:50:26.799Z",
+  "generado": "2026-12-15T00:00:28.356Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -309,7 +309,6 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-14|t1",
         "2026-12-14|t2",
         "2026-12-14|t3"
       ]
@@ -1810,16 +1809,15 @@
           "Color"
         ],
         "opciones": [
-          "NEGRO",
           "MARRÓN"
+        ],
+        "agotadas": [
+          "NEGRO"
         ]
       },
       "maxOpciones": {
         "MARRÓN": 1
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2077,7 +2075,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796328733/productos/yuvbbp76nkmnwj2ztzqm.jpg"
       ],
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3146,12 +3144,10 @@
         ]
       },
       "maxOpciones": {
-        "A": 2
+        "A": 2,
+        "B": 1,
+        "D": 1
       },
-      "esperaOpciones": [
-        "B",
-        "D"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6763,17 +6759,19 @@
           "Talla"
         ],
         "opciones": [
-          "NEGRO / S",
           "GRIS / S"
         ],
         "agotadas": [
+          "NEGRO / S",
           "NEGRO / M",
           "NEGRO / L",
           "GRIS / M",
           "GRIS / L"
         ]
       },
-      "espera": true,
+      "maxOpciones": {
+        "GRIS / S": 1
+      },
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6804,7 +6802,6 @@
           "Talla"
         ],
         "opciones": [
-          "NEGRO / S",
           "NEGRO / M",
           "GRIS / S",
           "GRIS / M",
@@ -6821,28 +6818,28 @@
           "AZUL MARINO / M"
         ],
         "agotadas": [
+          "NEGRO / S",
           "VERDE / S",
           "VERDE / L"
         ]
       },
       "maxOpciones": {
         "NEGRO / M": 1,
+        "GRIS / S": 1,
         "BEIGE / S": 1,
         "VERDE / M": 1,
         "ROJO / S": 1,
+        "AZUL / S": 1,
         "AZUL / M": 1,
         "AZUL / L": 1,
         "AZUL MARINO / S": 1,
         "AZUL MARINO / M": 1
       },
       "esperaOpciones": [
-        "NEGRO / S",
-        "GRIS / S",
         "GRIS / M",
         "BEIGE / M",
         "ROJO / M",
-        "ROJO / L",
-        "AZUL / S"
+        "ROJO / L"
       ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -7252,7 +7249,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
