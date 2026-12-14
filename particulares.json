@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797197028316,
+  "generado": 1797253066337,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,25 @@
     }
   ],
   "items": [
+    {
+      "codigo": "E6N9",
+      "nombre": "Batería LiFePO4 Dumfume 12.8V 150Ah",
+      "precio": 350,
+      "moneda": "USD",
+      "cat": "Herramientas",
+      "catId": "herramientas",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Batería LiFePO4 Dumfume 12.8V 150Ah Almacene energía de forma segura y eficiente con esta batería de litio ferro-fosfato. Características principales: Tecnología LiFePO4: mayor seguridad y estabilidad térmica Capacidad de 150Ah Voltaje nominal 12.8V Ciclo de vida prolongado (miles de ciclos de carga",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797252916/particulares/jdfu6zusk5df977zcucn.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797252916/particulares/we20uah6ngggbxgzfrnx.jpg"
+      ],
+      "creado": 1797252917085,
+      "publicado": 1797253062283,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "FBBX",
       "nombre": "Camiseta de Fútbol",
