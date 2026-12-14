@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797253066337,
+  "generado": 1797253303483,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,26 @@
     }
   ],
   "items": [
+    {
+      "codigo": "LZ83",
+      "nombre": "Batería LiFePO4 Buknuwo 12.8V 150Ah con Bluetooth",
+      "precio": 350,
+      "moneda": "USD",
+      "cat": "Herramientas",
+      "catId": "herramientas",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Batería LiFePO4 Buknuwo 12.8V 150Ah con Bluetooth Monitoree el estado de su batería desde el teléfono gracias a su conexión Bluetooth. Características principales: Tecnología LiFePO4 de alta seguridad y larga vida útil Capacidad de 150Ah Voltaje nominal 12.8V Conexión Bluetooth para consulta de volt",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797253186/particulares/qrjnthu4ckgchkl3szpg.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797253186/particulares/ekci2ks0azqztlnve6g3.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797253186/particulares/n3unljb90n33tpmhvtic.jpg"
+      ],
+      "creado": 1797253186959,
+      "publicado": 1797253301167,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "E6N9",
       "nombre": "Batería LiFePO4 Dumfume 12.8V 150Ah",
