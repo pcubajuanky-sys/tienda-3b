@@ -36,6 +36,12 @@
     return s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
   }
 
+  function estadoSello(estado) {
+    const e = String(estado || '').trim().toLowerCase();
+    if (e !== 'nuevo' && e !== 'usado') return '';
+    return `<span class="estado-sello ${e}">${capital(e)}</span>`;
+  }
+
   function fotoDe(item) {
     const fotos = fotosDe(item);
     return fotos[0] || '';
@@ -261,7 +267,7 @@
       <div class="anuncio-cuerpo">
         <h3>${esc(item.nombre)}</h3>
         <p class="anuncio-precio">${precioHtml(item)}</p>
-        <p class="anuncio-meta">${esc(capital(item.estado))} · ${esc(item.zona)}</p>
+        <p class="anuncio-meta">${estadoSello(item.estado)}${estadoSello(item.estado) ? ' · ' : ''}${esc(item.zona)}</p>
         <p class="anuncio-desc">${esc(item.descripcion || '')}</p>
         <p class="anuncio-hace">${esc(hace(item.creado || item.publicado))}</p>
       </div>
@@ -418,7 +424,7 @@
 
     $('modal-nombre').textContent = item.nombre;
     $('modal-precio').innerHTML = precioHtml(item);
-    $('modal-meta').textContent = `${capital(item.estado)} · ${item.zona} · ${item.cat}`;
+    $('modal-meta').innerHTML = `${estadoSello(item.estado)}${estadoSello(item.estado) ? ' · ' : ''}${esc(item.zona)} · ${esc(item.cat)}`;
     $('modal-desc').textContent = item.descripcion || 'Sin descripción.';
     const aviso = $('compartir-aviso');
     if (aviso) aviso.textContent = '';

@@ -696,6 +696,22 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
   font-size: 0.85rem;
 }
 
+.estado-sello {
+  display: inline-block;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  background: #f3e8ff;
+  color: #4c1d95;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.estado-sello.nuevo { background: #dcfce7; color: #14532d; }
+.estado-sello.usado { background: #ede9fe; color: #4c1d95; }
+
 .sello-particular {
   position: absolute;
   top: 0.7rem;

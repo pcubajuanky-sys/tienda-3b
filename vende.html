@@ -41,14 +41,19 @@
               <option value="">Cargando…</option>
             </select>
           </div>
-          <div>
-            <label for="estado">Estado</label>
-            <select id="estado" name="estado" required>
-              <option value="">Elige…</option>
-              <option value="nuevo">Nuevo</option>
-              <option value="usado">Usado</option>
-            </select>
-          </div>
+          <fieldset class="estado-opciones">
+            <legend>¿Nuevo o usado?</legend>
+            <div class="estado-botones">
+              <label class="estado-opcion">
+                <input id="estado-nuevo" type="radio" name="estado" value="nuevo" required>
+                <span>Nuevo</span>
+              </label>
+              <label class="estado-opcion">
+                <input id="estado-usado" type="radio" name="estado" value="usado">
+                <span>Usado</span>
+              </label>
+            </div>
+          </fieldset>
         </div>
       </fieldset>
 
@@ -154,6 +159,6 @@
     </div>
   </footer>
 
-  <script src="/particulares.js?v=7" defer></script>
+  <script src="/particulares.js?v=8" defer></script>
 </body>
 </html>

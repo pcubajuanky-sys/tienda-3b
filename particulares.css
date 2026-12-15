@@ -152,6 +152,64 @@ textarea { resize: vertical; }
   margin-top: 0.9rem;
 }
 
+.estado-opciones {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.estado-opciones legend {
+  margin: 0 0 0.35rem;
+  padding: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.estado-botones {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.estado-opcion {
+  flex: 1;
+  margin: 0;
+  cursor: pointer;
+}
+
+.estado-opcion input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.estado-opcion span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.55rem 0.7rem;
+  border: 2px solid #ddd6fe;
+  border-radius: 12px;
+  background: #fff;
+  color: #4c1d95;
+  font-weight: 700;
+  transition: background 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.estado-opcion input:checked + span {
+  background: #dcfce7;
+  border-color: #15803d;
+  color: #14532d;
+  box-shadow: 0 3px 0 #15803d;
+}
+
+.estado-opcion input:focus-visible + span {
+  outline: 3px solid #7c3aed;
+  outline-offset: 2px;
+}
+
 .ayuda {
   margin: 0.35rem 0 0;
   font-size: 0.8rem;

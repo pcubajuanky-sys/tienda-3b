@@ -126,6 +126,13 @@ test('el pedido usa los turnos reales de la tienda', () => {
   assert.strictEqual(html.includes('id="p-horario"'), false);
 });
 
+test('la ficha y la tarjeta muestran Nuevo o Usado', () => {
+  assert.match(js, /estado-sello/);
+  assert.match(js, /estadoSello/);
+  assert.match(css, /\.estado-sello\.nuevo/);
+  assert.match(css, /\.estado-sello\.usado/);
+});
+
 test('la ficha muestra todas las fotos del anuncio', () => {
   assert.match(html, /id="foto-prev"/);
   assert.match(html, /id="foto-next"/);

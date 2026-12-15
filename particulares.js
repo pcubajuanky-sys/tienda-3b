@@ -279,13 +279,14 @@
     evento.preventDefault();
     limpiarMensajes();
 
+    const estadoSel = document.querySelector('input[name="estado"]:checked');
     const datos = {
       nombre: $('nombre').value.trim(),
       precio: Number($('precio').value),
       cantidad: Number($('cantidad').value),
       moneda: $('moneda').value,
       cat: $('cat').value,
-      estado: $('estado').value,
+      estado: estadoSel ? estadoSel.value : '',
       zona: $('zona').value.trim(),
       direccion: $('direccion').value.trim(),
       telefono: $('telefono').value.trim(),

@@ -45,6 +45,9 @@ test('el JS del formulario habla con el API y lee la configuración', () => {
   assert.match(js, /fetch\('\/vende-config\.json'/);
   assert.match(js, /prepararFoto/);
   assert.match(html, /id="cantidad"/);
+  assert.match(html, /name="estado" value="nuevo"/);
+  assert.match(html, /name="estado" value="usado"/);
+  assert.match(js, /input\[name="estado"\]:checked/);
   assert.match(js, /cantidad: datos\.cantidad/);
   assert.match(js, /cantidad: Number\(\$\('cantidad'\)\.value\)/);
   assert.match(js, /toDataURL\('image\/jpeg'/);
