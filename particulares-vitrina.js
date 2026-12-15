@@ -23,6 +23,8 @@
     mensajeriaCUP: 150,
     ref: '',
     activo: false,
+    fotos: [],
+    fotoIdx: 0,
   };
 
   function esc(valor) {
@@ -35,8 +37,46 @@
   }
 
   function fotoDe(item) {
-    const foto = Array.isArray(item.fotos) ? item.fotos[0] : '';
-    return typeof foto === 'string' && RE_FOTO.test(foto) ? foto : '';
+    const fotos = fotosDe(item);
+    return fotos[0] || '';
+  }
+
+  function fotosDe(item) {
+    const lista = Array.isArray(item && item.fotos) ? item.fotos : [];
+    return lista.filter((f) => typeof f === 'string' && RE_FOTO.test(f));
+  }
+
+  function mostrarFoto(indice) {
+    const total = estado.fotos.length;
+    const img = $('modal-img');
+    const prev = $('foto-prev');
+    const next = $('foto-next');
+    const contador = $('foto-contador');
+    const miniaturas = $('foto-miniaturas');
+    if (!img) return;
+    if (!total) {
+      img.removeAttribute('src');
+      img.alt = '';
+      img.hidden = true;
+      if (prev) prev.hidden = true;
+      if (next) next.hidden = true;
+      if (contador) contador.textContent = '';
+      if (miniaturas) miniaturas.innerHTML = '';
+      return;
+    }
+    const i = ((Number(indice) || 0) % total + total) % total;
+    estado.fotoIdx = i;
+    img.hidden = false;
+    img.src = estado.fotos[i];
+    img.alt = `${(estado.actual && estado.actual.nombre) || 'Artículo'} — foto ${i + 1} de ${total}`;
+    if (prev) prev.hidden = total < 2;
+    if (next) next.hidden = total < 2;
+    if (contador) contador.textContent = total > 1 ? `${i + 1} / ${total}` : '';
+    if (miniaturas) {
+      miniaturas.innerHTML = total > 1 ? estado.fotos.map((f, n) => (
+        `<button type="button" class="foto-mini${n === i ? ' activa' : ''}" data-foto-idx="${n}" aria-label="Ver foto ${n + 1}"${n === i ? ' aria-current="true"' : ''}><img src="${esc(f)}" alt="" loading="lazy"></button>`
+      )).join('') : '';
+    }
   }
 
   function precioHtml(item) {
@@ -208,6 +248,7 @@
 
   function tarjeta(item) {
     const foto = fotoDe(item);
+    const totalFotos = fotosDe(item).length;
     const imagen = foto
       ? `<img src="${esc(foto)}" alt="${esc(item.nombre)}" loading="lazy" decoding="async">`
       : '<div class="sin-foto">Sin foto</div>';
@@ -215,6 +256,7 @@
       <div class="anuncio-foto">
         ${imagen}
         <span class="sello-particular">3B Mercadito</span>
+        ${totalFotos > 1 ? `<span class="foto-cuenta">${totalFotos} fotos</span>` : ''}
       </div>
       <div class="anuncio-cuerpo">
         <h3>${esc(item.nombre)}</h3>
@@ -367,14 +409,11 @@
 
     const foto = fotoDe(item);
     const img = $('modal-img');
+    estado.fotos = fotosDe(item);
+    estado.fotoIdx = 0;
+    mostrarFoto(0);
     if (foto) {
-      img.src = foto;
       img.alt = item.nombre;
-      img.hidden = false;
-    } else {
-      img.removeAttribute('src');
-      img.alt = '';
-      img.hidden = true;
     }
 
     $('modal-nombre').textContent = item.nombre;
@@ -587,10 +626,23 @@
   $('compartir-link').addEventListener('click', compartirEnlace);
   $('p-cantidad').addEventListener('input', actualizarTotalPedido);
 
+  $('foto-prev').addEventListener('click', () => mostrarFoto(estado.fotoIdx - 1));
+  $('foto-next').addEventListener('click', () => mostrarFoto(estado.fotoIdx + 1));
+  $('foto-miniaturas').addEventListener('click', (evento) => {
+    const boton = evento.target.closest('[data-foto-idx]');
+    if (boton) mostrarFoto(Number(boton.dataset.fotoIdx));
+  });
+
   document.addEventListener('keydown', (evento) => {
-    if (evento.key !== 'Escape') return;
-    if (!$('pedido').hidden) cerrarPedido();
-    else if (!$('modal').hidden) cerrarDetalle();
+    if (evento.key === 'Escape') {
+      if (!$('pedido').hidden) cerrarPedido();
+      else if (!$('modal').hidden) cerrarDetalle();
+      return;
+    }
+    if (!$('modal').hidden && estado.fotos.length > 1) {
+      if (evento.key === 'ArrowLeft') mostrarFoto(estado.fotoIdx - 1);
+      if (evento.key === 'ArrowRight') mostrarFoto(estado.fotoIdx + 1);
+    }
   });
 
   $('pedido-form').addEventListener('submit', async (evento) => {

@@ -927,15 +927,95 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
 .modal-cerrar:hover { background: rgba(23, 35, 30, 0.85); }
 
 .modal-foto {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
   min-height: 100%;
   background: #e8e1d2;
 }
 
 .modal-foto img {
   width: 100%;
-  height: 100%;
+  flex: 1;
+  min-height: 0;
+  height: auto;
   object-fit: cover;
   display: block;
+}
+
+.foto-nav {
+  position: absolute;
+  top: 43%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(46, 16, 101, 0.72);
+  color: #fff;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.foto-prev { left: 0.6rem; }
+.foto-next { right: 0.6rem; }
+.foto-nav:hover { background: var(--verde); }
+.foto-nav:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+.foto-contador {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  z-index: 2;
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(46, 16, 101, 0.82);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.foto-miniaturas {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.45rem;
+  overflow-x: auto;
+  background: #2e1065;
+}
+
+.foto-miniaturas:empty { display: none; }
+
+.foto-mini {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.foto-mini img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.foto-mini.activa { border-color: #fff; box-shadow: 0 0 0 2px var(--verde); }
+.foto-mini:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+.foto-cuenta {
+  position: absolute;
+  right: 0.7rem;
+  bottom: 0.7rem;
+  padding: 0.28rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(46, 16, 101, 0.82);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
 }
 
 .modal-info {
@@ -1342,8 +1422,8 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
   .hero-sello { display: none; }
   .pasos { grid-template-columns: 1fr 1fr; }
   .modal-caja { grid-template-columns: 1fr; max-height: 90vh; overflow-y: auto; }
-  .modal-foto { max-height: 42vh; }
-  .modal-foto img { height: 42vh; }
+  .modal-foto { max-height: 46vh; }
+  .modal-foto img { height: auto; flex: 1; }
   .modal-info { overflow: visible; }
 }
 

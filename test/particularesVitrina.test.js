@@ -126,6 +126,17 @@ test('el pedido usa los turnos reales de la tienda', () => {
   assert.strictEqual(html.includes('id="p-horario"'), false);
 });
 
+test('la ficha muestra todas las fotos del anuncio', () => {
+  assert.match(html, /id="foto-prev"/);
+  assert.match(html, /id="foto-next"/);
+  assert.match(html, /id="foto-miniaturas"/);
+  assert.match(html, /id="foto-contador"/);
+  assert.match(js, /function fotosDe/);
+  assert.match(js, /function mostrarFoto/);
+  assert.match(js, /data-foto-idx/);
+  assert.match(js, /ArrowLeft/);
+});
+
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
 });
