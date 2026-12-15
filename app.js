@@ -1056,6 +1056,29 @@ function renderRegresos() {
     '</button>').join('') : '';
 }
 
+// «Se agotaron — avísame cuando vuelvan» (2026-12-13): misma tira compacta que las demás,
+// para que el cliente vea que el producto existe aunque hoy no haya y deje su aviso. Si
+// Stock+ publica cuánta gente espera, se muestra el número (sin nombres).
+function renderAgotadosDemanda() {
+  const sec = document.getElementById('agotados-demanda');
+  const tira = document.getElementById('agotados-demanda-tira');
+  if (!sec || !tira || !CAT) return;
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const prods = buscando ? [] : agotadosDeLaPagina().slice(0, 10);
+  const mostrar = prods.length > 0;
+  sec.hidden = !mostrar;
+  tira.innerHTML = mostrar ? prods.map((a) => {
+    const foto = a.foto ? fotoMosaico(a.foto) : '';
+    const espera = Number(a.esperando) || 0;
+    const pie = espera > 0 ? '🔔 ' + espera + ' esperando' : '🔔 Avísame';
+    return '<button type="button" class="rel-card completar-card" data-agotado-demanda="' + escapeHtml(a.codigo) + '">' +
+      '<span class="rel-foto">' + (foto ? '<img src="' + escapeHtml(foto) + '" alt="" loading="lazy">' : '') + '</span>' +
+      '<span class="rel-nom">' + escapeHtml(a.name) + '</span>' +
+      '<span class="rel-precio">' + escapeHtml(pie) + '</span>' +
+      '</button>';
+  }).join('') : '';
+}
+
 // «Recién llegado». Gemela de renderRecientes: marcado compacto, SIN botones de cantidad
 // (la tarjeta completa duplicaría el id acc-<id> de la parrilla).
 function renderNuevos() {
@@ -1213,6 +1236,7 @@ function renderGrid() {
   renderNuevos();
   renderRecientes();
   renderRegresos();
+  renderAgotadosDemanda();
   renderChipFav();
 }
 
@@ -3794,6 +3818,15 @@ async function iniciar() {
   if (tiraRegresos) tiraRegresos.addEventListener('click', (e) => {
     const b = e.target.closest('[data-regreso]');
     if (b) abrirDetalle(b.dataset.regreso);
+  });
+  const tiraAgotadosDemanda = document.getElementById('agotados-demanda-tira');
+  if (tiraAgotadosDemanda) tiraAgotadosDemanda.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-agotado-demanda]');
+    if (!b) return;
+    const a = agotadosDeLaPagina().find((x) => String(x.codigo).toUpperCase() === String(b.dataset.agotadoDemanda).toUpperCase());
+    if (!a) return;
+    metrica('aviso_agotado_click', { codigo: a.codigo, esperando: Number(a.esperando) || 0 });
+    abrirAgotado(a);
   });
   ['regalar', 'apagones'].forEach((id) => {
     const t = document.getElementById('col-' + id + '-tira');
