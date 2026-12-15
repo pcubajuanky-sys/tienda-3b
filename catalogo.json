@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T00:00:27.467Z",
+  "generado": "2026-12-15T00:05:29.586Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1141,49 +1141,6 @@
       "creado": 1787457398463
     },
     {
-      "id": "p_1787498450640",
-      "codigo": "S55V",
-      "name": "Aretitos de fantasía",
-      "cat": "Relojes y Prendas",
-      "subcat": "",
-      "notes": "El precio es por el cartoncillo de los 6 pares del conjunto inferior",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787498339/productos/qerjq0wjoh09c54jwder.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "cup",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1787498450640
-    },
-    {
-      "id": "p_1787498656646",
-      "codigo": "YY9F",
-      "name": "Argollas de fantasía",
-      "cat": "Relojes y Prendas",
-      "subcat": "",
-      "notes": "El precio es por 5 pares aleatorios. Puede elegir si los quiere en dorado o en plateado",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787498445/productos/ntlohuqouh4xad5tbkva.jpg",
-      "precioUSD": 0.8,
-      "precioCUP": 784,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796943494/productos/qbwtvszg1nuyr2vcqvgr.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1787498656647
-    },
-    {
       "id": "p_1786922285289",
       "codigo": "D3NR",
       "name": "Arnés para perros",
@@ -1295,31 +1252,6 @@
       "envioGratis": true,
       "creado": 1790782043818,
       "regreso": 1795058596754.604
-    },
-    {
-      "id": "p_1796158746387",
-      "codigo": "WM5C",
-      "name": "Audífonos M46",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Estos auriculares inalámbricos tienen un diseño intrauditivo que evita la fuga de sonido, proporcionando una calidad de audio Hifi. Viene con un display de espejo inteligente y carga TYPE-C, lo que los hace adecuados para llamadas, videos y deportes.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158605/productos/eilbugsdl7dlbqpfa6pd.jpg",
-      "precioUSD": 8,
-      "precioCUP": 7840,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158607/productos/xmzbtsphl2dmkjq4eqov.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158621/productos/odejj2g7bmdpkyhn95f5.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796158746387
     },
     {
       "id": "p_1796158191181",
@@ -8317,6 +8249,18 @@
       "cat": "Relojes y Prendas"
     },
     {
+      "codigo": "S55V",
+      "name": "Aretitos de fantasía",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787498339/productos/qerjq0wjoh09c54jwder.jpg",
+      "cat": "Relojes y Prendas"
+    },
+    {
+      "codigo": "YY9F",
+      "name": "Argollas de fantasía",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787498445/productos/ntlohuqouh4xad5tbkva.jpg",
+      "cat": "Relojes y Prendas"
+    },
+    {
       "codigo": "DQMN",
       "name": "Aro de luz",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788553013/productos/jszpxp6ll0ymemeilcjd.jpg",
@@ -8390,6 +8334,12 @@
       "codigo": "QD4E",
       "name": "Audífonos inalámbricos X55",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785089336/productos/k1vaswogj1rww7enirsk.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
+      "codigo": "WM5C",
+      "name": "Audífonos M46",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158605/productos/eilbugsdl7dlbqpfa6pd.jpg",
       "cat": "Celulares y Audio"
     },
     {
