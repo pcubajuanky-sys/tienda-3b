@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797359694795,
+  "generado": 1797360052010,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "LRHV",
+      "nombre": "Juguete",
+      "precio": 10000,
+      "moneda": "CUP",
+      "cat": "Juguetes",
+      "catId": "juguetes",
+      "estado": "usado",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "De uso pero como nuevo",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797359949/particulares/nlui33zaj0y6a1hybdmq.jpg"
+      ],
+      "creado": 1797359950931,
+      "publicado": 1797360048072,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "LV99",
       "nombre": "Juguete lego",
