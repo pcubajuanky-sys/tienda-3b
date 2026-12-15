@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797360052010,
+  "generado": 1797379240679,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "LREE",
+      "nombre": "Bocina para computadora, laptop, etc…",
+      "precio": 15,
+      "moneda": "USD",
+      "cat": "Tecnología",
+      "catId": "tecnologia",
+      "estado": "nuevo",
+      "zona": "San Antonio de los baños",
+      "descripcion": "Nueva",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797379132/particulares/tjbbxakiojvyamphrsby.jpg"
+      ],
+      "creado": 1797379132615,
+      "publicado": 1797379236622,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "LRHV",
       "nombre": "Juguete",
