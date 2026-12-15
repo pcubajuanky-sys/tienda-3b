@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T19:09:39.445Z",
+  "generado": "2026-12-15T19:19:38.539Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -314,7 +314,8 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-14|t2",
-        "2026-12-14|t3"
+        "2026-12-14|t3",
+        "2026-12-15|t2"
       ]
     }
   },
@@ -1100,7 +1101,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 8,
+      "max": 7,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1273,7 +1274,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg"
       ],
-      "max": 5,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1319,10 +1320,12 @@
         "VAINILLA": 1,
         "ALOE": 4,
         "ROSA": 3,
-        "CEREZA": 1,
         "CAFÉ": 6,
         "MENTA": 2
       },
+      "esperaOpciones": [
+        "CEREZA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6291,7 +6294,7 @@
         "N": 1,
         "P": 1,
         "Q": 1,
-        "R": 2,
+        "R": 1,
         "S": 2
       },
       "envio": {
