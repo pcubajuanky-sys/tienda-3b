@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797258472296,
+  "generado": 1797307667155,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "7MVL",
+      "nombre": "Cenefas",
+      "precio": 1500,
+      "moneda": "CUP",
+      "cat": "Otros",
+      "catId": "otros",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "1500 cup el metro lineal, se venden todos juntos.",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797307391/particulares/i9fflwrk26hnbcw146j9.jpg"
+      ],
+      "creado": 1797307391693,
+      "publicado": 1797307665206,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "CTBL",
       "nombre": "MPPT PowMr de 100amp",
