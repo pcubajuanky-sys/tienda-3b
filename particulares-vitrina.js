@@ -25,6 +25,7 @@
     activo: false,
     fotos: [],
     fotoIdx: 0,
+    modalHistorial: false,
   };
 
   function esc(valor) {
@@ -432,11 +433,22 @@
     const aviso = $('compartir-aviso');
     if (aviso) aviso.textContent = '';
     $('modal').hidden = false;
+    if (!estado.modalHistorial) {
+      try {
+        history.pushState({ mercaditoDetalle: false }, '', location.href);
+        estado.modalHistorial = true;
+      } catch (_) { estado.modalHistorial = false; }
+    }
     actualizarScroll();
     $('modal').querySelector('.modal-cerrar').focus();
   }
 
-  function cerrarDetalle() {
+  function cerrarDetalle(desdeHistorial = false) {
+    if (!desdeHistorial && estado.modalHistorial) {
+      history.back();
+      return;
+    }
+    estado.modalHistorial = false;
     $('modal').hidden = true;
     actualizarScroll();
     if (estado.actual) enfocarTarjeta(estado.actual.codigo);
@@ -619,8 +631,11 @@
   });
 
   for (const el of document.querySelectorAll('[data-cerrar]')) {
-    el.addEventListener('click', cerrarDetalle);
+    el.addEventListener('click', () => cerrarDetalle());
   }
+  window.addEventListener('popstate', () => {
+    if (!$('modal').hidden) cerrarDetalle(true);
+  });
   for (const el of document.querySelectorAll('[data-cerrar-pedido]')) {
     el.addEventListener('click', cerrarPedido);
   }

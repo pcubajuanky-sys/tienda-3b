@@ -1460,6 +1460,15 @@ main { padding-top: 2.2rem; padding-bottom: 1rem; }
   .modal-foto { max-height: 46vh; }
   .modal-foto img { height: auto; flex: 1; }
   .modal-info { overflow: visible; }
+  /* La X queda siempre visible aunque la galería haga crecer el modal. */
+  .modal-cerrar {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 60;
+    width: 2.75rem;
+    height: 2.75rem;
+  }
 }
 
 @media (max-width: 560px) {

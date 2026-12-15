@@ -147,6 +147,13 @@ test('la ficha muestra todas las fotos del anuncio', () => {
   assert.match(js, /ArrowLeft/);
 });
 
+test('la galería se cierra con X y con el atrás del móvil', () => {
+  assert.match(js, /history\.pushState/);
+  assert.match(js, /addEventListener\('popstate'/);
+  assert.match(js, /cerrarDetalle\(true\)/);
+  assert.match(css, /\.modal-cerrar\s*\{[^}]*position:\s*fixed/s);
+});
+
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
 });
