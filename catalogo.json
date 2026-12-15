@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T19:19:56.921Z",
+  "generado": "2026-12-15T23:49:45.344Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -314,8 +314,7 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-14|t2",
-        "2026-12-14|t3",
-        "2026-12-15|t2"
+        "2026-12-14|t3"
       ]
     }
   },
@@ -855,7 +854,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1101,7 +1100,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 7,
+      "max": 8,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1307,9 +1306,11 @@
           "VAINILLA",
           "ALOE",
           "ROSA",
-          "CEREZA",
           "CAFÉ",
           "MENTA"
+        ],
+        "agotadas": [
+          "CEREZA"
         ]
       },
       "maxOpciones": {
@@ -1323,9 +1324,6 @@
         "CAFÉ": 6,
         "MENTA": 2
       },
-      "esperaOpciones": [
-        "CEREZA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2250,53 +2248,6 @@
       "creado": 1792960285642
     },
     {
-      "id": "p_1795062641207",
-      "codigo": "AYWU",
-      "name": "Cintillos plásticos",
-      "cat": "Cabello",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062414/productos/sh8h4vsllmw7hs01qyk3.jpg",
-      "precioUSD": 1.2,
-      "precioCUP": 1176,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062416/productos/wobaszq0gpzcrmtw5gtk.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062420/productos/ijazqfukrcc691fxhi90.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Colores"
-        ],
-        "opciones": [
-          "VERDE",
-          "BEIGE",
-          "ROJO",
-          "VINO",
-          "ROSA"
-        ],
-        "agotadas": [
-          "NEGRO",
-          "GRIS",
-          "AZUL OSCURO"
-        ]
-      },
-      "maxOpciones": {
-        "VERDE": 1,
-        "BEIGE": 1,
-        "ROJO": 1,
-        "VINO": 1,
-        "ROSA": 1
-      },
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1795062641207
-    },
-    {
       "id": "p_1792276934627",
       "codigo": "YAYM",
       "name": "Cinto negro ancho",
@@ -2475,7 +2426,7 @@
       },
       "maxOpciones": {
         "ROSA": 2,
-        "NEGRO": 4,
+        "NEGRO": 3,
         "NEGRO CON ROSA": 1
       },
       "envio": {
@@ -5284,31 +5235,6 @@
       "creado": 1780620222381
     },
     {
-      "id": "p_1780608108403",
-      "codigo": "4KVY",
-      "name": "Paquete de 10 flores, Girasoles y Margaritas",
-      "cat": "Cabello",
-      "subcat": "",
-      "notes": "10 Unidades cada paquete\nMateriales:flor de tela y gancho de metal",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788131870/productos/wrto4ojobtjsxqnptdii.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792976330/productos/uqbh0cysowcnot4oppgd.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792976334/productos/yotrahzlps1slucnirrd.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792976339/productos/w25vhihfiwibjxrszpsi.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1780608108403
-    },
-    {
       "id": "p_1781005769619",
       "codigo": "87SU",
       "name": "Paquete de 3 Mini Embudos plegables engomados",
@@ -6257,17 +6183,14 @@
           "A",
           "B",
           "C",
-          "D",
           "E",
           "F",
           "G",
           "H",
-          "I",
           "J",
           "K",
           "L",
           "M",
-          "N",
           "P",
           "Q",
           "R",
@@ -6279,19 +6202,16 @@
       },
       "maxOpciones": {
         "A": 1,
-        "B": 2,
+        "B": 1,
         "C": 2,
-        "D": 1,
-        "E": 4,
-        "F": 2,
+        "E": 3,
+        "F": 1,
         "G": 2,
         "H": 2,
-        "I": 2,
         "J": 1,
         "K": 1,
         "L": 1,
         "M": 1,
-        "N": 1,
         "P": 1,
         "Q": 1,
         "R": 1,
@@ -6882,9 +6802,11 @@
         ],
         "opciones": [
           "NEGRO CON ROJO / M",
-          "NEGRO CON ROJO / L",
           "NEGRO CON VERDE / M",
           "NEGRO CON VERDE / L"
+        ],
+        "agotadas": [
+          "NEGRO CON ROJO / L"
         ]
       },
       "maxOpciones": {
@@ -6892,9 +6814,6 @@
         "NEGRO CON VERDE / M": 4,
         "NEGRO CON VERDE / L": 2
       },
-      "esperaOpciones": [
-        "NEGRO CON ROJO / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7294,11 +7213,11 @@
         ],
         "opciones": [
           "HELADO",
-          "CACHORRO",
           "POLLITO"
         ],
         "agotadas": [
           "CONEJO",
+          "CACHORRO",
           "ASTRONAUTA"
         ]
       },
@@ -7306,9 +7225,6 @@
         "HELADO": 2,
         "POLLITO": 2
       },
-      "esperaOpciones": [
-        "CACHORRO"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8405,6 +8321,12 @@
       "cat": "Ferretería y Seguridad"
     },
     {
+      "codigo": "AYWU",
+      "name": "Cintillos plásticos",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062414/productos/sh8h4vsllmw7hs01qyk3.jpg",
+      "cat": "Cabello"
+    },
+    {
       "codigo": "RHH5",
       "name": "Cintos 1",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786998257/productos/gogjyz4xkuai2twsk7l6.jpg",
@@ -8963,6 +8885,12 @@
       "name": "Palangana electrica de hidromasaje",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788203234/productos/urf72rqigvjba5wdnii0.jpg",
       "cat": "Electrodomésticos"
+    },
+    {
+      "codigo": "4KVY",
+      "name": "Paquete de 10 flores, Girasoles y Margaritas",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788131870/productos/wrto4ojobtjsxqnptdii.jpg",
+      "cat": "Cabello"
     },
     {
       "codigo": "XFT3",
