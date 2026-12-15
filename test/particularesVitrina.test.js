@@ -84,6 +84,7 @@ test('Mis anuncios está arriba, al lado de Publicar, con el mismo botón', () =
   assert.strictEqual(html.includes('Vende lo tuyo'), false);
   assert.match(css, /\.btn-mini\s*\{[^}]*display:\s*inline-flex/s);
   assert.match(css, /\.btn-mis\s*\{[^}]*display:\s*inline-flex/s);
+  assert.match(css, /\.topnav\s*\{[^}]*flex-wrap:\s*nowrap/s);
   assert.strictEqual(/\.btn-mis\s*\{[^}]*background:/s.test(css), false, 'Mis anuncios debe heredar el botón de Publicar');
 });
 
@@ -129,6 +130,8 @@ test('el pedido usa los turnos reales de la tienda', () => {
 test('la ficha y la tarjeta muestran Nuevo o Usado', () => {
   assert.match(js, /estado-sello/);
   assert.match(js, /estadoSello/);
+  assert.match(js, /foto-sellos/);
+  assert.match(css, /\.foto-sellos/);
   assert.match(css, /\.estado-sello\.nuevo/);
   assert.match(css, /\.estado-sello\.usado/);
 });

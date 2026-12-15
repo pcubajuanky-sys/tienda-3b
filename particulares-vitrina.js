@@ -261,13 +261,16 @@
     return `<article class="anuncio" data-codigo="${esc(item.codigo)}" tabindex="0" role="button" aria-label="Ver ${esc(item.nombre)}">
       <div class="anuncio-foto">
         ${imagen}
-        <span class="sello-particular">3B Mercadito</span>
+        <div class="foto-sellos">
+          <span class="sello-particular">3B Mercadito</span>
+          ${estadoSello(item.estado)}
+        </div>
         ${totalFotos > 1 ? `<span class="foto-cuenta">${totalFotos} fotos</span>` : ''}
       </div>
       <div class="anuncio-cuerpo">
         <h3>${esc(item.nombre)}</h3>
         <p class="anuncio-precio">${precioHtml(item)}</p>
-        <p class="anuncio-meta">${estadoSello(item.estado)}${estadoSello(item.estado) ? ' · ' : ''}${esc(item.zona)}</p>
+        <p class="anuncio-meta">${esc(item.zona)}</p>
         <p class="anuncio-desc">${esc(item.descripcion || '')}</p>
         <p class="anuncio-hace">${esc(hace(item.creado || item.publicado))}</p>
       </div>
