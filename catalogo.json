@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T13:42:20.171Z",
+  "generado": "2026-12-16T16:40:54.182Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5106,7 +5106,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -9161,7 +9161,7 @@
       "name": "Reloj digital de silicona",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788552124/productos/gjut3ljtezdjji8bjkx1.jpg",
       "cat": "Relojes y Prendas",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "XZSS",
