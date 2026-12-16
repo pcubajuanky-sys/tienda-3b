@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797379240679,
+  "generado": 1797453178561,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "VW92",
+      "nombre": "Hamburguesas",
+      "precio": 180,
+      "moneda": "CUP",
+      "cat": "Comida sin elaborar",
+      "catId": "comida-sin-elaborar",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Hamburguesas Preparadas y listas para cocinar. Buen sabor y textura suave.",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797453034/particulares/jodwhkwft0g3ltshzduv.jpg"
+      ],
+      "creado": 1797453035099,
+      "publicado": 1797453175133,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "LREE",
       "nombre": "Bocina para computadora, laptop, etc…",
