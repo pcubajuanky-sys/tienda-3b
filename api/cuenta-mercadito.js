@@ -64,8 +64,9 @@ module.exports = async function handler(req, res) {
 
   const telefono = auth.normalizarTelefono(body.telefono);
   const clave = String(body.clave == null ? '' : body.clave).trim();
-  const llave = `${ipDe(req)}|${telefono || 'sin-telefono'}`;
-  if (!permitir(llave)) {
+  const ip = ipDe(req);
+  const llave = `${ip}|${telefono || 'sin-telefono'}`;
+  if (!permitir(`ip|${ip}`) || !permitir(llave)) {
     return json(res, 429, { ok: false, error: 'Demasiados intentos. Espera unos minutos.' });
   }
   if (telefono.length < 7 || !/^\d{4}$/.test(clave)) {
@@ -82,6 +83,7 @@ module.exports = async function handler(req, res) {
       return json(res, 401, { ok: false, error: 'Teléfono o clave incorrectos.' });
     }
     intentos.delete(llave);
+    intentos.delete(`ip|${ip}`);
     const token = auth.crearSesion(hash, process.env);
     return json(res, 200, { ok: true }, { 'Set-Cookie': auth.cookieSesion(token, true) });
   } catch (e) {

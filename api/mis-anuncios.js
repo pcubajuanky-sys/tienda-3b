@@ -1,6 +1,23 @@
 'use strict';
 const crypto = require('node:crypto');
 const auth = require('./_mercaditoAuth');
+const intentosAccion = new Map();
+const VENTANA_ACCION = 60 * 60 * 1000;
+const MAX_ACCION = 30;
+
+function permitirAccion(req) {
+  const xf = String((req && req.headers && req.headers['x-forwarded-for']) || '');
+  const ip = xf.split(',')[0].trim() || 'desconocida';
+  const ahora = Date.now();
+  const previos = (intentosAccion.get(ip) || []).filter((t) => ahora - t < VENTANA_ACCION);
+  if (previos.length >= MAX_ACCION) {
+    intentosAccion.set(ip, previos);
+    return false;
+  }
+  previos.push(ahora);
+  intentosAccion.set(ip, previos);
+  return true;
+}
 
 function json(res, status, objeto) {
   res.statusCode = status;
@@ -57,6 +74,9 @@ module.exports = async function handler(req, res) {
   }
 
   if (req.method !== 'POST') return json(res, 405, { ok: false, error: 'Método no permitido.' });
+  if (!permitirAccion(req)) {
+    return json(res, 429, { ok: false, error: 'Demasiadas acciones seguidas. Espera unos minutos.' });
+  }
   const body = await leerCuerpo(req);
   if (!body || typeof body !== 'object') return json(res, 400, { ok: false, error: 'Solicitud inválida.' });
 
