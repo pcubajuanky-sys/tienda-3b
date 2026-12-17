@@ -1,14 +1,14 @@
-// sw.js — para que la tienda abra con mala señal. Lee docs/superpowers/plans/
+﻿// sw.js â€” para que la tienda abra con mala seÃ±al. Lee docs/superpowers/plans/
 // 2026-10-12-tienda-instalable-pwa.md antes de tocar esto.
 //
-// 🔴 TRES REGLAS QUE NO SE NEGOCIAN:
+// ðŸ”´ TRES REGLAS QUE NO SE NEGOCIAN:
 // 1. catalogo.json va por RED PRIMERO. Son precios: servir precios viejos es peor que
-//    no tener caché. La caché solo entra si la red falla.
+//    no tener cachÃ©. La cachÃ© solo entra si la red falla.
 // 2. CACHE lleva version. Si cambias CUALQUIER archivo de ARMAZON, SUBE el numero o los
 //    clientes seguiran viendo el CSS y el JS viejos.
 // 3. Solo se guarda lo del propio dominio. Las fotos de Cloudinary NO: son muchas,
 //    pesan, y la CSP de la pagina ya decide quien puede servirlas.
-const CACHE = 'tienda-3b-v87';
+const CACHE = 'tienda-3b-v88';
 
 // Los <script src> de index.html tienen que estar TODOS aqui (y los archivos nuevos que
 // cargue la pagina): lo que falte en esta lista no esta disponible sin conexion.
@@ -83,11 +83,11 @@ const ARMAZON = [
 ];
 
 // app.js pide 'catalogo.json?v=' + Date.now(): cada carga es una URL distinta. Si la copia
-// se guardara con esa URL, la cache crecería una entrada por visita y sin red nunca
+// se guardara con esa URL, la cache crecerÃ­a una entrada por visita y sin red nunca
 // acertaria. Por eso la copia vive SIEMPRE bajo esta clave fija, sin query.
 const CATALOGO = '/catalogo.json';
 const VITRINA = '/particulares.json';
-// Negocios asociados con pagina propia. Al añadir uno: tambien en ARMAZON ('/x' y '/x.html').
+// Negocios asociados con pagina propia. Al aÃ±adir uno: tambien en ARMAZON ('/x' y '/x.html').
 const SOCIOS = ['electripower', 'delmar'];
 // Los precios por gestor son precios: misma regla que el catalogo (red primero, clave
 // fija porque app.js los pide con ?v=<fecha>).
@@ -111,7 +111,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;   // Cloudinary y compañia: a la red, sin tocar
+  if (url.origin !== self.location.origin) return;   // Cloudinary y compaÃ±ia: a la red, sin tocar
 
   // El catalogo: red primero. Si responde, se guarda copia y se sirve. Si no hay red,
   // se sirve la ultima copia buena (y el cliente ve precios de ayer, no una pagina rota).
@@ -133,7 +133,7 @@ self.addEventListener('fetch', (e) => {
     // Se prueba '/' ANTES que '/index.html': hay hosts (Cloudflare Pages, 'serve') que
     // redirigen /index.html a /, y una respuesta guardada con redirected=true la rechaza
     // el navegador al responder una navegacion (ERR_FAILED: la tienda no abriria sin red).
-    // 🔴 Cada tienda cae en SU portada. Con un solo respaldo, un cliente sin red que
+    // ðŸ”´ Cada tienda cae en SU portada. Con un solo respaldo, un cliente sin red que
     // abriera /electripower veria la tienda de 3B. Misma regla en las dos: se prueba
     // la ruta limpia ('/electripower', '/') ANTES que el '*.html', porque el '*.html'
     // puede cachearse como respuesta redirigida y Chrome la rechaza en una navegacion.
