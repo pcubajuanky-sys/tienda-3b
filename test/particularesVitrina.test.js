@@ -127,6 +127,30 @@ test('el pedido usa los turnos reales de la tienda', () => {
   assert.strictEqual(html.includes('id="p-horario"'), false);
 });
 
+test('la vitrina tiene filtros por zona, precio, estado y orden', () => {
+  for (const id of ['f-zona', 'f-estado', 'f-min', 'f-max', 'f-orden']) {
+    assert.match(html, new RegExp(`id="${id}"`), id);
+  }
+  assert.match(js, /estado\.zona/);
+  assert.match(js, /estado\.condicion/);
+  assert.match(js, /precioCUP/);
+  assert.match(js, /precio-asc/);
+  assert.match(js, /limpiarFiltros/);
+});
+
+test('la vitrina guarda favoritos y los muestra en tarjeta y ficha', () => {
+  assert.match(html, /id="btn-favoritos"/);
+  assert.match(html, /id="fav-n"/);
+  assert.match(html, /id="modal-fav"/);
+  assert.match(js, /mercadito-favoritos/);
+  assert.match(js, /localStorage/);
+  assert.match(js, /card-fav/);
+  assert.match(js, /data-fav/);
+  assert.match(js, /alternarFavorito/);
+  assert.match(css, /\.card-fav\s*\{/);
+  assert.match(css, /\.filtros-merc\s*\{/);
+});
+
 test('la ficha y la tarjeta muestran Nuevo o Usado', () => {
   assert.match(js, /estado-sello/);
   assert.match(js, /estadoSello/);

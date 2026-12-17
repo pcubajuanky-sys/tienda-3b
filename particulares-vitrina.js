@@ -9,12 +9,35 @@
   });
   const RE_FOTO = /^(\/fotos\/[A-Za-z0-9-]+\.(png|jpg|jpeg|webp|svg)|https:\/\/res\.cloudinary\.com\/[^\s]+)$/i;
   const MAPA_ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  const CLAVE_FAVORITOS = 'mercadito-favoritos';
+
+  function cargarFavoritos() {
+    try {
+      const lista = JSON.parse(localStorage.getItem(CLAVE_FAVORITOS) || '[]');
+      return new Set(Array.isArray(lista) ? lista.filter((x) => typeof x === 'string' && x) : []);
+    } catch (_) {
+      return new Set();
+    }
+  }
+
+  function guardarFavoritos() {
+    try {
+      localStorage.setItem(CLAVE_FAVORITOS, JSON.stringify([...estado.favoritos]));
+    } catch (_) { /* sin almacenamiento: los favoritos duran esta visita */ }
+  }
 
   const estado = {
     items: [],
     categorias: [],
     cat: 'Todas',
     q: '',
+    zona: '',
+    condicion: '',
+    precioMin: '',
+    precioMax: '',
+    orden: 'reciente',
+    favoritos: new Set(),
+    soloFavoritos: false,
     actual: null,
     tasa: 0,
     zonas: [],
@@ -27,6 +50,7 @@
     fotoIdx: 0,
     modalHistorial: false,
   };
+  estado.favoritos = cargarFavoritos();
 
   function esc(valor) {
     return String(valor == null ? '' : valor).replace(/[&<>"']/g, (c) => MAPA_ESC[c]);
@@ -102,6 +126,86 @@
       return `$${USD.format(precio)} USD${tasa > 0 ? ` (≈ ${NUM.format(Math.round(precio * tasa))} CUP)` : ''}`;
     }
     return `${NUM.format(precio)} CUP${tasa > 0 ? ` (≈ $${USD.format(precio / tasa)} USD)` : ''}`;
+  }
+
+  function precioCUP(item) {
+    const precio = Number(item && item.precio) || 0;
+    if (item && item.moneda === 'USD') {
+      return Number(estado.tasa) > 0 ? precio * Number(estado.tasa) : precio;
+    }
+    return precio;
+  }
+
+  function esFavorito(codigo) {
+    return estado.favoritos.has(String(codigo || ''));
+  }
+
+  function cardFavorito(item) {
+    const codigo = String(item.codigo || '');
+    const fav = esFavorito(codigo);
+    return `<button type="button" class="card-fav${fav ? ' activo' : ''}" data-fav="${esc(codigo)}" aria-pressed="${fav}" aria-label="${fav ? 'Quitar de favoritos' : 'Guardar en favoritos'}">${fav ? '♥' : '♡'}</button>`;
+  }
+
+  function pintarFavModal() {
+    const boton = $('modal-fav');
+    if (!boton) return;
+    const fav = !!estado.actual && esFavorito(estado.actual.codigo);
+    boton.textContent = fav ? '♥ Guardado' : '♡ Guardar';
+    boton.classList.toggle('activo', fav);
+    boton.setAttribute('aria-pressed', String(fav));
+  }
+
+  function actualizarFavoritosUI() {
+    const boton = $('btn-favoritos');
+    const n = estado.items.filter((item) => esFavorito(item.codigo)).length;
+    if ($('fav-n')) $('fav-n').textContent = String(n);
+    if (boton) {
+      boton.classList.toggle('activo', estado.soloFavoritos);
+      boton.setAttribute('aria-pressed', String(estado.soloFavoritos));
+    }
+    pintarFavModal();
+  }
+
+  function alternarFavorito(codigo) {
+    const c = String(codigo || '');
+    if (!c) return;
+    if (estado.favoritos.has(c)) estado.favoritos.delete(c);
+    else estado.favoritos.add(c);
+    guardarFavoritos();
+    actualizarFavoritosUI();
+    render();
+  }
+
+  function pintarFiltros() {
+    const sel = $('f-zona');
+    if (sel) {
+      const zonas = [...new Set(estado.items.map((item) => String(item.zona || '').trim()).filter(Boolean))]
+        .sort((a, b) => a.localeCompare(b, 'es'));
+      if (estado.zona && !zonas.includes(estado.zona)) estado.zona = '';
+      sel.innerHTML = '<option value="">Todas</option>'
+        + zonas.map((z) => `<option value="${esc(z)}">${esc(z)}</option>`).join('');
+      sel.value = estado.zona;
+    }
+    if ($('f-estado')) $('f-estado').value = estado.condicion;
+    if ($('f-orden')) $('f-orden').value = estado.orden;
+    if ($('f-min')) $('f-min').value = estado.precioMin;
+    if ($('f-max')) $('f-max').value = estado.precioMax;
+  }
+
+  function limpiarFiltros() {
+    estado.cat = 'Todas';
+    estado.q = '';
+    estado.zona = '';
+    estado.condicion = '';
+    estado.precioMin = '';
+    estado.precioMax = '';
+    estado.orden = 'reciente';
+    estado.soloFavoritos = false;
+    if ($('buscar')) $('buscar').value = '';
+    pintarFiltros();
+    actualizarFavoritosUI();
+    renderChips();
+    render();
   }
 
   function urlFicha(item) {
@@ -267,6 +371,7 @@
           ${estadoSello(item.estado)}
         </div>
         ${totalFotos > 1 ? `<span class="foto-cuenta">${totalFotos} fotos</span>` : ''}
+        ${cardFavorito(item)}
       </div>
       <div class="anuncio-cuerpo">
         <h3>${esc(item.nombre)}</h3>
@@ -280,14 +385,26 @@
 
   function filtrados() {
     const q = estado.q.trim().toLowerCase();
-    return estado.items.filter((item) => {
+    const min = estado.precioMin === '' ? null : Number(estado.precioMin);
+    const max = estado.precioMax === '' ? null : Number(estado.precioMax);
+    const condicion = String(estado.condicion || '').toLowerCase();
+    const lista = estado.items.filter((item) => {
       if (estado.cat !== 'Todas' && item.cat !== estado.cat) return false;
+      if (estado.soloFavoritos && !esFavorito(item.codigo)) return false;
+      if (estado.zona && String(item.zona || '').trim() !== estado.zona) return false;
+      if (condicion && String(item.estado || '').toLowerCase() !== condicion) return false;
+      const precio = precioCUP(item);
+      if (Number.isFinite(min) && precio < min) return false;
+      if (Number.isFinite(max) && precio > max) return false;
       if (!q) return true;
-      return [item.nombre, item.descripcion, item.zona, item.cat]
+      return [item.nombre, item.descripcion, item.zona, item.cat, item.estado]
         .join(' ')
         .toLowerCase()
         .includes(q);
     });
+    if (estado.orden === 'precio-asc') return lista.sort((a, b) => precioCUP(a) - precioCUP(b));
+    if (estado.orden === 'precio-desc') return lista.sort((a, b) => precioCUP(b) - precioCUP(a));
+    return lista.sort((a, b) => (Number(b.creado || b.publicado) || 0) - (Number(a.creado || a.publicado) || 0));
   }
 
   function render() {
@@ -301,10 +418,13 @@
     }
     const lista = filtrados();
     $('cuenta').textContent = lista.length === 1 ? '1 anuncio' : `${lista.length} anuncios`;
-    $('vacio').textContent = 'No hay anuncios con ese filtro.';
+    $('vacio').textContent = estado.soloFavoritos && !estado.favoritos.size
+      ? 'Todavía no tienes anuncios favoritos. Toca ♥ en uno para guardarlo.'
+      : 'No hay anuncios con esos filtros.';
     $('grid').innerHTML = lista.map(tarjeta).join('');
     $('grid').hidden = lista.length === 0;
     $('vacio').hidden = lista.length > 0;
+    actualizarFavoritosUI();
     if (lista.length === 0 && estado.items.length === 0) {
       $('vacio').innerHTML = `<div class="vacio-caja">
         <span class="vacio-marca">3B</span>
@@ -416,6 +536,7 @@
     const item = porCodigo(codigo);
     if (!item) return;
     estado.actual = item;
+    pintarFavModal();
 
     const foto = fotoDe(item);
     const img = $('modal-img');
@@ -584,6 +705,7 @@
           : [];
         configurarComunidad(datos, catalogo);
         renderChips();
+        pintarFiltros();
         render();
         pintarZonas();
         pintarTurnos();
@@ -617,13 +739,46 @@
     render();
   });
 
+  $('f-zona').addEventListener('change', (evento) => {
+    estado.zona = evento.target.value;
+    render();
+  });
+  $('f-estado').addEventListener('change', (evento) => {
+    estado.condicion = evento.target.value;
+    render();
+  });
+  $('f-orden').addEventListener('change', (evento) => {
+    estado.orden = evento.target.value || 'reciente';
+    render();
+  });
+  for (const id of ['f-min', 'f-max']) {
+    $(id).addEventListener('input', (evento) => {
+      if (id === 'f-min') estado.precioMin = evento.target.value;
+      else estado.precioMax = evento.target.value;
+      render();
+    });
+  }
+  $('btn-favoritos').addEventListener('click', () => {
+    estado.soloFavoritos = !estado.soloFavoritos;
+    actualizarFavoritosUI();
+    render();
+  });
+  $('btn-limpiar').addEventListener('click', limpiarFiltros);
+
   $('grid').addEventListener('click', (evento) => {
+    const fav = evento.target.closest('[data-fav]');
+    if (fav) {
+      evento.stopPropagation();
+      alternarFavorito(fav.dataset.fav);
+      return;
+    }
     const card = evento.target.closest('.anuncio');
     if (card) abrirDetalle(card.dataset.codigo);
   });
 
   $('grid').addEventListener('keydown', (evento) => {
     if (evento.key !== 'Enter' && evento.key !== ' ') return;
+    if (evento.target.closest('button, a, input, select, textarea')) return;
     const card = evento.target.closest('.anuncio');
     if (!card) return;
     evento.preventDefault();
@@ -648,6 +803,9 @@
   $('compartir-wa').addEventListener('click', compartirWhatsApp);
   $('compartir-fb').addEventListener('click', compartirFacebook);
   $('compartir-link').addEventListener('click', compartirEnlace);
+  $('modal-fav').addEventListener('click', () => {
+    if (estado.actual) alternarFavorito(estado.actual.codigo);
+  });
   $('p-cantidad').addEventListener('input', actualizarTotalPedido);
 
   $('foto-prev').addEventListener('click', () => mostrarFoto(estado.fotoIdx - 1));
