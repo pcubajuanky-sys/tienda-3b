@@ -23,11 +23,12 @@ test('api/vende.js incluye su configuración en el despliegue', () => {
   assert.match(vercel, /"api\/vende\.js": \{ "includeFiles": "vende-config\.json" \}/);
 });
 
-test('la CSP permite Turnstile en Vercel y en Cloudflare', () => {
+test('la CSP ya no permite Turnstile ni scripts inline', () => {
   for (const texto of [vercel, headers]) {
-    assert.match(texto, /script-src[^"]*https:\/\/challenges\.cloudflare\.com/);
-    assert.match(texto, /frame-src https:\/\/challenges\.cloudflare\.com/);
-    assert.match(texto, /connect-src[^"]*https:\/\/challenges\.cloudflare\.com/);
+    assert.strictEqual(texto.includes('challenges.cloudflare.com'), false, 'Turnstile se retiró');
+    assert.match(texto, /script-src 'self'/);
+    assert.strictEqual(texto.includes('unsafe-hashes'), false);
+    assert.match(texto, /object-src 'none'/);
   }
 });
 

@@ -9,7 +9,14 @@ const DIAS = 30;
 
 function secreto(env) {
   const e = env || {};
-  return String(e.MERCADITO_SESSION_SECRET || e.PARTICULARES_TOKEN || 'mercadito-local');
+  const dedicado = String(e.MERCADITO_SESSION_SECRET || '').trim();
+  if (dedicado) return dedicado;
+  const token = String(e.PARTICULARES_TOKEN || '').trim();
+  if (token) return token;
+  if (e.VERCEL || e.NODE_ENV === 'production') {
+    throw new Error('Falta MERCADITO_SESSION_SECRET en el entorno.');
+  }
+  return 'mercadito-local';
 }
 
 function normalizarTelefono(valor) {
@@ -143,7 +150,9 @@ function cookiesDe(req) {
   for (const parte of raw.split(';')) {
     const i = parte.indexOf('=');
     if (i < 0) continue;
-    out[parte.slice(0, i).trim()] = decodeURIComponent(parte.slice(i + 1).trim());
+    try {
+      out[parte.slice(0, i).trim()] = decodeURIComponent(parte.slice(i + 1).trim());
+    } catch (_) { /* cookie malformada: se ignora */ }
   }
   return out;
 }
