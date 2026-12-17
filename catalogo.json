@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T14:28:21.088Z",
+  "generado": "2026-12-17T19:00:58.728Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -313,7 +313,8 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-16|t3"
+        "2026-12-16|t3",
+        "2026-12-17|t2"
       ]
     }
   },
@@ -1272,7 +1273,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg"
       ],
-      "max": 5,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3793,7 +3794,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3814,7 +3815,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6989,7 +6990,7 @@
       "cat": "Relojes y Prendas",
       "subcat": "",
       "notes": "Hermosos diseños.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789500243/productos/qrccwlgkrgjj8z7tzybe.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797529861/productos/lojadlsur2tqh087nmns.jpg",
       "precioUSD": 3,
       "precioCUP": 2940,
       "moneda": "usd",
@@ -7036,7 +7037,7 @@
       "cat": "Relojes y Prendas",
       "subcat": "",
       "notes": "Diseños de relojes masculinos de alta calidad. Variedad de estilos. Perfecto regalo 🎁",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790875193/productos/wno0qlj1igxllfn3w1k8.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797531829/productos/duftkga37yapeewuevgm.jpg",
       "precioUSD": 6,
       "precioCUP": 5880,
       "moneda": "usd",
@@ -8003,7 +8004,8 @@
       "codigo": "C76G",
       "name": "Ajustador invisible sin tirantes",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
-      "cat": "Ropa Interior"
+      "cat": "Ropa Interior",
+      "esperando": 1
     },
     {
       "codigo": "EJBN",
