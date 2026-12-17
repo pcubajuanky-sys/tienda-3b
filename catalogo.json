@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T02:08:52.366Z",
+  "generado": "2026-12-17T02:13:52.361Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1272,7 +1272,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg"
       ],
-      "max": 4,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2013,7 +2013,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796328733/productos/yuvbbp76nkmnwj2ztzqm.jpg"
       ],
-      "max": 2,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2477,47 +2477,6 @@
       "envioGratis": true,
       "creado": 1786918098322,
       "regreso": 1794420997233.233
-    },
-    {
-      "id": "p_1787942484201",
-      "codigo": "JLJH",
-      "name": "Conjunto de pulseras rígidas plateadas y doradas",
-      "cat": "Relojes y Prendas",
-      "subcat": "",
-      "notes": "El conjunto consta de todos los diseños de la imagen. Elegible entre dorado o plateado Aleación de zinc",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796953316/productos/up5ltdhlt5dmqpvnneaf.jpg",
-      "precioUSD": 3.8,
-      "precioCUP": 3724,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "colecciones": [
-        "regalar"
-      ],
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794754115/productos/mzfwmu386uaudn6oxudk.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794754126/productos/alf1gtlttfna53rnznmx.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794754139/productos/z8nfbhw09zxwslvekykg.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "PLATEADO"
-        ],
-        "agotadas": [
-          "DORADO"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1787942484201,
-      "regreso": 1794795227100.6309
     },
     {
       "id": "p_1793585333233",
@@ -4089,7 +4048,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "max": 4,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5074,31 +5033,6 @@
       "creado": 1788729005365
     },
     {
-      "id": "p_1795205471498",
-      "codigo": "75SL",
-      "name": "Papel tapiz roca clara",
-      "cat": "Decoración y Fiestas",
-      "subcat": "",
-      "notes": "Forros para pared Ideal para cubrir humedades, ayuda a insonorizar, repeler el calor, es lavable, y duradero, además de altamente estético La caja contiene 50 hojas Cada hoja mide 31cmx36cm",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795205333/productos/biube985czkdubgzgyqy.jpg",
-      "precioUSD": 35,
-      "precioCUP": 34300,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1795205471499,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
-    },
-    {
       "id": "p_1788728922579",
       "codigo": "7B57",
       "name": "Papel tapiz Roca Marrón",
@@ -5826,7 +5760,7 @@
         ]
       },
       "maxOpciones": {
-        "CHOCOLATE": 1,
+        "CHOCOLATE": 2,
         "CHOCOLATE CLARO": 1,
         "BEIGE": 2
       },
@@ -8355,6 +8289,12 @@
       "cat": "Relojes y Prendas"
     },
     {
+      "codigo": "JLJH",
+      "name": "Conjunto de pulseras rígidas plateadas y doradas",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796953316/productos/up5ltdhlt5dmqpvnneaf.jpg",
+      "cat": "Relojes y Prendas"
+    },
+    {
       "codigo": "LMJT",
       "name": "Conjunto de tobilleras de acero",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787452945/productos/kcphqfvxglq6sbtux4k8.jpg",
@@ -8850,6 +8790,12 @@
       "name": "Palangana electrica de hidromasaje",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788203234/productos/urf72rqigvjba5wdnii0.jpg",
       "cat": "Electrodomésticos"
+    },
+    {
+      "codigo": "75SL",
+      "name": "Papel tapiz roca clara",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795205333/productos/biube985czkdubgzgyqy.jpg",
+      "cat": "Decoración y Fiestas"
     },
     {
       "codigo": "4KVY",
@@ -9395,15 +9341,6 @@
         "e": 5,
         "t": "",
         "f": "2026-12-09",
-        "v": false
-      }
-    ],
-    "75SL": [
-      {
-        "nombre": "Elizabeth G.",
-        "e": 5,
-        "t": "Tiene mucha calidad. Crea un ambiente elegante y lo mejor es la facilidad para usarlo. Encantada con este producto",
-        "f": "2026-12-02",
         "v": false
       }
     ],
