@@ -1,0 +1,15 @@
+{
+  "activo": true,
+  "moneda": "USD",
+  "maxArticulos": 30,
+  "envio": {
+    "porDefecto": "san-antonio",
+    "zonas": [
+      {
+        "id": "san-antonio",
+        "nombre": "San Antonio",
+        "precioUSD": 0.2
+      }
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+(() => {
+  'use strict';
+
+  const $ = (id) => document.getElementById(id);
+  const fmt = (n) => `$${(Number(n) || 0).toFixed(2)}`;
+  const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  const state = {
+    items: [],
+    config: null,
+    carts: [],
+    zona: '',
+    cat: 'Todas',
+    q: '',
+    cartOpen: false,
+    pagando: false,
+    qv: false,
+    qvConectado: false,
+    qvMain: false,
+    pagoExitoso: false,
+  };
+
+  function aviso(texto) {
+    const el = $('aviso');
+    if (el) el.textContent = texto || '';
+  }
+
+  function errorPago(texto) {
+    const el = $('checkout-error');
+    if (el) el.textContent = texto || '';
+  }
+
+  function precioItem(p) {
+    return Math.max(0, Number(p && p.precioUSD) || 0);
+  }
+
+  function variantesDe(p) {
+    if (!p || !p.variantes) return [];
+    if (p.maxOpciones && typeof p.maxOpciones === 'object') {
+      return Object.keys(p.maxOpciones).filter((k) => Number(p.maxOpciones[k]) > 0);
+    }
+    const ops = Array.isArray(p.variantes.opciones) ? p.variantes.opciones : [];
+    return ops.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim());
+  }
+
+  function maxDe(p, variante) {
+    if (p && p.variantes) {
+      const cap = p.maxOpciones && Number(p.maxOpciones[variante]);
+      return Number.isFinite(cap) && cap > 0 ? Math.min(10, Math.floor(cap)) : 0;
+    }
+    const cap = p && Number(p.max);
+    return Number.isFinite(cap) && cap > 0 ? Math.min(10, Math.floor(cap)) : 10;
+  }
+
+  function productosVisibles() {
+    const q = state.q.trim().toLowerCase();
+    return state.items.filter((p) => {
+      if (state.cat !== 'Todas' && p.cat !== state.cat) return false;
+      if (!q) return true;
+      return [p.name, p.cat, p.subcat].join(' ').toLowerCase().includes(q);
+    });
+  }
+
+  function cupon() { return 0; }
+
+  function subtotal() {
+    return state.carts.reduce((s, it) => s + it.precio * it.cantidad, 0);
+  }
+
+  function zonaActual() {
+    const c = state.config;
+    if (!c || !c.envio) return null;
+    return (c.envio.zonas || []).find((z) => z.id === state.zona) || null;
+  }
+
+  function total() {
+    const z = zonaActual();
+    return Math.round((subtotal() + (z ? Number(z.precioUSD) : 0)) * 100) / 100;
+  }
+
+  function renderChips() {
+    const cats = [...new Set(state.items.map((p) => p.cat).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
+    const todas = ['Todas', ...cats];
+    if (!todas.includes(state.cat)) state.cat = 'Todas';
+    $('chips').innerHTML = todas.map((c) => `<button type="button" class="chip${c === state.cat ? ' activo' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+  }
+
+  function tarjeta(p) {
+    const ops = variantesDe(p);
+    const esVar = !!p.variantes;
+    const precio = precioItem(p);
+    const viejo = p.enOferta && Number(p.precioNormalUSD) > precio ? Number(p.precioNormalUSD) : 0;
+    const img = p.photo ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy" decoding="async">` : '';
+    return `<article class="producto" data-producto="${esc(p.codigo)}">
+      <div class="producto__foto">${img}${p.enOferta ? '<span class="producto__sello">OFERTA</span>' : ''}</div>
+      <div class="producto__cuerpo">
+        <span class="producto__cat">${esc(p.cat || '3B Store')}</span>
+        <h3>${esc(p.name)}</h3>
+        <div class="producto__precio"><strong>${fmt(precio)}</strong>${viejo ? `<del>${fmt(viejo)}</del>` : ''}</div>
+        ${esVar ? `<select data-variante="${esc(p.codigo)}" aria-label="Variante de ${esc(p.name)}"><option value="">Elige variante</option>${ops.map((o) => `<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>` : ''}
+        <button type="button" class="btn-add" data-add="${esc(p.codigo)}">Añadir</button>
+      </div>
+    </article>`;
+  }
+
+  function renderProductos() {
+    const lista = productosVisibles();
+    const caja = $('productos');
+    if (!lista.length) {
+      caja.innerHTML = '<div class="sin-resultados">No hay productos con ese filtro.</div>';
+      return;
+    }
+    caja.innerHTML = lista.map(tarjeta).join('');
+  }
+
+  function renderCartItems() {
+    const caja = $('carrito-items');
+    if (!caja) return;
+    caja.innerHTML = state.carts.map((it) => `<div class="carrito-item" data-linea="${esc(it.key)}">
+      ${it.photo ? `<img src="${esc(it.photo)}" alt="${esc(it.nombre)}">` : ''}
+      <div>
+        <h4>${esc(it.nombre)}</h4>
+        ${it.variante ? `<small>${esc(it.variante)}</small>` : ''}
+        <div class="carrito-item__acciones">
+          <button type="button" data-qty="-1" aria-label="Quitar una unidad">−</button>
+          <span>${it.cantidad}</span>
+          <button type="button" data-qty="1" aria-label="Añadir una unidad">+</button>
+        </div>
+      </div>
+      <div>
+        <div class="carrito-item__precio">${fmt(it.precio * it.cantidad)}</div>
+        <button type="button" class="carrito-item__quitar" data-quitar>Quitar</button>
+      </div>
+    </div>`).join('');
+    const vacio = !state.carts.length;
+    $('carrito-vacio').hidden = !vacio;
+    $('checkout-bloque').hidden = vacio;
+  }
+
+  function actualizarTotales() {
+    const sub = subtotal();
+    const z = zonaActual();
+    const env = z ? Number(z.precioUSD) : 0;
+    const tot = total();
+    if ($('cart-count')) $('cart-count').textContent = String(state.carts.reduce((s, i) => s + i.cantidad, 0));
+    if ($('cart-total')) $('cart-total').textContent = fmt(tot);
+    if ($('res-subtotal')) $('res-subtotal').textContent = fmt(sub);
+    if ($('res-envio')) $('res-envio').textContent = fmt(env);
+    if ($('res-zona')) $('res-zona').textContent = z ? `· ${z.nombre}` : '';
+    if ($('res-total')) $('res-total').textContent = fmt(tot);
+    if ($('pagar-total')) $('pagar-total').textContent = fmt(tot);
+    if ($('pagar')) $('pagar').disabled = state.pagando || !state.carts.length;
+    if ($('mini-cartbar')) $('mini-cartbar').hidden = !state.carts.length || (state.qv && state.qvMain);
+
+    if (state.qvMain && window.QvaPay && window.QvaPay.ui && window.QvaPay.ui.mainButton) {
+      try {
+        if (!state.carts.length) {
+          window.QvaPay.ui.mainButton.set({ visible: false });
+        } else if (state.cartOpen) {
+          window.QvaPay.ui.mainButton.set({ text: `Pagar ${fmt(tot)}`, visible: true, enabled: !state.pagando, loading: state.pagando });
+        } else {
+          window.QvaPay.ui.mainButton.set({ text: `Carrito · ${fmt(tot)}`, visible: true, enabled: true, loading: false });
+        }
+      } catch (_) { /* versión vieja del SDK */ }
+    }
+  }
+
+  function abrirCarrito() {
+    if (!state.config) return;
+    state.pagoExitoso = false;
+    $('pago-ok').hidden = true;
+    $('checkout-bloque').hidden = !state.carts.length;
+    $('carrito').hidden = false;
+    state.cartOpen = true;
+    document.body.style.overflow = 'hidden';
+    renderCartItems();
+    actualizarTotales();
+    if (!state.carts.length) $('carrito-vacio').hidden = false;
+  }
+
+  function cerrarCarrito() {
+    $('carrito').hidden = true;
+    state.cartOpen = false;
+    document.body.style.overflow = '';
+    actualizarTotales();
+  }
+
+  function agregar(codigo) {
+    const p = state.items.find((x) => String(x.codigo) === String(codigo));
+    if (!p) return;
+    const card = Array.from(document.querySelectorAll('[data-producto]'))
+      .find((el) => el.dataset.producto === String(codigo));
+    const sel = card && card.querySelector('select[data-variante]');
+    let variante = sel ? sel.value.trim() : '';
+    if (p.variantes && !variante) { aviso('Elige una variante antes de añadir.'); return; }
+    if (!p.variantes) variante = '';
+    const max = maxDe(p, variante);
+    if (!max) { aviso('Esa variante está agotada.'); return; }
+    const key = `${codigo}|${variante}`;
+    const ya = state.carts.find((x) => x.key === key);
+    if (ya) {
+      if (ya.cantidad >= max) { aviso(`Solo quedan ${max} de ese producto.`); return; }
+      ya.cantidad += 1;
+    } else {
+      state.carts.push({ key, codigo: String(codigo), variante, cantidad: 1, max, nombre: p.name, precio: precioItem(p), photo: p.photo || '' });
+    }
+    aviso('');
+    renderCartItems();
+    actualizarTotales();
+    if (state.pagoExitoso) { state.pagoExitoso = false; $('pago-ok').hidden = true; $('checkout-bloque').hidden = false; }
+    if (window.QvaPay && window.QvaPay.ui && window.QvaPay.ui.toast) {
+      try { window.QvaPay.ui.toast('Añadido al carrito', { type: 'success' }); } catch (_) {}
+    }
+  }
+
+  function cambiarCantidad(key, delta) {
+    const it = state.carts.find((x) => x.key === key);
+    if (!it) return;
+    const n = it.cantidad + delta;
+    if (n < 1) { quitarLinea(key); return; }
+    if (n > it.max) { aviso(`Solo quedan ${it.max} de ese producto.`); return; }
+    it.cantidad = n;
+    aviso('');
+    renderCartItems();
+    actualizarTotales();
+  }
+
+  function quitarLinea(key) {
+    state.carts = state.carts.filter((x) => x.key !== key);
+    renderCartItems();
+    actualizarTotales();
+  }
+
+  function validarFormulario() {
+    const nombre = $('nombre').value.trim();
+    const telefono = $('telefono').value.trim();
+    const direccion = $('direccion').value.trim();
+    const zona = $('zona').value;
+    if (!state.carts.length) return 'Tu carrito está vacío.';
+    if (!zona) return 'Elige una localidad de entrega.';
+    if (nombre.length < 2) return 'Escribe tu nombre.';
+    if (telefono.replace(/\D/g, '').length < 7) return 'Escribe un teléfono válido.';
+    if (direccion.length < 5) return 'Escribe la dirección de entrega.';
+    return '';
+  }
+
+  async function pagar() {
+    if (state.pagando) return;
+    const err = validarFormulario();
+    if (err) { errorPago(err); return; }
+    const Q = window.QvaPay;
+    if (!Q || !Q.payments || !Q.payments.payInvoice) {
+      errorPago('Abre esta mini-app desde la app de QvaPay para pagar.');
+      return;
+    }
+    errorPago('');
+    state.pagando = true;
+    actualizarTotales();
+    const boton = $('pagar');
+    if (boton) boton.textContent = 'Procesando…';
+    let invoice;
+    try {
+      const r = await fetch('/api/qvapay/invoice', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'same-origin',
+        body: JSON.stringify({
+          items: state.carts.map((it) => ({ codigo: it.codigo, variante: it.variante, cantidad: it.cantidad })),
+          zona: $('zona').value,
+          nombre: $('nombre').value.trim(),
+          telefono: $('telefono').value.trim(),
+          direccion: $('direccion').value.trim(),
+          horario: $('horario').value.trim(),
+          nota: $('nota').value.trim(),
+          website: '',
+        }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) throw new Error(j.error || 'No pude preparar el pago.');
+      invoice = j;
+    } catch (e) {
+      state.pagando = false;
+      if (boton) boton.textContent = 'Pagar con QvaPay';
+      actualizarTotales();
+      errorPago(e.message || 'No pude preparar el pago.');
+      return;
+    }
+
+    try {
+      let pagado = false;
+      try {
+        const pago = await Q.payments.payInvoice(invoice.transaction_uuid);
+        pagado = !pago || !pago.status || pago.status === 'paid';
+      } catch (e) {
+        // En Modo prueba la factura puede nacer ya pagada. Se confirma contra
+        // QvaPay en el servidor antes de dar el pago por bueno.
+        try {
+          const r = await fetch('/api/qvapay/estado?uuid=' + encodeURIComponent(invoice.transaction_uuid), { cache: 'no-store' });
+          const j = await r.json();
+          if (r.ok && j && j.paid) pagado = true;
+        } catch (_) { /* se conserva el error original */ }
+        if (!pagado) throw e;
+      }
+      if (!pagado) throw new Error('El pago no se completó.');
+      state.pagando = false;
+      state.pagoExitoso = true;
+      state.carts = [];
+      $('carrito-items').innerHTML = '';
+      $('checkout-bloque').hidden = true;
+      $('carrito-vacio').hidden = true;
+      $('pago-ok').hidden = false;
+      $('pago-ref').textContent = `Pedido ${invoice.orderId || ''}`;
+      guardarPagoConfirmado(invoice.orderId || '');
+      actualizarTotales();
+      if (boton) boton.textContent = 'Pagar con QvaPay';
+      try { Q.ui.toast('Pago recibido', { type: 'success' }); } catch (_) {}
+    } catch (e) {
+      state.pagando = false;
+      if (boton) boton.textContent = 'Pagar con QvaPay';
+      actualizarTotales();
+      const code = e && e.code ? `${e.code}: ` : '';
+      errorPago(`${code}${(e && e.message) || 'El pago no se completó. Puedes intentarlo de nuevo.'}`);
+    }
+  }
+
+  function guardarPagoConfirmado(orderId) {
+    try {
+      const prev = JSON.parse(localStorage.getItem('qvapay-pedidos') || '[]');
+      const lista = Array.isArray(prev) ? prev.slice(-20) : [];
+      lista.push({ orderId, ts: Date.now() });
+      localStorage.setItem('qvapay-pedidos', JSON.stringify(lista));
+    } catch (_) { /* sin almacenamiento */ }
+  }
+
+  function configurarQvaPay() {
+    if (state.qvConectado) return;
+    const Q = window.QvaPay;
+    if (!Q) return;
+    state.qvConectado = true;
+    state.qv = true;
+    document.documentElement.classList.add('en-qvapay');
+    try { if (typeof Q.ready === 'function') Q.ready(); } catch (_) {}
+    try { if (Q.ui && Q.ui.header) Q.ui.header.set({ subtitle: '3B Store' }); } catch (_) {}
+    try { if (Q.ui && Q.ui.colors) Q.ui.colors.set({ header: '#0A0A0A', background: '#08080A' }); } catch (_) {}
+    state.qvMain = !!(Q.ui && Q.ui.mainButton && typeof Q.on === 'function');
+    document.documentElement.classList.toggle('con-main', state.qvMain);
+    if (Q.ui && Q.ui.backButton) { try { Q.ui.backButton.set({ visible: true }); } catch (_) {} }
+    if (typeof Q.on === 'function') {
+      try {
+        Q.on('backButton', () => {
+          if (state.cartOpen) cerrarCarrito();
+          else { try { if (typeof Q.close === 'function') Q.close(); } catch (_) {} }
+        });
+      } catch (_) { /* versión vieja del SDK */ }
+    }
+    if (state.qvMain) {
+      try {
+        Q.on('mainButton', () => {
+          if (state.pagando) return;
+          if (state.cartOpen) pagar();
+          else abrirCarrito();
+        });
+      } catch (_) { state.qvMain = false; }
+    }
+    actualizarTotales();
+  }
+
+  async function cargar() {
+    try {
+      const [rc, rk] = await Promise.all([
+        fetch('/api/qvapay/config', { cache: 'no-store' }),
+        fetch('/catalogo.json', { cache: 'no-store' }),
+      ]);
+      if (!rc.ok) throw new Error('No pude cargar la configuración de envíos.');
+      const cfg = await rc.json();
+      const cat = await rk.json();
+      state.config = cfg;
+      if (!cfg.activo) {
+        aviso('La tienda no está recibiendo pedidos en este momento.');
+        $('productos').innerHTML = '';
+        return;
+      }
+      const items = Array.isArray(cat.items) ? cat.items : [];
+      state.items = items.filter((p) => {
+        if (!p || !p.codigo || !p.name) return false;
+        const neg = String(p.negocio || '3b').toLowerCase();
+        if (neg !== '3b' && neg !== '') return false;
+        if (p.espera || p.envioAparte) return false;
+        if (!(precioItem(p) > 0)) return false;
+        if (p.variantes) {
+          const ops = variantesDe(p);
+          if (!ops.length) return false;
+          return ops.some((o) => Number(p.maxOpciones && p.maxOpciones[o]) > 0);
+        }
+        return !(Number.isFinite(Number(p.max)) && Number(p.max) <= 0);
+      });
+      const zonas = (cfg.envio && cfg.envio.zonas) || [];
+      state.zona = cfg.envio.porDefecto || (zonas[0] && zonas[0].id) || '';
+      $('zona').innerHTML = zonas.map((z) => `<option value="${esc(z.id)}">${esc(z.nombre)} — envío ${fmt(z.precioUSD)}</option>`).join('');
+      $('zona').value = state.zona;
+      renderChips();
+      renderProductos();
+      actualizarTotales();
+      configurarQvaPay();
+      const params = new URLSearchParams(location.search);
+      if (params.get('pago') === 'cancelado') aviso('El pago fue cancelado. Puedes intentarlo de nuevo.');
+      if (params.get('pago') === 'exito') aviso('Pago procesado. 3B Store confirmará tu pedido.');
+    } catch (e) {
+      aviso(e.message || 'No pude cargar la tienda.');
+      $('productos').innerHTML = '<div class="sin-resultados">No pude cargar los productos.</div>';
+    }
+  }
+
+  function iniciarEventos() {
+    $('buscar').addEventListener('input', (e) => { state.q = e.target.value; renderProductos(); });
+    $('chips').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-cat]');
+      if (!b) return;
+      state.cat = b.dataset.cat;
+      renderChips();
+      renderProductos();
+    });
+    $('productos').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-add]');
+      if (b) agregar(b.dataset.add);
+    });
+    $('zona').addEventListener('change', (e) => { state.zona = e.target.value; actualizarTotales(); });
+    $('carrito').addEventListener('click', (e) => {
+      if (e.target.closest('[data-cerrar-carrito]')) { cerrarCarrito(); return; }
+      const q = e.target.closest('[data-qty]');
+      if (q) {
+        const linea = q.closest('[data-linea]');
+        if (linea) cambiarCantidad(linea.dataset.linea, Number(q.dataset.qty));
+        return;
+      }
+      const quitar = e.target.closest('[data-quitar]');
+      if (quitar) {
+        const linea = quitar.closest('[data-linea]');
+        if (linea) quitarLinea(linea.dataset.linea);
+      }
+    });
+    $('pagar').addEventListener('click', pagar);
+    $('checkout').addEventListener('submit', (e) => { e.preventDefault(); });
+    $('abrir-carrito').addEventListener('click', abrirCarrito);
+    $('volver-comprar').addEventListener('click', () => {
+      state.pagoExitoso = false;
+      $('pago-ok').hidden = true;
+      cerrarCarrito();
+    });
+    const Q = window.QvaPay;
+    if (Q) configurarQvaPay();
+    else window.addEventListener('qvapay:ready', configurarQvaPay, { once: true });
+    window.addEventListener('load', () => { if (window.QvaPay) configurarQvaPay(); });
+  }
+
+  iniciarEventos();
+  cargar();
+})();

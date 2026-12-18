@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="3B Store dentro de QvaPay: compra productos de la tienda 3B y paga con tu saldo QvaPay.">
+  <title>3B Store · QvaPay</title>
+  <link rel="stylesheet" href="/qvapay.css">
+  <script src="https://www.qvapay.com/miniapps/sdk-sim.js"></script>
+  <script src="/qvapay.js" defer></script>
+</head>
+<body>
+  <header class="mini-header" id="mini-header">
+    <a href="/" aria-label="Ir a la tienda 3B Store">
+      <img src="/logo-3b.png" alt="3B Store" width="44" height="44">
+    </a>
+    <div>
+      <strong>3B Store</strong>
+      <span>Mini-app de QvaPay</span>
+    </div>
+    <a class="mini-header__link" href="/">Ver tienda</a>
+  </header>
+
+  <main class="wrap" id="app">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <img class="hero__img" src="/qvapay-portada.jpg" alt="3B Store: Bueno, Bonito y Barato">
+      <div class="hero__velo"></div>
+      <div class="hero__texto">
+        <span class="pill">3B STORE</span>
+        <h1 id="hero-titulo">Compra fácil.<br>Paga con QvaPay.</h1>
+        <p>Productos de 3B Store, precio en dólares y entrega coordinada por 3B.</p>
+      </div>
+    </section>
+
+    <section class="catalogo" aria-labelledby="catalogo-titulo">
+      <div class="cabecera">
+        <div>
+          <span class="eyebrow">CATÁLOGO</span>
+          <h2 id="catalogo-titulo">Productos 3B Store</h2>
+        </div>
+        <span class="nota-usd">Precios en USD</span>
+      </div>
+
+      <label class="buscador" for="buscar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input id="buscar" type="search" placeholder="Buscar producto…" autocomplete="off">
+      </label>
+
+      <div id="chips" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+      <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
+      <div id="productos" class="grid" aria-live="polite">
+        <div class="cargando">Cargando productos…</div>
+      </div>
+    </section>
+  </main>
+
+  <div id="mini-cartbar" class="mini-cartbar" hidden>
+    <button type="button" id="abrir-carrito">Ver carrito <span id="cart-count">0</span><b id="cart-total">$0.00</b></button>
+  </div>
+
+  <div id="carrito" class="micro-panel" hidden>
+    <div class="micro-fondo" data-cerrar-carrito></div>
+    <section class="micro-caja" role="dialog" aria-modal="true" aria-labelledby="carrito-titulo">
+      <div class="micro-head">
+        <div>
+          <span class="eyebrow">TU PEDIDO</span>
+          <h2 id="carrito-titulo">Carrito</h2>
+        </div>
+        <button type="button" class="cerrar" data-cerrar-carrito aria-label="Cerrar carrito">×</button>
+      </div>
+
+      <div id="carrito-vacio" class="vacio" hidden>
+        <p>Tu carrito está vacío.</p>
+        <button type="button" class="btn-sec" data-cerrar-carrito>Seguir comprando</button>
+      </div>
+
+      <div id="carrito-items"></div>
+
+      <div id="checkout-bloque">
+        <div class="campo">
+          <label for="zona">Localidad de entrega</label>
+          <select id="zona" required></select>
+        </div>
+
+        <form id="checkout" class="form" novalidate>
+          <div class="fila">
+            <div class="campo">
+              <label for="nombre">Nombre y apellidos</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="80" placeholder="Tu nombre" required>
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" inputmode="numeric" autocomplete="tel" maxlength="20" placeholder="5xxxxxxx" required>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="direccion">Dirección de entrega</label>
+            <input id="direccion" name="direccion" type="text" autocomplete="street-address" maxlength="160" placeholder="Calle, número, entre calles…" required>
+          </div>
+          <div class="campo">
+            <label for="horario">Horario para recibir <span>(opcional)</span></label>
+            <input id="horario" name="horario" type="text" maxlength="80" placeholder="Ej: en la tarde">
+          </div>
+          <div class="campo">
+            <label for="nota">Nota para 3B <span>(opcional)</span></label>
+            <textarea id="nota" name="nota" rows="2" maxlength="200" placeholder="Algo que debamos saber de la entrega"></textarea>
+          </div>
+        </form>
+
+        <div class="resumen">
+          <div><span>Productos</span><b id="res-subtotal">$0.00</b></div>
+          <div><span>Envío <span id="res-zona"></span></span><b id="res-envio">$0.00</b></div>
+          <div class="resumen-total"><span>Total</span><b id="res-total">$0.00</b></div>
+        </div>
+
+        <p id="checkout-error" class="error" role="alert"></p>
+        <button type="button" class="btn-pago" id="pagar">
+          <span>Pagar con QvaPay</span>
+          <b id="pagar-total">$0.00</b>
+        </button>
+        <p class="legal">El pago se realiza con tu saldo QvaPay. 3B Store confirma el pedido después del pago.</p>
+      </div>
+
+      <div id="pago-ok" class="pago-ok" hidden>
+        <div class="pago-ok__icono">✓</div>
+        <h3>Pago recibido</h3>
+        <p>Tu pedido quedó en confirmación. 3B Store lo prepara y coordina la entrega contigo.</p>
+        <p class="pago-ok__ref" id="pago-ref"></p>
+        <button type="button" class="btn-pago" id="volver-comprar">Volver a la tienda</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

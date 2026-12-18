@@ -5,6 +5,9 @@
     { "source": "/mercadito", "destination": "/mercadito.html" },
     { "source": "/mercadito/mis-anuncios", "destination": "/mis-anuncios.html" },
     { "source": "/particulares", "destination": "/mercadito.html" },
+    { "source": "/qvapay", "destination": "/qvapay.html" },
+    { "source": "/qvapay/pago/exito", "destination": "/qvapay.html?pago=exito" },
+    { "source": "/qvapay/pago/cancelado", "destination": "/qvapay.html?pago=cancelado" },
     { "source": "/taxi", "destination": "/taxi.html" },
     { "source": "/electripower", "destination": "/electripower.html" },
     { "source": "/electricpower", "destination": "/electripower.html" },
@@ -13,7 +16,9 @@
   ],
   "functions": {
     "api/producto.js": { "includeFiles": "{index.html,electripower.html,delmar.html,catalogo.json}" },
-    "api/vende.js": { "includeFiles": "vende-config.json" }
+    "api/vende.js": { "includeFiles": "vende-config.json" },
+    "api/qvapay/invoice.js": { "includeFiles": "{catalogo.json,qvapay-config.json}" },
+    "api/qvapay/config.js": { "includeFiles": "qvapay-config.json" }
   },
   "headers": [
     {
@@ -27,7 +32,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; img-src 'self' https://res.cloudinary.com data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; frame-ancestors 'none'; base-uri 'self'; form-action 'none'"
+          "value": "default-src 'self'; img-src 'self' https://res.cloudinary.com data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://www.qvapay.com; connect-src 'self' https://www.qvapay.com; frame-src 'self' https://www.qvapay.com; object-src 'none'; worker-src 'self' blob:; frame-ancestors 'self' https://www.qvapay.com; base-uri 'self'; form-action 'none'"
         },
         {
           "key": "X-Content-Type-Options",
@@ -36,10 +41,6 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
         },
         {
           "key": "Permissions-Policy",
