@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T23:27:21.906Z",
+  "generado": "2026-12-18T01:27:20.797Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1768,11 +1768,9 @@
         ]
       },
       "maxOpciones": {
+        "NEGRO": 1,
         "MARRÓN": 3
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4048,7 +4046,7 @@
       },
       "maxOpciones": {
         "ROJO": 2,
-        "BLANCO": 1,
+        "BLANCO": 2,
         "GRIS": 1,
         "AZUL": 2,
         "ROSA": 2,
@@ -7963,7 +7961,7 @@
       "name": "Ajustador invisible sin tirantes",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
       "cat": "Ropa Interior",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "EJBN",
