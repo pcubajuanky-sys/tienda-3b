@@ -37,9 +37,12 @@ function normalizarConfig(raw) {
     .map((z) => ({
       id: String((z && z.id) || '').trim(),
       nombre: String((z && z.nombre) || '').trim(),
+      provincia: String((z && z.provincia) || '').trim(),
+      municipio: String((z && z.municipio) || '').trim(),
       precioUSD: redondear2(z && z.precioUSD),
+      activo: !(z && z.activo === false),
     }))
-    .filter((z) => z.id && z.nombre && Number.isFinite(z.precioUSD) && z.precioUSD >= 0);
+    .filter((z) => z.activo && z.id && z.nombre && z.provincia && z.municipio && Number.isFinite(z.precioUSD) && z.precioUSD >= 0);
   const defecto = String(e.porDefecto || '').trim();
   const porDefecto = zonas.some((z) => z.id === defecto) ? defecto : ((zonas[0] && zonas[0].id) || '');
   return {
@@ -83,9 +86,12 @@ function validarCompra(body, catalogo, config) {
   const errores = [];
   const b = body && typeof body === 'object' ? body : {};
   const zonas = config.envio.zonas;
-  const zonaId = String(b.zona || config.envio.porDefecto || '').trim();
-  const zona = zonas.find((z) => z.id === zonaId);
-  if (!zona) errores.push('Elige una localidad de entrega válida.');
+  const provincia = texto(b.provincia, 80);
+  const municipio = texto(b.municipio, 80);
+  const zona = zonas.find((z) => z.provincia === provincia && z.municipio === municipio) || null;
+  if (!provincia || !municipio) errores.push('Elige la provincia y el municipio de entrega.');
+  else if (!zona) errores.push('No tenemos entrega habilitada en esa localidad.');
+  if (b.aceptaRevision !== true) errores.push('Debes confirmar que revisarás la mercancía delante del mensajero y que no hay garantía.');
   if (b.website) errores.push('Solicitud inválida.');
 
   const nombre = texto(b.nombre, 80);
@@ -171,6 +177,9 @@ function validarCompra(body, catalogo, config) {
       nota,
       zona: zona ? zona.id : '',
       zonaNombre: zona ? zona.nombre : '',
+      provincia: zona ? zona.provincia : provincia,
+      municipio: zona ? zona.municipio : municipio,
+      aceptaRevision: b.aceptaRevision === true,
       items: lista,
       subtotalUSD,
       shippingUSD,

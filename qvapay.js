@@ -9,7 +9,9 @@
     items: [],
     config: null,
     carts: [],
-    zona: '',
+    provincia: '',
+    municipio: '',
+    aceptaRevision: false,
     cat: 'Todas',
     q: '',
     cartOpen: false,
@@ -86,7 +88,7 @@
   function zonaActual() {
     const c = state.config;
     if (!c || !c.envio) return null;
-    return (c.envio.zonas || []).find((z) => z.id === state.zona) || null;
+    return (c.envio.zonas || []).find((z) => z.provincia === state.provincia && z.municipio === state.municipio) || null;
   }
 
   function total() {
@@ -213,6 +215,61 @@
     }
   }
 
+  function whatsappUrl(texto) {
+    let digits = String(state.whatsapp || '').replace(/\D/g, '');
+    if (digits.length === 8) digits = `53${digits}`;
+    if (digits.length < 8) return '';
+    const query = texto ? `?text=${encodeURIComponent(texto)}` : '';
+    return urlSegura(`https://wa.me/${digits}${query}`, ['wa.me']);
+  }
+
+  function renderCobertura() {
+    const banner = $('cobertura-banner');
+    if (!banner) return;
+    const zonas = (state.config && state.config.envio && state.config.envio.zonas) || [];
+    const partes = zonas.map((z) => `${z.municipio}, ${z.provincia}`);
+    if ($('cobertura-aviso')) {
+      $('cobertura-aviso').textContent = partes.length
+        ? `Entregas habilitadas: ${partes.join(' · ')}.`
+        : 'No hay localidades de entrega habilitadas en este momento.';
+    }
+    const link = whatsappUrl('Hola, quiero coordinar una entrega en una localidad donde todavía no tienen entrega habilitada.');
+    for (const id of ['cobertura-wa', 'cobertura-wa-checkout']) {
+      const a = $(id);
+      if (!a) continue;
+      a.href = link || '#';
+      a.hidden = !link;
+    }
+    banner.hidden = false;
+  }
+
+  function renderProvincias() {
+    const sel = $('provincia');
+    if (!sel) return;
+    const zonas = (state.config && state.config.envio && state.config.envio.zonas) || [];
+    const provincias = [...new Set(zonas.map((z) => z.provincia).filter(Boolean))]
+      .sort((a, b) => a.localeCompare(b, 'es'));
+    sel.innerHTML = '<option value="">Selecciona provincia</option>'
+      + provincias.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+    sel.disabled = !provincias.length;
+    state.provincia = provincias.length === 1 ? provincias[0] : '';
+    state.municipio = '';
+    sel.value = state.provincia;
+    renderMunicipios();
+  }
+
+  function renderMunicipios() {
+    const sel = $('municipio');
+    if (!sel) return;
+    const zonas = (state.config && state.config.envio && state.config.envio.zonas) || [];
+    const municipios = zonas.filter((z) => z.provincia === state.provincia);
+    sel.innerHTML = '<option value="">Selecciona municipio</option>'
+      + municipios.map((z) => `<option value="${esc(z.municipio)}">${esc(z.municipio)}</option>`).join('');
+    sel.disabled = !municipios.length;
+    if (!municipios.some((z) => z.municipio === state.municipio)) state.municipio = '';
+    sel.value = state.municipio || '';
+  }
+
   function aplicarInfo(tienda) {
     const t = tienda && typeof tienda === 'object' ? tienda : {};
     const quien = String(t.quienSomos || '').trim();
@@ -277,11 +334,11 @@
     if ($('cart-count')) $('cart-count').textContent = String(state.carts.reduce((s, i) => s + i.cantidad, 0));
     if ($('cart-total')) $('cart-total').textContent = fmt(tot);
     if ($('res-subtotal')) $('res-subtotal').textContent = fmt(sub);
-    if ($('res-envio')) $('res-envio').textContent = fmt(env);
-    if ($('res-zona')) $('res-zona').textContent = z ? `· ${z.nombre}` : '';
+    if ($('res-envio')) $('res-envio').textContent = z ? fmt(env) : '—';
+    if ($('res-zona')) $('res-zona').textContent = z ? `· ${z.municipio}, ${z.provincia}` : '';
     if ($('res-total')) $('res-total').textContent = fmt(tot);
     if ($('pagar-total')) $('pagar-total').textContent = fmt(tot);
-    if ($('pagar')) $('pagar').disabled = state.pagando || !state.carts.length;
+    if ($('pagar')) $('pagar').disabled = state.pagando || !state.carts.length || !z || !state.aceptaRevision;
     if ($('mini-cartbar')) $('mini-cartbar').hidden = !state.carts.length || (state.qv && state.qvMain);
 
     if (state.qvMain && window.QvaPay && window.QvaPay.ui && window.QvaPay.ui.mainButton) {
@@ -289,7 +346,15 @@
         if (!state.carts.length) {
           window.QvaPay.ui.mainButton.set({ visible: false });
         } else if (state.cartOpen) {
-          window.QvaPay.ui.mainButton.set({ text: `Pagar ${fmt(tot)}`, visible: true, enabled: !state.pagando, loading: state.pagando });
+          let textoMain = `Pagar ${fmt(tot)}`;
+          if (!state.aceptaRevision) textoMain = 'Acepta la revisión';
+          else if (!z) textoMain = 'Elige localidad';
+          window.QvaPay.ui.mainButton.set({
+            text: textoMain,
+            visible: true,
+            enabled: !state.pagando && !!z && state.aceptaRevision,
+            loading: state.pagando,
+          });
         } else {
           window.QvaPay.ui.mainButton.set({ text: `Carrito · ${fmt(tot)}`, visible: true, enabled: true, loading: false });
         }
@@ -364,9 +429,10 @@
     const nombre = $('nombre').value.trim();
     const telefono = $('telefono').value.trim();
     const direccion = $('direccion').value.trim();
-    const zona = $('zona').value;
     if (!state.carts.length) return 'Tu carrito está vacío.';
-    if (!zona) return 'Elige una localidad de entrega.';
+    if (!state.provincia || !state.municipio) return 'Elige la provincia y el municipio de entrega.';
+    if (!zonaActual()) return 'No tenemos entrega habilitada en esa localidad.';
+    if (!state.aceptaRevision) return 'Confirma que revisarás la mercancía delante del mensajero y que no hay garantía.';
     if (nombre.length < 2) return 'Escribe tu nombre.';
     if (telefono.replace(/\D/g, '').length < 7) return 'Escribe un teléfono válido.';
     if (direccion.length < 5) return 'Escribe la dirección de entrega.';
@@ -395,12 +461,14 @@
         credentials: 'same-origin',
         body: JSON.stringify({
           items: state.carts.map((it) => ({ codigo: it.codigo, variante: it.variante, cantidad: it.cantidad })),
-          zona: $('zona').value,
+          provincia: state.provincia,
+          municipio: state.municipio,
           nombre: $('nombre').value.trim(),
           telefono: $('telefono').value.trim(),
           direccion: $('direccion').value.trim(),
           horario: $('horario').value.trim(),
           nota: $('nota').value.trim(),
+          aceptaRevision: state.aceptaRevision === true,
           website: '',
         }),
       });
@@ -434,6 +502,8 @@
       state.pagando = false;
       state.pagoExitoso = true;
       state.carts = [];
+      state.aceptaRevision = false;
+      if ($('acepta-revision')) $('acepta-revision').checked = false;
       $('carrito-items').innerHTML = '';
       $('checkout-bloque').hidden = true;
       $('carrito-vacio').hidden = true;
@@ -532,6 +602,8 @@
       state.whatsapp = String(cat.whatsapp || '').trim();
       state.categorias = Array.isArray(cat.categorias) ? cat.categorias : [];
       aplicarInfo(cat.tienda);
+      renderCobertura();
+      renderProvincias();
       if (!cfg.activo) {
         aviso('La tienda no está recibiendo pedidos en este momento.');
         $('productos').innerHTML = '';
@@ -552,9 +624,7 @@
         return !(Number.isFinite(Number(p.max)) && Number(p.max) <= 0);
       });
       const zonas = (cfg.envio && cfg.envio.zonas) || [];
-      state.zona = cfg.envio.porDefecto || (zonas[0] && zonas[0].id) || '';
-      $('zona').innerHTML = zonas.map((z) => `<option value="${esc(z.id)}">${esc(z.nombre)} — envío ${fmt(z.precioUSD)}</option>`).join('');
-      $('zona').value = state.zona;
+      if (!zonas.length) aviso('No hay localidades de entrega habilitadas en este momento.');
       renderCategorias();
       renderFiltro();
       renderNovedades();
@@ -598,7 +668,23 @@
         try { Q.openLink(a.href); } catch (_) { window.open(a.href, '_blank', 'noopener'); }
       }
     });
-    $('zona').addEventListener('change', (e) => { state.zona = e.target.value; actualizarTotales(); });
+    $('provincia').addEventListener('change', (e) => {
+      state.provincia = e.target.value;
+      state.municipio = '';
+      renderMunicipios();
+      errorPago('');
+      actualizarTotales();
+    });
+    $('municipio').addEventListener('change', (e) => {
+      state.municipio = e.target.value;
+      errorPago('');
+      actualizarTotales();
+    });
+    $('acepta-revision').addEventListener('change', (e) => {
+      state.aceptaRevision = e.target.checked;
+      errorPago('');
+      actualizarTotales();
+    });
     $('ver-nuevo').addEventListener('click', () => {
       state.q = '';
       if ($('buscar')) $('buscar').value = '';

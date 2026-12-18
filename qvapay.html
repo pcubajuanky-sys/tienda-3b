@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#F6F6F5">
   <meta name="description" content="3B Store dentro de QvaPay: compra productos de la tienda 3B y paga con tu saldo QvaPay.">
   <title>3B Store · QvaPay</title>
-  <link rel="stylesheet" href="/qvapay.css?v=20261218d">
+  <link rel="stylesheet" href="/qvapay.css?v=20261218e">
   <script src="https://www.qvapay.com/miniapps/sdk-sim.js"></script>
-  <script src="/qvapay.js?v=20261218d" defer></script>
+  <script src="/qvapay.js?v=20261218e" defer></script>
 </head>
 <body>
   <header class="mini-header" id="mini-header">
@@ -31,6 +31,11 @@
         <span class="hero__dato">Entrega coordinada por 3B</span>
       </div>
     </section>
+
+    <div id="cobertura-banner" class="cobertura-banner" hidden>
+      <p id="cobertura-aviso" class="cobertura-aviso">Cargando cobertura…</p>
+      <a id="cobertura-wa" class="cobertura-wa" href="#" target="_blank" rel="noopener" data-external>¿No está tu localidad? Coordina por WhatsApp</a>
+    </div>
 
     <section class="categorias-wrap" aria-labelledby="categorias-titulo">
       <div class="cabecera">
@@ -129,9 +134,23 @@
       <div id="carrito-items"></div>
 
       <div id="checkout-bloque">
-        <div class="campo">
-          <label for="zona">Localidad de entrega</label>
-          <select id="zona" required></select>
+        <div class="cobertura-checkout">
+          <span class="eyebrow">ENTREGA</span>
+          <div class="fila">
+            <div class="campo">
+              <label for="provincia">Provincia</label>
+              <select id="provincia" required disabled>
+                <option value="">Selecciona provincia</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="municipio">Municipio</label>
+              <select id="municipio" required disabled>
+                <option value="">Selecciona municipio</option>
+              </select>
+            </div>
+          </div>
+          <p class="cobertura-ayuda">Solo aparecen las localidades con entrega habilitada. ¿No está la tuya? <a id="cobertura-wa-checkout" href="#" target="_blank" rel="noopener" data-external>Coordina por WhatsApp</a>.</p>
         </div>
 
         <form id="checkout" class="form" novalidate>
@@ -164,6 +183,14 @@
           <div><span>Envío <span id="res-zona"></span></span><b id="res-envio">$0.00</b></div>
           <div class="resumen-total"><span>Total</span><b id="res-total">$0.00</b></div>
         </div>
+
+        <div class="aviso-revision" role="note">
+          <strong>Antes de pagar:</strong> revisa toda tu mercancía delante del mensajero. Una vez que se retire, no aceptamos devoluciones ni cambios. <strong>No ofrecemos garantía.</strong>
+        </div>
+        <label class="acepta-revision" for="acepta-revision">
+          <input type="checkbox" id="acepta-revision">
+          <span>Entiendo que debo revisar la mercancía delante del mensajero y que no hay garantía.</span>
+        </label>
 
         <p id="checkout-error" class="error" role="alert"></p>
         <button type="button" class="btn-pago" id="pagar">

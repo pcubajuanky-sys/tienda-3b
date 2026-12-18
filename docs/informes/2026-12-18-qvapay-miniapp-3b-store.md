@@ -45,10 +45,12 @@ Variables en Vercel:
 La mini-app usa la misma paleta y tipografía de la tienda (claro/oscuro, botones negros, acento rojo y verde WhatsApp):
 
 - **Portada**: imagen de portada sin texto superpuesto; debajo muestra, centrado, la cantidad de productos disponibles, precios en USD y entrega coordinada por 3B.
+- **Cobertura dinámica**: la provincia y el municipio salen de las zonas activas de `qvapay-config.json`; solo se pueden seleccionar localidades habilitadas. El aviso superior y el enlace de WhatsApp se generan con esas zonas, sin decir “solo San Antonio” fijo.
 - **Categorías**: tarjetas circulares de tamaño fijo con foto, nombre y cantidad de productos, igual que la tienda; incluye Ofertas y botón **Ver todas**.
 - **Recién llegado**: tira horizontal con los últimos 12 productos con `creado` dentro de los últimos 7 días, igual que la tienda.
 - **Quiénes somos**: texto real de `catalogo.json → tienda.quienSomos`.
 - **Garantía y política**: `tienda.garantia` y `tienda.politica`.
+- **Carrito**: aviso y casilla obligatoria de revisión delante del mensajero; no hay devoluciones ni garantía después de retirarse.
 - **Contacto**: botón de WhatsApp con `catalogo.json → whatsapp`.
 - **Grupo**: enlace real de `tienda.grupoWA`, visible en la sección Comunidad, el pie y después de pagar.
 - **Términos y condiciones**: enlace a `/terminos.html` en el checkout y el pie. En QvaPay se abre con `QvaPay.openLink`.
@@ -65,14 +67,16 @@ Editar `qvapay-config.json`:
   "envio": {
     "porDefecto": "san-antonio",
     "zonas": [
-      { "id": "san-antonio", "nombre": "San Antonio", "precioUSD": 0.2 },
-      { "id": "otra", "nombre": "Otra localidad", "precioUSD": 0.5 }
+      { "id": "san-antonio", "nombre": "San Antonio de los Baños", "provincia": "Artemisa", "municipio": "San Antonio de los Baños", "precioUSD": 0.2, "activo": true },
+      { "id": "otra", "nombre": "Otra localidad", "provincia": "Otra provincia", "municipio": "Otra localidad", "precioUSD": 0.5, "activo": true }
     ]
   }
 }
 ```
 
-El backend valida la localidad y el precio; el frontend solo muestra las opciones.
+El backend valida la provincia y el municipio contra las zonas activas y recalcula el envío; el frontend solo muestra las localidades habilitadas. Una zona con `"activo": false` no se ofrece.
+
+El pago exige `aceptaRevision: true`; el borrador y la orden de Stock+ guardan provincia, municipio y esa aceptación.
 
 ## Probar sin dinero
 

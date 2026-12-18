@@ -7,8 +7,11 @@
     "zonas": [
       {
         "id": "san-antonio",
-        "nombre": "San Antonio",
-        "precioUSD": 0.2
+        "nombre": "San Antonio de los Baños",
+        "provincia": "Artemisa",
+        "municipio": "San Antonio de los Baños",
+        "precioUSD": 0.2,
+        "activo": true
       }
     ]
   }
