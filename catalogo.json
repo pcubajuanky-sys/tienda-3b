@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T01:27:20.797Z",
+  "generado": "2026-12-18T01:42:05.389Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2641,6 +2641,32 @@
       "creado": 1789256890851
     },
     {
+      "id": "p_1797545187926",
+      "codigo": "JHKT",
+      "name": "Ducha de acero inoxidable y doble cabezal",
+      "cat": "Ferretería y Seguridad",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557941/productos/mcryjuhcvdqb5klcpwiu.jpg",
+      "precioUSD": 25,
+      "precioCUP": 24500,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557949/productos/cny0kxs8bsyw6zwwrijq.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557959/productos/hfp6wxlwgfowholtexbt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557968/productos/pe8px0un7uskjsydilfl.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1797545187926
+    },
+    {
       "id": "p_1785733992043",
       "codigo": "5GL5",
       "name": "Estrellitas Fluorescentes (250 unidades)",
@@ -4262,6 +4288,33 @@
       "creado": 1788314424331
     },
     {
+      "id": "p_1797545291744",
+      "codigo": "DJ7F",
+      "name": "Llave mezcladora de acero inoxidable",
+      "cat": "Ferretería y Seguridad",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557992/productos/tmelvgzltprny8sel6fb.jpg",
+      "precioUSD": 35,
+      "precioCUP": 34300,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557999/productos/vhjhggptntlanvahrhci.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558005/productos/tcdnddcnluigaevfkh7t.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558012/productos/oe4b8rayon0bsrgto6rt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558020/productos/kpqxylevudgcbpfhnxxx.jpg"
+      ],
+      "max": 1,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1797545291744
+    },
+    {
       "id": "p_1788036490389",
       "codigo": "H2FN",
       "name": "Llaveros de medicos",
@@ -4385,7 +4438,7 @@
       "cat": "Motos y Bicicletas",
       "subcat": "",
       "notes": "Tela muy elastizada y ultra transpirable.\nDisponibles todos los colores de la imagen\nEn más de uno Mensajería gratis",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790865870/productos/jlb3kytez3v1awgem47j.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558001/productos/t2boslbksno6wyceymx9.jpg",
       "precioUSD": 1.2,
       "precioCUP": 1176,
       "moneda": "usd",
