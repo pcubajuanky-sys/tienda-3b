@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#09090b">
+  <meta name="theme-color" content="#F6F6F5">
   <meta name="description" content="3B Store dentro de QvaPay: compra productos de la tienda 3B y paga con tu saldo QvaPay.">
   <title>3B Store · QvaPay</title>
-  <link rel="stylesheet" href="/qvapay.css">
+  <link rel="stylesheet" href="/qvapay.css?v=20261218">
   <script src="https://www.qvapay.com/miniapps/sdk-sim.js"></script>
-  <script src="/qvapay.js" defer></script>
+  <script src="/qvapay.js?v=20261218" defer></script>
 </head>
 <body>
   <header class="mini-header" id="mini-header">
@@ -33,6 +33,16 @@
       </div>
     </section>
 
+    <section id="novedades" class="recientes" hidden aria-labelledby="novedades-titulo">
+      <div class="cabecera">
+        <div>
+          <span class="eyebrow">NOVEDADES</span>
+          <h2 id="novedades-titulo">🆕 Recién llegado</h2>
+        </div>
+      </div>
+      <div id="novedades-tira" class="tira"></div>
+    </section>
+
     <section class="catalogo" aria-labelledby="catalogo-titulo">
       <div class="cabecera">
         <div>
@@ -53,7 +63,32 @@
         <div class="cargando">Cargando productos…</div>
       </div>
     </section>
+
+    <section class="comunidad" aria-label="Información de 3B Store">
+      <div class="info-card">
+        <span class="eyebrow">QUIÉNES SOMOS</span>
+        <h2>3B Store, cerca de ti</h2>
+        <p id="quienes-texto" class="info-texto"></p>
+        <p id="garantia-texto" class="info-chico"></p>
+        <a id="contacto-wa" class="btn-sec" href="#" target="_blank" rel="noopener" data-external hidden>Escríbenos por WhatsApp</a>
+      </div>
+      <div class="info-card info-grupo" id="grupo-card" hidden>
+        <span class="eyebrow">COMUNIDAD</span>
+        <h2>Ofertas y novedades primero</h2>
+        <p class="info-texto">Entra al grupo de WhatsApp de 3B Store y recibe nuestras ofertas y novedades.</p>
+        <a id="grupo-link" class="btn-grupo" href="#" target="_blank" rel="noopener" data-external>Unirme al grupo</a>
+      </div>
+    </section>
   </main>
+
+  <footer class="mini-footer">
+    <img src="/logo-3b.png" alt="3B Store" width="38" height="38">
+    <div>
+      <p class="mini-footer__marca">3B Store</p>
+      <p class="mini-footer__nota">San Antonio de los Baños · Atención por WhatsApp</p>
+      <p class="mini-footer__legal"><a href="/terminos.html" target="_blank" rel="noopener" data-external>Términos y condiciones</a> <span>·</span> <a id="footer-grupo" href="#" target="_blank" rel="noopener" data-external hidden>Grupo de WhatsApp</a></p>
+    </div>
+  </footer>
 
   <div id="mini-cartbar" class="mini-cartbar" hidden>
     <button type="button" id="abrir-carrito">Ver carrito <span id="cart-count">0</span><b id="cart-total">$0.00</b></button>
@@ -119,6 +154,7 @@
           <span>Pagar con QvaPay</span>
           <b id="pagar-total">$0.00</b>
         </button>
+        <p class="terminos-nota">Al pagar aceptas nuestros <a href="/terminos.html" target="_blank" rel="noopener" data-external>Términos y condiciones</a>.</p>
         <p class="legal">El pago se realiza con tu saldo QvaPay. 3B Store confirma el pedido después del pago.</p>
       </div>
 
@@ -127,6 +163,10 @@
         <h3>Pago recibido</h3>
         <p>Tu pedido quedó en confirmación. 3B Store lo prepara y coordina la entrega contigo.</p>
         <p class="pago-ok__ref" id="pago-ref"></p>
+        <div id="pago-grupo" class="pago-grupo" hidden>
+          <p>¿Quieres ver las ofertas primero?</p>
+          <a id="pago-grupo-link" class="btn-grupo" href="#" target="_blank" rel="noopener" data-external>Unirme al grupo de WhatsApp</a>
+        </div>
         <button type="button" class="btn-pago" id="volver-comprar">Volver a la tienda</button>
       </div>
     </section>

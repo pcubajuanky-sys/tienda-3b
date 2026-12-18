@@ -18,6 +18,8 @@
     qvConectado: false,
     qvMain: false,
     pagoExitoso: false,
+    whatsapp: '',
+    info: { grupoUrl: '', contactoUrl: '' },
   };
 
   function aviso(texto) {
@@ -113,6 +115,59 @@
     caja.innerHTML = lista.map(tarjeta).join('');
   }
 
+  function renderNovedades() {
+    const caja = $('novedades');
+    if (!caja) return;
+    const nuevos = [...state.items]
+      .sort((a, b) => (Number(b.creado) || 0) - (Number(a.creado) || 0))
+      .slice(0, 8);
+    caja.hidden = !nuevos.length;
+    if (nuevos.length) $('novedades-tira').innerHTML = nuevos.map(tarjeta).join('');
+  }
+
+  function urlSegura(valor, hosts) {
+    try {
+      const u = new URL(String(valor || '').trim());
+      if (u.protocol !== 'https:') return '';
+      if (hosts && !hosts.some((h) => u.hostname === h)) return '';
+      return u.href;
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function aplicarInfo(tienda) {
+    const t = tienda && typeof tienda === 'object' ? tienda : {};
+    const quien = String(t.quienSomos || '').trim();
+    const garantia = String([t.garantia, t.politica].filter(Boolean).join(' ') || '').trim();
+    if ($('quienes-texto')) {
+      $('quienes-texto').textContent = quien || '3B Store vende productos para la casa, el cuidado personal y el día a día, con atención directa por WhatsApp.';
+    }
+    if ($('garantia-texto')) {
+      $('garantia-texto').textContent = garantia;
+      $('garantia-texto').hidden = !garantia;
+    }
+
+    const grupo = urlSegura(t.grupoWA, ['chat.whatsapp.com']);
+    state.info.grupoUrl = grupo;
+    if ($('grupo-card')) $('grupo-card').hidden = !grupo;
+    for (const id of ['grupo-link', 'footer-grupo', 'pago-grupo-link']) {
+      const a = $(id);
+      if (a) a.href = grupo || '#';
+    }
+    if ($('footer-grupo')) $('footer-grupo').hidden = !grupo;
+    if ($('pago-grupo')) $('pago-grupo').hidden = true;
+
+    let digits = String(state.whatsapp || '').replace(/\D/g, '');
+    if (digits.length === 8) digits = `53${digits}`;
+    const contacto = digits.length >= 8 ? urlSegura(`https://wa.me/${digits}`, ['wa.me']) : '';
+    state.info.contactoUrl = contacto;
+    if ($('contacto-wa')) {
+      $('contacto-wa').href = contacto || '#';
+      $('contacto-wa').hidden = !contacto;
+    }
+  }
+
   function renderCartItems() {
     const caja = $('carrito-items');
     if (!caja) return;
@@ -185,13 +240,10 @@
     actualizarTotales();
   }
 
-  function agregar(codigo) {
+  function agregar(codigo, varianteElegida) {
     const p = state.items.find((x) => String(x.codigo) === String(codigo));
     if (!p) return;
-    const card = Array.from(document.querySelectorAll('[data-producto]'))
-      .find((el) => el.dataset.producto === String(codigo));
-    const sel = card && card.querySelector('select[data-variante]');
-    let variante = sel ? sel.value.trim() : '';
+    let variante = varianteElegida != null ? String(varianteElegida).trim() : '';
     if (p.variantes && !variante) { aviso('Elige una variante antes de añadir.'); return; }
     if (!p.variantes) variante = '';
     const max = maxDe(p, variante);
@@ -309,6 +361,7 @@
       $('checkout-bloque').hidden = true;
       $('carrito-vacio').hidden = true;
       $('pago-ok').hidden = false;
+      mostrarPagoGrupo(true);
       $('pago-ref').textContent = `Pedido ${invoice.orderId || ''}`;
       guardarPagoConfirmado(invoice.orderId || '');
       actualizarTotales();
@@ -323,6 +376,11 @@
     }
   }
 
+  function mostrarPagoGrupo(visible) {
+    if (!state.info.grupoUrl) return;
+    if ($('pago-grupo')) $('pago-grupo').hidden = !visible;
+  }
+
   function guardarPagoConfirmado(orderId) {
     try {
       const prev = JSON.parse(localStorage.getItem('qvapay-pedidos') || '[]');
@@ -330,6 +388,25 @@
       lista.push({ orderId, ts: Date.now() });
       localStorage.setItem('qvapay-pedidos', JSON.stringify(lista));
     } catch (_) { /* sin almacenamiento */ }
+  }
+
+  async function aplicarTemaQvaPay(Q) {
+    try {
+      if (!Q || typeof Q.getTheme !== 'function') return;
+      const tema = await Q.getTheme();
+      const modo = typeof tema === 'string' ? tema : (tema && (tema.mode || tema.theme || tema.colorScheme));
+      if (!modo || !['light', 'dark'].includes(String(modo).toLowerCase())) return;
+      const oscuro = String(modo).toLowerCase() === 'dark';
+      document.documentElement.dataset.theme = oscuro ? 'dark' : 'light';
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', oscuro ? '#18181B' : '#F6F6F5');
+      if (Q.ui && Q.ui.colors) {
+        Q.ui.colors.set({
+          header: oscuro ? '#18181B' : '#FFFFFF',
+          background: oscuro ? '#0E0E10' : '#F6F6F5',
+        });
+      }
+    } catch (_) { /* el tema del sistema sigue mandando */ }
   }
 
   function configurarQvaPay() {
@@ -341,7 +418,7 @@
     document.documentElement.classList.add('en-qvapay');
     try { if (typeof Q.ready === 'function') Q.ready(); } catch (_) {}
     try { if (Q.ui && Q.ui.header) Q.ui.header.set({ subtitle: '3B Store' }); } catch (_) {}
-    try { if (Q.ui && Q.ui.colors) Q.ui.colors.set({ header: '#0A0A0A', background: '#08080A' }); } catch (_) {}
+    aplicarTemaQvaPay(Q);
     state.qvMain = !!(Q.ui && Q.ui.mainButton && typeof Q.on === 'function');
     document.documentElement.classList.toggle('con-main', state.qvMain);
     if (Q.ui && Q.ui.backButton) { try { Q.ui.backButton.set({ visible: true }); } catch (_) {} }
@@ -375,6 +452,8 @@
       const cfg = await rc.json();
       const cat = await rk.json();
       state.config = cfg;
+      state.whatsapp = String(cat.whatsapp || '').trim();
+      aplicarInfo(cat.tienda);
       if (!cfg.activo) {
         aviso('La tienda no está recibiendo pedidos en este momento.');
         $('productos').innerHTML = '';
@@ -399,6 +478,7 @@
       $('zona').innerHTML = zonas.map((z) => `<option value="${esc(z.id)}">${esc(z.nombre)} — envío ${fmt(z.precioUSD)}</option>`).join('');
       $('zona').value = state.zona;
       renderChips();
+      renderNovedades();
       renderProductos();
       actualizarTotales();
       configurarQvaPay();
@@ -420,9 +500,21 @@
       renderChips();
       renderProductos();
     });
-    $('productos').addEventListener('click', (e) => {
+    document.addEventListener('click', (e) => {
       const b = e.target.closest('[data-add]');
-      if (b) agregar(b.dataset.add);
+      if (!b) return;
+      const card = b.closest('[data-producto]');
+      const sel = card && card.querySelector('select[data-variante]');
+      agregar(b.dataset.add, sel ? sel.value : '');
+    });
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-external]');
+      if (!a) return;
+      const Q = window.QvaPay;
+      if (Q && typeof Q.openLink === 'function') {
+        e.preventDefault();
+        try { Q.openLink(a.href); } catch (_) { window.open(a.href, '_blank', 'noopener'); }
+      }
     });
     $('zona').addEventListener('change', (e) => { state.zona = e.target.value; actualizarTotales(); });
     $('carrito').addEventListener('click', (e) => {

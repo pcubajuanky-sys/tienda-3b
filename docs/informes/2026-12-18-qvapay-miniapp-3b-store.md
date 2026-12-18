@@ -40,6 +40,20 @@ Variables en Vercel:
 5. QvaPay llama a `/api/qvapay/webhook`. El webhook verifica la transacción consultando `POST /v2/transactions/:uuid` con las credenciales de la App (no confía en el cuerpo del webhook) y escribe el pago en `qvapay-pagos/`.
 6. Stock+ recoge `qvapay-pagos/`, encuentra el borrador, crea la orden con la misma lógica de pedidos web y deja `order.qvapay` con el pago. La orden queda **pendiente de confirmar** en Envíos.
 
+## Contenido y formato de tienda
+
+La mini-app usa la misma paleta y tipografía de la tienda (claro/oscuro, botones negros, acento rojo y verde WhatsApp):
+
+- **Recién llegado**: tira horizontal con los últimos 8 productos por `creado`.
+- **Quiénes somos**: texto real de `catalogo.json → tienda.quienSomos`.
+- **Garantía y política**: `tienda.garantia` y `tienda.politica`.
+- **Contacto**: botón de WhatsApp con `catalogo.json → whatsapp`.
+- **Grupo**: enlace real de `tienda.grupoWA`, visible en la sección Comunidad, el pie y después de pagar.
+- **Términos y condiciones**: enlace a `/terminos.html` en el checkout y el pie. En QvaPay se abre con `QvaPay.openLink`.
+- **Tema**: sigue el tema de QvaPay (claro/oscuro) y, fuera de QvaPay, el del sistema.
+
+Los enlaces externos solo se aceptan si son HTTPS y del dominio esperado (`chat.whatsapp.com` para el grupo, `wa.me` para el contacto).
+
 ## Agregar localidades
 
 Editar `qvapay-config.json`:

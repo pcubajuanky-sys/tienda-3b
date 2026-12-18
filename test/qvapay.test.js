@@ -46,6 +46,13 @@ test('rechaza zona desconocida y telefono invalido', () => {
   assert.ok(r.errores.some((e) => /localidad/i.test(e)));
 });
 
+test('el catálogo trae los datos de 3B, grupo y garantía para la mini-app', () => {
+  assert.ok(String(catalogo.tienda && catalogo.tienda.quienSomos || '').length > 20);
+  assert.match(String(catalogo.tienda && catalogo.tienda.grupoWA || ''), /^https:\/\/chat\.whatsapp\.com\//);
+  assert.ok(String(catalogo.tienda && (catalogo.tienda.garantia || catalogo.tienda.politica) || '').length > 20);
+  assert.ok(String(catalogo.whatsapp || '').replace(/\D/g, '').length >= 8);
+});
+
 test('la página de QvaPay es propia de 3B Store y usa el SDK de QvaPay', () => {
   const root = path.join(__dirname, '..');
   const html = fs.readFileSync(path.join(root, 'qvapay.html'), 'utf8');
@@ -54,6 +61,16 @@ test('la página de QvaPay es propia de 3B Store y usa el SDK de QvaPay', () => 
   const headers = fs.readFileSync(path.join(root, '_headers'), 'utf8');
   assert.match(html, /sdk-sim\.js/);
   assert.match(html, /\/qvapay\.js/);
+  assert.match(html, /id="novedades"/);
+  assert.match(html, /Recién llegado/);
+  assert.match(html, /id="grupo-card"/);
+  assert.match(html, /Términos y condiciones/);
+  assert.match(html, /id="quienes-texto"/);
+  assert.match(html, /id="contacto-wa"/);
+  assert.match(js, /quienSomos/);
+  assert.match(js, /grupoWA/);
+  assert.match(js, /renderNovedades/);
+  assert.match(js, /openLink/);
   assert.match(js, /\/api\/qvapay\/config/);
   assert.match(js, /\/api\/qvapay\/invoice/);
   assert.match(js, /payInvoice/);
