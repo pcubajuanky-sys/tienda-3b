@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T15:02:50.894Z",
+  "generado": "2026-12-18T18:48:22.048Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1771,7 +1771,7 @@
         ]
       },
       "maxOpciones": {
-        "MARRÓN": 3
+        "MARRÓN": 2
       },
       "esperaOpciones": [
         "NEGRO"
@@ -3707,6 +3707,50 @@
       "creado": 1795062326838
     },
     {
+      "id": "p_1791140326794",
+      "codigo": "KK34",
+      "name": "Kit de 30 Globos",
+      "cat": "Decoración y Fiestas",
+      "subcat": "",
+      "notes": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791140236/productos/vvllebrndvrrlcce8ibt.jpg",
+      "precioUSD": 7,
+      "precioCUP": 6860,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797616275/productos/qlfdhwm47j5vlpwgjer9.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "ROSA CON DORADO",
+          "ROSA",
+          "AZUL CON PLATEADO",
+          "AZUL CON DORADO",
+          "NEGRO CON DORADO",
+          "BLANCO CON DORADO"
+        ]
+      },
+      "maxOpciones": {
+        "ROSA CON DORADO": 2,
+        "ROSA": 4,
+        "AZUL CON PLATEADO": 2,
+        "AZUL CON DORADO": 2,
+        "NEGRO CON DORADO": 2,
+        "BLANCO CON DORADO": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1791140326794
+    },
+    {
       "id": "p_1791140393037",
       "codigo": "NU4W",
       "name": "Kit de 30 Globos 💙 💛",
@@ -3782,34 +3826,13 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
       "creado": 1791140286324
-    },
-    {
-      "id": "p_1791140326794",
-      "codigo": "KK34",
-      "name": "Kit de 30 Globos 🩷",
-      "cat": "Decoración y Fiestas",
-      "subcat": "",
-      "notes": "El paquete contiene 30 globos entre dorado,color y con brillos tal como la imagen muestra. Las cantidades de cada diseño están también plasmadas en la imagen.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791140236/productos/vvllebrndvrrlcce8ibt.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1791140326794
     },
     {
       "id": "p_1795063354984",
@@ -6332,6 +6355,30 @@
       "creado": 1788842619496
     },
     {
+      "id": "p_1791935632665",
+      "codigo": "CP95",
+      "name": "Plancha de pelo Prof6",
+      "cat": "Cabello",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791935450/productos/knyk0y8xthmael7iiqkb.jpg",
+      "precioUSD": 20,
+      "precioCUP": 19600,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791935452/productos/uvbrkcpnki8lq3xhfoiz.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1791935632665
+    },
+    {
       "id": "p_1789488822597",
       "codigo": "MNJC",
       "name": "Plancha para hacer barquillos",
@@ -7362,35 +7409,6 @@
       "creado": 1785534103928,
       "precioNormalUSD": 12,
       "precioNormalCUP": 11760
-    },
-    {
-      "id": "p_1792340423078",
-      "codigo": "7W2G",
-      "name": "Secador de pelo iónico de 1875W para salón profesional",
-      "cat": "Cabello",
-      "subcat": "",
-      "notes": "Secador de pelo iónico de 1875W para salón profesional y uso doméstico, 3 niveles de calor/2 velocidades con función Cool Shot, regalo para el Día de la Madre/Navidad para mujeres, negro",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340203/productos/dgx1nkuhaansb4rmo93y.jpg",
-      "precioUSD": 40,
-      "precioCUP": 39200,
-      "moneda": "usd",
-      "enOferta": true,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340210/productos/gvklxkgqwn06hbvqg3km.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340226/productos/ys0xuzi23aak9ulkcgla.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340234/productos/nupp5xz7k67xrnv0tn0u.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340240/productos/ekgsj2hbfjnmt7pys9ti.jpg"
-      ],
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1792340423078,
-      "precioNormalUSD": 42,
-      "precioNormalCUP": 41160
     },
     {
       "id": "p_1782259924259",
@@ -8964,12 +8982,6 @@
       "cat": "Belleza y Cuidado"
     },
     {
-      "codigo": "CP95",
-      "name": "Plancha de pelo Prof6",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791935450/productos/knyk0y8xthmael7iiqkb.jpg",
-      "cat": "Cabello"
-    },
-    {
       "codigo": "PUJL",
       "name": "PopSockets",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785092078/productos/pxb3tokwdqnd2tt8yagh.jpg",
@@ -9222,6 +9234,12 @@
       "name": "Sandalias trenzadas🖤",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785533514/productos/hgfzvplmba8pq6yatybu.jpg",
       "cat": "Calzado y Bolsos"
+    },
+    {
+      "codigo": "7W2G",
+      "name": "Secador de pelo iónico de 1875W para salón profesional",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340203/productos/dgx1nkuhaansb4rmo93y.jpg",
+      "cat": "Cabello"
     },
     {
       "codigo": "QW78",
