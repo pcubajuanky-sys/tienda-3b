@@ -44,7 +44,7 @@ Variables en Vercel:
 
 La mini-app usa la misma paleta y tipografía de la tienda (claro/oscuro, botones negros, acento rojo y verde WhatsApp):
 
-- **Recién llegado**: tira horizontal con los últimos 8 productos por `creado`.
+- **Recién llegado**: tira horizontal con los últimos 12 productos con `creado` dentro de los últimos 7 días, igual que la tienda.
 - **Quiénes somos**: texto real de `catalogo.json → tienda.quienSomos`.
 - **Garantía y política**: `tienda.garantia` y `tienda.politica`.
 - **Contacto**: botón de WhatsApp con `catalogo.json → whatsapp`.

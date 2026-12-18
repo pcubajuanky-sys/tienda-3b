@@ -54,10 +54,20 @@
     return Number.isFinite(cap) && cap > 0 ? Math.min(10, Math.floor(cap)) : 10;
   }
 
+  function esNuevo(p) {
+    const creado = Number(p && p.creado);
+    const edad = Date.now() - creado;
+    return creado > 0 && edad >= 0 && edad <= 7 * 86400000;
+  }
+
   function productosVisibles() {
     const q = state.q.trim().toLowerCase();
     return state.items.filter((p) => {
-      if (state.cat !== 'Todas' && p.cat !== state.cat) return false;
+      if (state.cat === 'Recién llegado') {
+        if (!esNuevo(p)) return false;
+      } else if (state.cat !== 'Todas' && p.cat !== state.cat) {
+        return false;
+      }
       if (!q) return true;
       return [p.name, p.cat, p.subcat].join(' ').toLowerCase().includes(q);
     });
@@ -82,7 +92,8 @@
 
   function renderChips() {
     const cats = [...new Set(state.items.map((p) => p.cat).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
-    const todas = ['Todas', ...cats];
+    const hayNuevos = state.items.some(esNuevo);
+    const todas = ['Todas', ...(hayNuevos ? ['Recién llegado'] : []), ...cats];
     if (!todas.includes(state.cat)) state.cat = 'Todas';
     $('chips').innerHTML = todas.map((c) => `<button type="button" class="chip${c === state.cat ? ' activo' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
   }
@@ -119,8 +130,9 @@
     const caja = $('novedades');
     if (!caja) return;
     const nuevos = [...state.items]
-      .sort((a, b) => (Number(b.creado) || 0) - (Number(a.creado) || 0))
-      .slice(0, 8);
+      .filter(esNuevo)
+      .sort((a, b) => Number(b.creado) - Number(a.creado))
+      .slice(0, 12);
     caja.hidden = !nuevos.length;
     if (nuevos.length) $('novedades-tira').innerHTML = nuevos.map(tarjeta).join('');
   }
@@ -517,6 +529,15 @@
       }
     });
     $('zona').addEventListener('change', (e) => { state.zona = e.target.value; actualizarTotales(); });
+    $('ver-nuevo').addEventListener('click', () => {
+      state.cat = 'Recién llegado';
+      state.q = '';
+      if ($('buscar')) $('buscar').value = '';
+      renderChips();
+      renderProductos();
+      const seccion = document.querySelector('.catalogo');
+      if (seccion && seccion.scrollIntoView) seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
     $('carrito').addEventListener('click', (e) => {
       if (e.target.closest('[data-cerrar-carrito]')) { cerrarCarrito(); return; }
       const q = e.target.closest('[data-qty]');
