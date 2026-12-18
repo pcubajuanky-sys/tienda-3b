@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T01:42:05.389Z",
+  "generado": "2026-12-18T01:49:56.940Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1270,7 +1270,8 @@
       "enOferta": false,
       "destacado": false,
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558146/productos/yve3nvqjpn2upln7mwxf.jpg"
       ],
       "max": 4,
       "envio": {
@@ -2341,16 +2342,17 @@
       "cat": "Niños y Escuela",
       "subcat": "",
       "notes": "El conjunto consta de 5 Carpetas Plásticas reutilizables con colores variados ( Rojo, Amarillo, Azul, Verde, Blanco)",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179635/productos/ukn8vs1evx5cvxarbplc.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558471/productos/szhoc8etbkxydvqsxrsc.jpg",
       "precioUSD": 2,
       "precioCUP": 1960,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179635/productos/eujjifwpgnxytzqzcimz.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179670/productos/kmxqv12ya8yctaa4phof.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797179676/productos/l5bjgsgazqxdvxjgfpk5.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558474/productos/v7jndtlyxrlno4ute6o1.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558482/productos/adyrfbvcilcislw29uxw.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558487/productos/hfmmpnx4w8feumc4d09k.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558490/productos/to32xx1nwbs3wo17gooo.jpg"
       ],
       "max": 5,
       "envio": {
