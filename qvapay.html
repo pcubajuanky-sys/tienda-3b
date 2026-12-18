@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#F6F6F5">
   <meta name="description" content="3B Store dentro de QvaPay: compra productos de la tienda 3B y paga con tu saldo QvaPay.">
   <title>3B Store · QvaPay</title>
-  <link rel="stylesheet" href="/qvapay.css?v=20261218b">
+  <link rel="stylesheet" href="/qvapay.css?v=20261218c">
   <script src="https://www.qvapay.com/miniapps/sdk-sim.js"></script>
-  <script src="/qvapay.js?v=20261218b" defer></script>
+  <script src="/qvapay.js?v=20261218c" defer></script>
 </head>
 <body>
   <header class="mini-header" id="mini-header">
@@ -23,13 +23,25 @@
   </header>
 
   <main class="wrap" id="app">
-    <section class="hero" aria-labelledby="hero-titulo">
+    <section class="hero" aria-label="Portada de 3B Store">
       <img class="hero__img" src="/qvapay-portada.jpg" alt="3B Store: Bueno, Bonito y Barato">
-      <div class="hero__velo"></div>
-      <div class="hero__texto">
-        <span class="pill">3B STORE</span>
-        <h1 id="hero-titulo">Compra fácil.<br>Paga con QvaPay.</h1>
-        <p>Productos de 3B Store, precio en dólares y entrega coordinada por 3B.</p>
+      <div class="hero__datos">
+        <span id="hero-count" class="hero__dato hero__dato--fuerte">Cargando productos…</span>
+        <span class="hero__dato">Precios en USD</span>
+        <span class="hero__dato">Entrega coordinada por 3B</span>
+      </div>
+    </section>
+
+    <section class="categorias-wrap" aria-labelledby="categorias-titulo">
+      <div class="cabecera">
+        <div>
+          <span class="eyebrow">EXPLORA</span>
+          <h2 id="categorias-titulo">Categorías</h2>
+        </div>
+      </div>
+      <div id="categorias" class="categorias-tira" role="group" aria-label="Categorías de productos"></div>
+      <div class="categorias-ver">
+        <button type="button" id="cats-ver-todas" class="btn-sec" aria-expanded="false" hidden>Ver todas</button>
       </div>
     </section>
 
@@ -50,7 +62,7 @@
           <span class="eyebrow">CATÁLOGO</span>
           <h2 id="catalogo-titulo">Productos 3B Store</h2>
         </div>
-        <span class="nota-usd">Precios en USD</span>
+        <span id="catalogo-count" class="nota-usd">— productos</span>
       </div>
 
       <label class="buscador" for="buscar">
@@ -58,7 +70,10 @@
         <input id="buscar" type="search" placeholder="Buscar producto…" autocomplete="off">
       </label>
 
-      <div id="chips" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+      <div id="filtro-activo" class="filtro-activo" hidden>
+        <span id="filtro-texto"></span>
+        <button type="button" id="filtro-quitar" aria-label="Quitar filtro">×</button>
+      </div>
       <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
       <div id="productos" class="grid" aria-live="polite">
         <div class="cargando">Cargando productos…</div>

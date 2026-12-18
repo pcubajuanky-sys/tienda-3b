@@ -63,6 +63,10 @@ test('la página de QvaPay es propia de 3B Store y usa el SDK de QvaPay', () => 
   assert.match(html, /\/qvapay\.js/);
   assert.match(html, /id="novedades"/);
   assert.match(html, /Recién llegado/);
+  assert.match(html, /id="hero-count"/);
+  assert.match(html, /id="categorias"/);
+  assert.match(html, /id="cats-ver-todas"/);
+  assert.match(html, /id="catalogo-count"/);
   assert.match(html, /id="grupo-card"/);
   assert.match(html, /Términos y condiciones/);
   assert.match(html, /id="quienes-texto"/);
@@ -70,6 +74,8 @@ test('la página de QvaPay es propia de 3B Store y usa el SDK de QvaPay', () => 
   assert.match(js, /quienSomos/);
   assert.match(js, /grupoWA/);
   assert.match(js, /renderNovedades/);
+  assert.match(js, /renderCategorias/);
+  assert.match(js, /productos disponibles/);
   assert.match(js, /openLink/);
   assert.match(js, /\/api\/qvapay\/config/);
   assert.match(js, /\/api\/qvapay\/invoice/);

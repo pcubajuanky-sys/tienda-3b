@@ -19,6 +19,8 @@
     qvMain: false,
     pagoExitoso: false,
     whatsapp: '',
+    categorias: [],
+    catsAbiertas: false,
     info: { grupoUrl: '', contactoUrl: '' },
   };
 
@@ -65,6 +67,8 @@
     return state.items.filter((p) => {
       if (state.cat === 'Recién llegado') {
         if (!esNuevo(p)) return false;
+      } else if (state.cat === 'Ofertas') {
+        if (!p.enOferta) return false;
       } else if (state.cat !== 'Todas' && p.cat !== state.cat) {
         return false;
       }
@@ -90,12 +94,71 @@
     return Math.round((subtotal() + (z ? Number(z.precioUSD) : 0)) * 100) / 100;
   }
 
-  function renderChips() {
-    const cats = [...new Set(state.items.map((p) => p.cat).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'es'));
-    const hayNuevos = state.items.some(esNuevo);
-    const todas = ['Todas', ...(hayNuevos ? ['Recién llegado'] : []), ...cats];
-    if (!todas.includes(state.cat)) state.cat = 'Todas';
-    $('chips').innerHTML = todas.map((c) => `<button type="button" class="chip${c === state.cat ? ' activo' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+  function renderCategorias() {
+    const cont = $('categorias');
+    if (!cont) return;
+    const tarjetas = [];
+    const ofertas = state.items.filter((p) => p.enOferta);
+    if (ofertas.length) tarjetas.push({ nombre: 'Ofertas', items: ofertas, inicial: 'O' });
+
+    const lista = (state.categorias || []).filter((c) => c && c.n);
+    const vistos = new Set();
+    for (const c of lista) {
+      if (vistos.has(c.n)) continue;
+      vistos.add(c.n);
+      const items = state.items.filter((p) => p.cat === c.n);
+      if (items.length) tarjetas.push({ nombre: c.n, items, inicial: String(c.n).charAt(0).toUpperCase() });
+    }
+    for (const p of state.items) {
+      if (!p.cat || vistos.has(p.cat)) continue;
+      vistos.add(p.cat);
+      const items = state.items.filter((x) => x.cat === p.cat);
+      tarjetas.push({ nombre: p.cat, items, inicial: String(p.cat).charAt(0).toUpperCase() });
+    }
+
+    if (state.cat !== 'Todas' && state.cat !== 'Recién llegado' && !tarjetas.some((t) => t.nombre === state.cat)) {
+      state.cat = 'Todas';
+    }
+    const wrap = cont.closest('.categorias-wrap');
+    if (wrap) wrap.hidden = !tarjetas.length;
+    cont.classList.toggle('abierta', state.catsAbiertas);
+    cont.innerHTML = tarjetas.map((t) => {
+      const activo = state.cat === t.nombre;
+      const conFoto = t.items.find((p) => p.photo);
+      const foto = conFoto
+        ? `<img src="${esc(conFoto.photo)}" alt="" loading="lazy" decoding="async">`
+        : `<span class="cat3d-inicial" aria-hidden="true">${esc(t.inicial)}</span>`;
+      return `<button class="cat3d${activo ? ' on' : ''}" type="button" data-cat="${esc(t.nombre)}" aria-pressed="${activo}">
+        <span class="cat3d-inner"><span class="cat3d-foto">${foto}</span></span>
+        <span class="cat3d-info">
+          <span class="cat3d-nombre">${esc(t.nombre)}</span>
+          <span class="cat3d-n">${t.items.length} producto${t.items.length === 1 ? '' : 's'}</span>
+        </span>
+      </button>`;
+    }).join('');
+    const btn = $('cats-ver-todas');
+    if (btn) {
+      btn.hidden = tarjetas.length <= 8;
+      btn.textContent = state.catsAbiertas ? 'Ver menos' : `Ver todas (${tarjetas.length})`;
+      btn.setAttribute('aria-expanded', String(state.catsAbiertas));
+    }
+  }
+
+  function renderFiltro() {
+    const activo = state.cat !== 'Todas';
+    if ($('filtro-activo')) $('filtro-activo').hidden = !activo;
+    if ($('filtro-texto')) $('filtro-texto').textContent = activo ? state.cat : '';
+  }
+
+  function setCategoria(nombre, bajar) {
+    state.cat = nombre;
+    renderCategorias();
+    renderFiltro();
+    renderProductos();
+    if (bajar) {
+      const seccion = document.querySelector('.catalogo');
+      if (seccion && seccion.scrollIntoView) seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
 
   function tarjeta(p) {
@@ -118,9 +181,11 @@
 
   function renderProductos() {
     const lista = productosVisibles();
+    if ($('hero-count')) $('hero-count').textContent = `${state.items.length} productos disponibles`;
+    if ($('catalogo-count')) $('catalogo-count').textContent = `${lista.length} producto${lista.length === 1 ? '' : 's'}`;
     const caja = $('productos');
     if (!lista.length) {
-      caja.innerHTML = '<div class="sin-resultados">No hay productos con ese filtro.</div>';
+      caja.innerHTML = '<div class="sin-resultados">No hay productos con ese filtro. Prueba quitar el filtro o cambiar la búsqueda.</div>';
       return;
     }
     caja.innerHTML = lista.map(tarjeta).join('');
@@ -465,6 +530,7 @@
       const cat = await rk.json();
       state.config = cfg;
       state.whatsapp = String(cat.whatsapp || '').trim();
+      state.categorias = Array.isArray(cat.categorias) ? cat.categorias : [];
       aplicarInfo(cat.tienda);
       if (!cfg.activo) {
         aviso('La tienda no está recibiendo pedidos en este momento.');
@@ -489,7 +555,8 @@
       state.zona = cfg.envio.porDefecto || (zonas[0] && zonas[0].id) || '';
       $('zona').innerHTML = zonas.map((z) => `<option value="${esc(z.id)}">${esc(z.nombre)} — envío ${fmt(z.precioUSD)}</option>`).join('');
       $('zona').value = state.zona;
-      renderChips();
+      renderCategorias();
+      renderFiltro();
       renderNovedades();
       renderProductos();
       actualizarTotales();
@@ -505,12 +572,15 @@
 
   function iniciarEventos() {
     $('buscar').addEventListener('input', (e) => { state.q = e.target.value; renderProductos(); });
-    $('chips').addEventListener('click', (e) => {
+    $('categorias').addEventListener('click', (e) => {
       const b = e.target.closest('[data-cat]');
       if (!b) return;
-      state.cat = b.dataset.cat;
-      renderChips();
-      renderProductos();
+      setCategoria(b.dataset.cat, true);
+    });
+    $('filtro-quitar').addEventListener('click', () => setCategoria('Todas', false));
+    $('cats-ver-todas').addEventListener('click', () => {
+      state.catsAbiertas = !state.catsAbiertas;
+      renderCategorias();
     });
     document.addEventListener('click', (e) => {
       const b = e.target.closest('[data-add]');
@@ -530,13 +600,9 @@
     });
     $('zona').addEventListener('change', (e) => { state.zona = e.target.value; actualizarTotales(); });
     $('ver-nuevo').addEventListener('click', () => {
-      state.cat = 'Recién llegado';
       state.q = '';
       if ($('buscar')) $('buscar').value = '';
-      renderChips();
-      renderProductos();
-      const seccion = document.querySelector('.catalogo');
-      if (seccion && seccion.scrollIntoView) seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setCategoria('Recién llegado', true);
     });
     $('carrito').addEventListener('click', (e) => {
       if (e.target.closest('[data-cerrar-carrito]')) { cerrarCarrito(); return; }

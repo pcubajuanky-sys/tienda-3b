@@ -44,6 +44,8 @@ Variables en Vercel:
 
 La mini-app usa la misma paleta y tipografía de la tienda (claro/oscuro, botones negros, acento rojo y verde WhatsApp):
 
+- **Portada**: imagen de portada sin texto superpuesto; debajo muestra la cantidad de productos disponibles, precios en USD y entrega coordinada por 3B.
+- **Categorías**: tarjetas circulares con foto, nombre y cantidad de productos, igual que la tienda; incluye Ofertas y botón **Ver todas**.
 - **Recién llegado**: tira horizontal con los últimos 12 productos con `creado` dentro de los últimos 7 días, igual que la tienda.
 - **Quiénes somos**: texto real de `catalogo.json → tienda.quienSomos`.
 - **Garantía y política**: `tienda.garantia` y `tienda.politica`.
