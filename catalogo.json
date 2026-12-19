@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T03:21:01.998Z",
+  "generado": "2026-12-19T04:00:07.220Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3345,10 +3345,10 @@
       "subcat": "",
       "notes": "Hamaca de uso personal con capacidad para adultos y niños",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
+      "precioUSD": 11.4,
+      "precioCUP": 11172,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 1,
       "envio": {
@@ -3356,7 +3356,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785008058883
+      "creado": 1785008058883,
+      "precioNormalUSD": 12,
+      "precioNormalCUP": 11760
     },
     {
       "id": "p_1792886712538",
@@ -4886,10 +4888,10 @@
       "subcat": "",
       "notes": "Organizador Delgado (Madera) para Baño con Soporte para Papel Higiénico - Gabinete de Almacenamiento de PVC Blanco, Fácil de Montar, Adecuado para Espacios Estrechos, Ideal para Cocina/ Dormitorio/Sala de Estar/Sala de Comedor y Negocios, Estética Moderna, Diseño Minimalista",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785006024/productos/vajsqmfrccqjqcq1bydg.jpg",
-      "precioUSD": 36.1,
-      "precioCUP": 35378,
+      "precioUSD": 38,
+      "precioCUP": 37240,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -4897,9 +4899,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785006327470,
-      "precioNormalUSD": 38,
-      "precioNormalCUP": 37240
+      "creado": 1785006327470
     },
     {
       "id": "p_1785183311846",
@@ -7940,7 +7940,7 @@
       "name": "Ajustador invisible sin tirantes",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
       "cat": "Ropa Interior",
-      "esperando": 2
+      "esperando": 3
     },
     {
       "codigo": "EJBN",
@@ -8226,7 +8226,8 @@
       "codigo": "2HCR",
       "name": "Conjunto de prendas de hombre",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789009051/productos/bmzalrdyrxsxvoxqelqx.jpg",
-      "cat": "Relojes y Prendas"
+      "cat": "Relojes y Prendas",
+      "esperando": 1
     },
     {
       "codigo": "BSUE",
@@ -9315,8 +9316,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "V6QG",
-    "hasta": 1797652800000
+    "codigo": "BSLH",
+    "hasta": 1797739200000
   },
   "cupones": {
     "visibles": [],
