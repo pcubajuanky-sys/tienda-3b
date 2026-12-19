@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T00:45:58.501Z",
+  "generado": "2026-12-19T01:16:03.338Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6954,7 +6954,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6978,7 +6978,7 @@
       "colecciones": [
         "regalar"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7022,10 +7022,12 @@
       },
       "maxOpciones": {
         "ROJO": 1,
-        "CELESTE": 1,
         "VERDE CLARO": 1,
         "NARANJA": 1
       },
+      "esperaOpciones": [
+        "CELESTE"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
