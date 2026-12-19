@@ -167,7 +167,7 @@ function fotoMosaico(url) {
 // 🔴 NO se sustituye el contenido del contenedor. Hacerlo destruía `<img id="modal-img">`
 // para siempre y la SIGUIENTE ficha que se abriera reventaba al buscarlo (fallo real
 // encontrado el 2026-10-14: el cliente perdía ese producto y el siguiente). Además
-// borraba los sellos OFERTA / ⭐ MÁS VENDIDO, que son hermanos de la imagen.
+// borraba los sellos OFERTA / NUEVO, que son hermanos de la imagen.
 // Ahora se oculta la imagen y se le pone un hermano: el <img> sobrevive y los sellos
 // también. El `hidden` necesita ayuda del CSS, porque `.card-foto img` y `.modal-foto img`
 // declaran `display:block`, que gana sobre el atributo (ver estilos.css).
@@ -795,11 +795,10 @@ function tarjetaHtml(p) {
         <img src="${foto.src}" ${foto.srcset ? `srcset="${foto.srcset}" sizes="(max-width:480px) 45vw, 220px"` : ''}
              alt="${escapeHtml(p.name)}" loading="lazy" decoding="async" onerror="imgFallback(this)">
         ${botonFavHtml(p.id)}
-        ${p.enOferta || p.destacado || nuevo ? `<div class="card-sellos">
+        ${p.enOferta || nuevo ? `<div class="card-sellos">
           ${hoy ? `<span class="card-oferta">🔥 HOY</span>` : ''}
           ${window.Descuento.sello(p) ? `<span class="card-oferta">${window.Descuento.sello(p)}</span>` : ''}
           ${nuevo ? `<span class="card-nuevo">NUEVO</span>` : ''}
-          ${p.destacado ? `<span class="card-mv">⭐ MÁS VENDIDO</span>` : ''}
         </div>` : ''}
       </div>
       <div class="body">
@@ -844,22 +843,34 @@ function tarjetaComisionistaHtml() {
   </button>`;
 }
 
-// Los destacados van SOLO aquí en la portada (renderGrid los excluye): si el mismo
-// producto se pintara dos veces, sus dos bloques de acción compartirían el id
-// `acc-<id>` y refrescarAcciones solo encontraría el primero — la cantidad de una
-// de las copias dejaría de actualizarse en silencio.
+// Los «más vendidos» son los que publica Stock+ con las ventas reales de los últimos
+// 30 días (CAT.masVendidos = códigos en orden de unidades vendidas). No es la marca
+// manual `destacado`. La fila los pinta y la parrilla los omite para no duplicar ids
+// `acc-<id>`: si el mismo producto se pintara dos veces, refrescarAcciones solo
+// encontraría el primero y la cantidad de la otra copia dejaría de actualizarse.
+function itemsMasVendidos() {
+  const codigos = Array.isArray(CAT && CAT.masVendidos) ? CAT.masVendidos : [];
+  if (!codigos.length) return [];
+  // Los productos en `espera` no se pueden añadir: no se recomiendan como compra.
+  const publicados = new Map((CAT.items || [])
+    .filter((p) => p && !p.espera)
+    .map((p) => [p.codigo, p]));
+  return codigos
+    .map((codigo) => publicados.get(String(codigo).toUpperCase()))
+    .filter(Boolean);
+}
+
 function renderMasVendidos() {
   const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
   // El chip de mensajería manda también aquí: con el filtro puesto, un carrusel de
   // productos que NO la llevan contradice lo que el cliente acaba de pedir. Si no queda
   // ninguno, la sección entera se esconde sola (lo decide `mostrar`, más abajo).
-  // El ORDEN no se toca a propósito: esto es una tira curada de «más vendidos», no una
-  // parrilla que el cliente esté ordenando.
-  const destacados = window.Orden.filtrar((CAT.items || []).filter((p) => p.destacado), soloEnvioGratis);
+  // El ORDEN no se toca a propósito: es el ranking de ventas que publica Stock+.
+  const vendidos = window.Orden.filtrar(itemsMasVendidos(), soloEnvioGratis);
   const sec = document.getElementById('mas-vendidos');
-  const mostrar = !buscando && destacados.length > 0;
+  const mostrar = !buscando && vendidos.length > 0;
   sec.hidden = !mostrar;
-  if (mostrar) document.getElementById('mv-tira').innerHTML = destacados.map(tarjetaHtml).join('');
+  if (mostrar) document.getElementById('mv-tira').innerHTML = vendidos.map(tarjetaHtml).join('');
   else document.getElementById('mv-tira').innerHTML = '';
 }
 
@@ -1194,9 +1205,10 @@ function pintarPregunta(termino) {
 function renderGrid() {
   const items = visibles();
   const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
-  // En la portada los destacados viven en el carrusel de arriba; aquí se omiten
+  // En la portada los más vendidos viven en el carrusel de arriba; aquí se omiten
   // para no duplicar ids. Al buscar o filtrar no hay carrusel, así que entran.
-  const base = buscando ? items : items.filter((p) => !p.destacado);
+  const enFila = new Set(itemsMasVendidos().map((p) => p.id));
+  const base = buscando ? items : items.filter((p) => !enFila.has(p.id));
   const lista = window.Orden.ordenar(window.Orden.filtrar(base, soloEnvioGratis), ordenSel);
   // Búsquedas sin resultado: solo una vez por combinación de búsqueda/filtros, para no
   // llenar la analítica con el mismo evento cada vez que se repinta la parrilla.
