@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T04:00:07.220Z",
+  "generado": "2026-12-19T09:19:07.043Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8306,7 +8306,8 @@
       "codigo": "FBKP",
       "name": "Desodorante de piedra de alumbre",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
-      "cat": "Belleza y Cuidado"
+      "cat": "Belleza y Cuidado",
+      "esperando": 1
     },
     {
       "codigo": "D5Q2",
