@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T17:04:48.465Z",
+  "generado": "2026-12-19T22:33:10.634Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2848,7 +2848,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 4
+        "TRANSPARENTE": 3
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -8640,7 +8640,7 @@
       "name": "Merenguera mezcladora",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789506301/productos/sa7kwkxe59m4lmbtwb8f.jpg",
       "cat": "Electrodomésticos",
-      "esperando": 2
+      "esperando": 3
     },
     {
       "codigo": "LVHN",
