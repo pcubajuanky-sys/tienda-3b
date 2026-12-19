@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T15:22:49.730Z",
+  "generado": "2026-12-19T15:23:05.354Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4054,7 +4054,11 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1790714894835
+      "creado": 1790714894835,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1789233150296",
@@ -7615,7 +7619,11 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1788138688106
+      "creado": 1788138688106,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
     },
     {
       "id": "p_1780346613571",
@@ -9297,6 +9305,15 @@
         "v": false
       }
     ],
+    "PBNJ": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "",
+        "f": "2026-12-19",
+        "v": true
+      }
+    ],
     "A9ZJ": [
       {
         "nombre": "Cliente",
@@ -9313,6 +9330,15 @@
         "t": "Muy prácticas y cómodas ...muchas gracias x sus servicios ✨✨🤗",
         "f": "2026-12-03",
         "v": false
+      }
+    ],
+    "CMSD": [
+      {
+        "nombre": "Milena",
+        "e": 5,
+        "t": "",
+        "f": "2026-12-18",
+        "v": true
       }
     ]
   },
@@ -9423,6 +9449,36 @@
         "topeCUP": 0,
         "minimoCUP": 0,
         "hasta": 1799601637087,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
+        "primera": false
+      },
+      {
+        "h": "023f1ad94b622b8ca3b81108b482ed65191a58f21af39d7c9a6b6d9879a99d49",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1800285769593,
+        "conGestor": false,
+        "cats": [],
+        "personal": true,
+        "primera": false
+      },
+      {
+        "h": "558be745e55495e30e76e0ef06557d016f7473eec38d1c418da69309e5dc5ede",
+        "etiqueta": "Gracias por tu opinión",
+        "motivo": "personal",
+        "tipo": "pct",
+        "valor": 3,
+        "monedaFijo": "cup",
+        "topeCUP": 0,
+        "minimoCUP": 0,
+        "hasta": 1800285771399,
         "conGestor": false,
         "cats": [],
         "personal": true,
