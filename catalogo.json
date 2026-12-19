@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T20:35:06.671Z",
+  "generado": "2026-12-19T00:35:58.160Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -313,8 +313,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-16|t3",
-        "2026-12-18|t2"
+        "2026-12-16|t3"
       ]
     }
   },
@@ -1332,27 +1331,6 @@
       "creado": 1786923820539
     },
     {
-      "id": "p_1789482363354",
-      "codigo": "XTB3",
-      "name": "Barra de sonido",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Altavoz Inalámbrico con Sonido HD. Portátil hasta 10H de Reproducción .Entrada AUX y Tarjeta TF y USB . Altavoces Inalámbricos 5.3 para Hogar/Fiesta/Exteriores. Solo e color negro como en la imagen",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791038875/productos/rxotqclqvwihghohipqw.jpg",
-      "precioUSD": 25,
-      "precioCUP": 24500,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1789482363354
-    },
-    {
       "id": "p_1785877309060",
       "codigo": "JBG5",
       "name": "Bikini 3 en 1 Manga larga",
@@ -1462,21 +1440,18 @@
         ],
         "opciones": [
           "A",
-          "D",
           "E"
         ],
         "agotadas": [
           "B",
-          "C"
+          "C",
+          "D"
         ]
       },
       "maxOpciones": {
         "A": 1,
         "E": 2
       },
-      "esperaOpciones": [
-        "D"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1767,16 +1742,15 @@
           "Colores"
         ],
         "opciones": [
-          "NEGRO",
           "MARRÓN"
+        ],
+        "agotadas": [
+          "NEGRO"
         ]
       },
       "maxOpciones": {
         "MARRÓN": 2
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8150,6 +8124,12 @@
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417160/productos/jmd8co2wcwf2kp3grv3i.jpg",
       "cat": "Celulares y Audio",
       "esperando": 1
+    },
+    {
+      "codigo": "XTB3",
+      "name": "Barra de sonido",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791038875/productos/rxotqclqvwihghohipqw.jpg",
+      "cat": "Celulares y Audio"
     },
     {
       "codigo": "KS3Q",
