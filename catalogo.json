@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T00:36:11.112Z",
+  "generado": "2026-12-19T00:40:58.906Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3068,38 +3068,6 @@
       "precioNormalCUP": 5096
     },
     {
-      "id": "p_1786923457095",
-      "codigo": "WBXN",
-      "name": "Gloss",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "Gloss de diferentes tonalidades y un olor delicioso",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792619013/productos/kr1ocrhvx9xa6vsncrnh.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Tonos"
-        ],
-        "opciones": [
-          "C"
-        ],
-        "agotadas": [
-          "A",
-          "B"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1786923457095
-    },
-    {
       "id": "p_1785357535101",
       "codigo": "R4L3",
       "name": "Glucomanan",
@@ -3710,7 +3678,7 @@
       },
       "maxOpciones": {
         "ROSA CON DORADO": 2,
-        "ROSA": 4,
+        "ROSA": 3,
         "AZUL CON PLATEADO": 2,
         "AZUL CON DORADO": 2,
         "NEGRO CON DORADO": 2,
@@ -7066,45 +7034,6 @@
       "creado": 1789500476471
     },
     {
-      "id": "p_1790875375235",
-      "codigo": "95W4",
-      "name": "Relojes de hombre marca Geneva",
-      "cat": "Relojes y Prendas",
-      "subcat": "",
-      "notes": "Diseños de relojes masculinos de alta calidad. Variedad de estilos. Perfecto regalo 🎁",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797531829/productos/duftkga37yapeewuevgm.jpg",
-      "precioUSD": 6,
-      "precioCUP": 5880,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "colecciones": [
-        "regalar"
-      ],
-      "variantes": {
-        "ejes": [
-          "Diseño"
-        ],
-        "opciones": [
-          "E"
-        ],
-        "agotadas": [
-          "A",
-          "C",
-          "D",
-          "G",
-          "H"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1790875375235
-    },
-    {
       "id": "p_1794059743222",
       "codigo": "Y78D",
       "name": "Relojes de niños \"Divertidos\"",
@@ -8519,6 +8448,13 @@
       "cat": "Belleza y Cuidado"
     },
     {
+      "codigo": "WBXN",
+      "name": "Gloss",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792619013/productos/kr1ocrhvx9xa6vsncrnh.jpg",
+      "cat": "Belleza y Cuidado",
+      "esperando": 1
+    },
+    {
       "codigo": "RJAP",
       "name": "Guaflera",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784912469/productos/nmguwc9rnndrdkrtbzun.jpg",
@@ -9138,6 +9074,12 @@
       "codigo": "R6R6",
       "name": "Relojes de hombre",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794755009/productos/fxqs2gavulkslizgedwo.jpg",
+      "cat": "Relojes y Prendas"
+    },
+    {
+      "codigo": "95W4",
+      "name": "Relojes de hombre marca Geneva",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797531829/productos/duftkga37yapeewuevgm.jpg",
       "cat": "Relojes y Prendas"
     },
     {
