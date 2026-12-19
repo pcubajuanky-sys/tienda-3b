@@ -155,12 +155,32 @@
   ],
   "categorias": [
     {
-      "n": "Electrodomésticos",
-      "e": "🔌"
+      "n": "Belleza y Cuidado",
+      "e": "💄"
+    },
+    {
+      "n": "Cabello",
+      "e": "💇"
     },
     {
       "n": "Celulares y Audio",
       "e": "🎧"
+    },
+    {
+      "n": "Ropa Interior",
+      "e": "👙"
+    },
+    {
+      "n": "Relojes y Prendas",
+      "e": "⌚"
+    },
+    {
+      "n": "Gafas y Accesorios",
+      "e": "😎"
+    },
+    {
+      "n": "Electrodomésticos",
+      "e": "🔌"
     },
     {
       "n": "Decoración y Fiestas",
@@ -173,10 +193,6 @@
     {
       "n": "Muebles y Organizadores",
       "e": "🪑"
-    },
-    {
-      "n": "Relojes y Prendas",
-      "e": "⌚"
     },
     {
       "n": "Calzado y Bolsos",
@@ -195,24 +211,8 @@
       "e": "🏠"
     },
     {
-      "n": "Belleza y Cuidado",
-      "e": "💄"
-    },
-    {
       "n": "Barbería",
       "e": "💈"
-    },
-    {
-      "n": "Cabello",
-      "e": "💇"
-    },
-    {
-      "n": "Gafas y Accesorios",
-      "e": "😎"
-    },
-    {
-      "n": "Ropa Interior",
-      "e": "👙"
     },
     {
       "n": "Cocina",

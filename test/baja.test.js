@@ -83,7 +83,7 @@ test('ðŸ”´ cableado: tres cascaras cargan baja.js (tras buzon.js), con su c
   }
   const sw = leer('sw.js');
   assert.ok(sw.includes("'/baja.js'"));
-assert.ok(sw.includes("const CACHE = 'tienda-3b-v89'"));
+assert.ok(sw.includes("const CACHE = 'tienda-3b-v90'"));
 });
 
 test('ðŸ”´ cableado: la ficha usa window.Baja, delegacion sin onclick y el buzon manda tipo baja', () => {
