@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T22:33:10.634Z",
+  "generado": "2026-12-20T02:43:30.847Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -853,7 +853,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1008,7 +1008,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047163/productos/lpcwt0yflomtay6swrmh.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047173/productos/zgfs7edmanysatxmqo4q.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1710,7 +1710,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2639,7 +2639,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557959/productos/hfp6wxlwgfowholtexbt.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557968/productos/pe8px0un7uskjsydilfl.jpg"
       ],
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4525,7 +4525,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896193/productos/bzkupirfjeoaidp2zgk5.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896212/productos/wf2bsewh8zmcrkoxncag.jpg"
       ],
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6958,37 +6958,13 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
       "creado": 1781213598622
-    },
-    {
-      "id": "p_1789489238446",
-      "codigo": "MPP5",
-      "name": "Reloj y prendas de hombre",
-      "cat": "Relojes y Prendas",
-      "subcat": "",
-      "notes": "Conjunto de reloj ,con Cadena, Manilla y anillo. Todo tal como en la foto .",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789489062/productos/bxwgrqn13j8iyn5lmkgh.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "colecciones": [
-        "regalar"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1789489238446
     },
     {
       "id": "p_1789500476471",
@@ -7012,7 +6988,6 @@
         ],
         "opciones": [
           "ROJO",
-          "CELESTE",
           "VERDE CLARO",
           "NARANJA"
         ],
@@ -7020,6 +6995,7 @@
           "MARRÓN",
           "NEGRO",
           "BEIGE",
+          "CELESTE",
           "VERDE",
           "AMARILLO"
         ]
@@ -7029,9 +7005,6 @@
         "VERDE CLARO": 1,
         "NARANJA": 1
       },
-      "esperaOpciones": [
-        "CELESTE"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7910,12 +7883,12 @@
     "8X9D",
     "ETBN",
     "MY9U",
-    "FWZY",
     "LACW",
-    "7VDV",
+    "FWZY",
     "Y78D",
     "38KS",
     "3EA5",
+    "7VDV",
     "KLNL"
   ],
   "agotados": [
@@ -9094,6 +9067,12 @@
       "codigo": "4SD3",
       "name": "Reloj plateado de hombre 2",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787457711/productos/mxeigkzj2t54963sib1n.jpg",
+      "cat": "Relojes y Prendas"
+    },
+    {
+      "codigo": "MPP5",
+      "name": "Reloj y prendas de hombre",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789489062/productos/bxwgrqn13j8iyn5lmkgh.jpg",
       "cat": "Relojes y Prendas"
     },
     {
