@@ -87,7 +87,7 @@ test('ðŸ”´ el cableado existe: script y #modal-opiniones en las TRES cascar
   }
   const sw = fs.readFileSync(path.join(RAIZ, 'sw.js'), 'utf8');
   assert.match(sw, /'\/opinion\.js'/);
-assert.match(sw, /tienda-3b-v91/);
+assert.match(sw, /tienda-3b-v92/);
   const app = fs.readFileSync(path.join(RAIZ, 'app.js'), 'utf8');
   assert.match(app, /window\.Opinion/);
   assert.match(app, /data-opinion/);

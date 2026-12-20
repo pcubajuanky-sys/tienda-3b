@@ -860,6 +860,25 @@ function itemsMasVendidos() {
     .filter(Boolean);
 }
 
+function itemsSeleccion() {
+  // La selección es curada a mano (destacado). Si un producto también está en el ranking
+  // real, se queda solo en «Los más vendidos» para no pintar dos veces la misma ficha.
+  const enMasVendidos = new Set(itemsMasVendidos().map((p) => p.id));
+  return (CAT.items || [])
+    .filter((p) => p && p.destacado && !p.espera && !enMasVendidos.has(p.id));
+}
+
+function renderSeleccion() {
+  const sec = document.getElementById('seleccion-3b');
+  if (!sec) return;
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const seleccion = window.Orden.filtrar(itemsSeleccion(), soloEnvioGratis);
+  const mostrar = !buscando && seleccion.length > 0;
+  sec.hidden = !mostrar;
+  if (mostrar) document.getElementById('seleccion-tira').innerHTML = seleccion.map(tarjetaHtml).join('');
+  else document.getElementById('seleccion-tira').innerHTML = '';
+}
+
 function renderMasVendidos() {
   const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
   // El chip de mensajería manda también aquí: con el filtro puesto, un carrusel de
@@ -1205,9 +1224,10 @@ function pintarPregunta(termino) {
 function renderGrid() {
   const items = visibles();
   const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
-  // En la portada los más vendidos viven en el carrusel de arriba; aquí se omiten
-  // para no duplicar ids. Al buscar o filtrar no hay carrusel, así que entran.
-  const enFila = new Set(itemsMasVendidos().map((p) => p.id));
+  // En la portada los productos de Selección 3B y Los más vendidos viven en sus
+  // carruseles; aquí se omiten para no duplicar ids. Al buscar o filtrar no hay
+  // carruseles, así que entran.
+  const enFila = new Set([...itemsSeleccion(), ...itemsMasVendidos()].map((p) => p.id));
   const base = buscando ? items : items.filter((p) => !enFila.has(p.id));
   const lista = window.Orden.ordenar(window.Orden.filtrar(base, soloEnvioGratis), ordenSel);
   // Búsquedas sin resultado: solo una vez por combinación de búsqueda/filtros, para no
@@ -1243,6 +1263,7 @@ function renderGrid() {
     tarjetas.splice(CTA_COMI_TRAS_N, 0, tarjetaComisionistaHtml());
   }
   document.getElementById('grid').innerHTML = tarjetas.join('');
+  renderSeleccion();
   renderMasVendidos();
   renderOfertaDia();
   renderNuevos();

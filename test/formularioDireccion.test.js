@@ -40,6 +40,6 @@ test('la libreta guarda la lÃ­nea compuesta y el mensaje sigue mandando `Direc
 
 test('el service worker sube la versiÃ³n para que el formulario nuevo llegue a los mÃ³viles', () => {
   const sw = leer('sw.js');
-  assert.ok(/tienda-3b-v91/.test(sw), 'hay que subir CACHE al cambiar HTML/CSS/JS');
+  assert.ok(/tienda-3b-v92/.test(sw), 'hay que subir CACHE al cambiar HTML/CSS/JS');
   assert.ok(sw.includes("'/direcciones.js'"));
 });
