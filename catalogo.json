@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T11:08:46.378Z",
+  "generado": "2026-12-20T16:33:27.950Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8578,7 +8578,8 @@
       "codigo": "4NDS",
       "name": "Mascarilla para puntos negros",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259607/productos/vyo6dwsbzxnipbsgrtc9.jpg",
-      "cat": "Belleza y Cuidado"
+      "cat": "Belleza y Cuidado",
+      "esperando": 1
     },
     {
       "codigo": "F4HN",
@@ -8627,7 +8628,8 @@
       "codigo": "LX3Z",
       "name": "Mini Lavadora",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784912344/productos/pkjeaowywyiykoigcxok.jpg",
-      "cat": "Electrodomésticos"
+      "cat": "Electrodomésticos",
+      "esperando": 1
     },
     {
       "codigo": "UESM",
