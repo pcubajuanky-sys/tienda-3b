@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T02:43:30.847Z",
+  "generado": "2026-12-20T04:00:59.918Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -840,28 +840,6 @@
     ]
   },
   "items": [
-    {
-      "id": "p_1784919312828",
-      "codigo": "CLFT",
-      "name": "Organizador de Zapatos y accesorios",
-      "cat": "Muebles y Organizadores",
-      "subcat": "",
-      "notes": "Organizador multifuncional con perchero, zapatero y banco. Incluye ganchos para chaquetas, bolsos, sombreros y paraguas, más espacio para zapatos. Ideal para mantener la casa ordenada y ahorrar espacio.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784918880/productos/eoxba4ovbw1m6qgkxdlx.jpg",
-      "precioUSD": 20,
-      "precioCUP": 19600,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1784919312828,
-      "regreso": 1794420997233.233
-    },
     {
       "id": "p_1793503339715",
       "codigo": "R4NL",
@@ -2049,10 +2027,10 @@
       "subcat": "",
       "notes": "Cesto de tela de alta calidad y Súper Gran Capacidad. Agarraderas metálicas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791728837/productos/la1c8t3m8fmm5pybllmq.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
+      "precioUSD": 6.65,
+      "precioCUP": 6517,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 1,
       "envio": {
@@ -2061,6 +2039,8 @@
       },
       "envioGratis": true,
       "creado": 1791729019839,
+      "precioNormalUSD": 7,
+      "precioNormalCUP": 6860,
       "estrellas": {
         "prom": 5,
         "n": 1
@@ -3345,10 +3325,10 @@
       "subcat": "",
       "notes": "Hamaca de uso personal con capacidad para adultos y niños",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
-      "precioUSD": 11.4,
-      "precioCUP": 11172,
+      "precioUSD": 12,
+      "precioCUP": 11760,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 1,
       "envio": {
@@ -3356,9 +3336,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785008058883,
-      "precioNormalUSD": 12,
-      "precioNormalCUP": 11760
+      "creado": 1785008058883
     },
     {
       "id": "p_1792886712538",
@@ -8725,6 +8703,12 @@
       "cat": "Cocina"
     },
     {
+      "codigo": "CLFT",
+      "name": "Organizador de Zapatos y accesorios",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784918880/productos/eoxba4ovbw1m6qgkxdlx.jpg",
+      "cat": "Muebles y Organizadores"
+    },
+    {
       "codigo": "PYWJ",
       "name": "Organizador Rodante",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785005561/productos/f38m61h7y1oudaa6np9v.jpg",
@@ -9336,8 +9320,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "BSLH",
-    "hasta": 1797739200000
+    "codigo": "GHDW",
+    "hasta": 1797825600000
   },
   "cupones": {
     "visibles": [],
