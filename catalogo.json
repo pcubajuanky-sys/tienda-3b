@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T21:44:44.216Z",
+  "generado": "2026-12-21T23:24:45.529Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1769,44 +1769,6 @@
       },
       "envioGratis": true,
       "creado": 1797886112886
-    },
-    {
-      "id": "p_1796585917318",
-      "codigo": "LACW",
-      "name": "Bolsos de hombre imitación cuero",
-      "cat": "Calzado y Bolsos",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585764/productos/v08uvxlugiyzejiz9zt1.jpg",
-      "precioUSD": 5,
-      "precioCUP": 4900,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585766/productos/hixw0fzj4elrlcidnmp5.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585770/productos/vvlwj1ikkastjvjueywb.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585775/productos/cogxsaewzsort0l3eytn.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585781/productos/j3yzzbvn0z4qhvbvqtmy.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Colores"
-        ],
-        "opciones": [
-          "MARRÓN"
-        ],
-        "agotadas": [
-          "NEGRO"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796585917318
     },
     {
       "id": "p_1796323253113",
@@ -3711,7 +3673,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450851/productos/awo1p9njjlmbjuucki0t.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450864/productos/zeuyvnnyokggwendberf.jpg"
       ],
-      "max": 1,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -5573,13 +5535,13 @@
         "opciones": [
           "B",
           "C",
-          "D",
           "F",
           "G",
           "VARIADOS"
         ],
         "agotadas": [
           "A",
+          "D",
           "E"
         ]
       },
@@ -5590,9 +5552,6 @@
         "G": 3,
         "VARIADOS": 3
       },
-      "esperaOpciones": [
-        "D"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8071,9 +8030,9 @@
     "DATD",
     "8X9D",
     "ETBN",
+    "7VDV",
     "FWZY",
     "38KS",
-    "7VDV",
     "KLNL",
     "MEQW",
     "MY9U",
@@ -8280,6 +8239,12 @@
       "codigo": "EMGB",
       "name": "Bolso de hombre",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795055784/productos/ve0ugwr8oiqcg9hqatk5.jpg",
+      "cat": "Calzado y Bolsos"
+    },
+    {
+      "codigo": "LACW",
+      "name": "Bolsos de hombre imitación cuero",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585764/productos/v08uvxlugiyzejiz9zt1.jpg",
       "cat": "Calzado y Bolsos"
     },
     {
