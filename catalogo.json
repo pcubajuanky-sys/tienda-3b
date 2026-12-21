@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T20:04:42.717Z",
+  "generado": "2026-12-21T21:44:47.311Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -313,8 +313,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-16|t3",
-        "2026-12-21|t2"
+        "2026-12-16|t3"
       ]
     }
   },
@@ -587,6 +586,21 @@
         "id": "alarma-con-panel-y-sensor",
         "nombre": "alarma con panel y sensor",
         "lb": 0.45
+      },
+      {
+        "id": "bolso-bandolera",
+        "nombre": "bolso bandolera",
+        "lb": 0.7
+      },
+      {
+        "id": "mini-lavadora",
+        "nombre": "mini lavadora",
+        "lb": 2.5
+      },
+      {
+        "id": "mini-faro-frontal",
+        "nombre": "mini faro frontal",
+        "lb": 0.2
       }
     ],
     "ejemplos": [
@@ -885,29 +899,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1782340130001
-    },
-    {
-      "id": "p_1786921926228",
-      "codigo": "NRMB",
-      "name": "Abrigo de Chihuahua de rayas rosas y moradas",
-      "cat": "Mascotas",
-      "subcat": "",
-      "notes": "Abrigo de perrito pequeño, dígase Chihuahua, ratonero o alguna raza sobre esa talla\nTela gruesa y esponjosa",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786921857/productos/w7gntcvjf4co0qn3tben.jpg",
-      "precioUSD": 5,
-      "precioCUP": 4900,
-      "moneda": "usd",
-      "enOferta": true,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1786921926228,
-      "precioNormalUSD": 6,
-      "precioNormalCUP": 5880
     },
     {
       "id": "p_1790619584689",
@@ -1679,6 +1670,45 @@
       "creado": 1795056605817
     },
     {
+      "id": "p_1785179891060",
+      "codigo": "426Q",
+      "name": "Bolso Bandolera",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "Bolso Bandolera de Sarga Simple y Moderno, con Correa y Cierre de Cremallera. Nuevo y Trendy Bolso de Hombro Único, Ideal para Uso Diario y al Aire Libre",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797887938/productos/vifse9aixxxrv8yyscjk.jpg",
+      "precioUSD": 7,
+      "precioCUP": 6860,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888134/productos/k7qpqoxoo5rtdgyyryvv.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888137/productos/izy9bxoi8mwl2k6ojfds.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888145/productos/g6gxzn7htksqzs4ixytm.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888149/productos/msvusdwcz5bq1lvetggz.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "NEGRO",
+          "BLANCO"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO": 2,
+        "BLANCO": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1785179891064
+    },
+    {
       "id": "p_1790797351647",
       "codigo": "J4ZJ",
       "name": "Bolso fuerte unisex",
@@ -1698,6 +1728,47 @@
       },
       "envioGratis": true,
       "creado": 1790797351648
+    },
+    {
+      "id": "p_1797886112886",
+      "codigo": "WWTS",
+      "name": "Bolsos bandolera calidad premium",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "Bolso bandolera de estilo bohemio para mujer, bolso bandolera práctico, correa de hombro ajustable, apto para llevar de un solo hombro o de mano, diseño retro, ligero y de gran capacidad, apto para desplazamientos diarios",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797885883/productos/akstd52fjs58uw221ywd.jpg",
+      "precioUSD": 9,
+      "precioCUP": 8820,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797885892/productos/avwfbdzsb4uiorf0ivhp.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797885896/productos/q61iniehdlfzarr2efyi.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797885900/productos/klfwh1l9kaynnlrt2x9y.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797885905/productos/cwh4p94epmnath0ot8p4.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "NEGRO",
+          "MARRÓN",
+          "GRIS"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO": 4,
+        "MARRÓN": 2,
+        "GRIS": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1797886112886
     },
     {
       "id": "p_1796585917318",
@@ -2539,6 +2610,27 @@
       "precioNormalCUP": 14700
     },
     {
+      "id": "p_1788907857613",
+      "codigo": "DNHA",
+      "name": "Creatina Monohidratada Micronizada",
+      "cat": "Salud y Gym",
+      "subcat": "",
+      "notes": "Beneficios de esta creatina:\nAumenta la fuerza y potencia muscular\nMejora el rendimiento en ejercicios de alta intensidad\nFavorece el crecimiento y recuperación muscular\nApoya la función cognitiva\nFórmula micronizada + complejo de Maca y Shilajit para potenciar resultados\nContiene 300 g, lo que equivale a 60 servicios (5 g por porción).",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788907712/productos/on2wggnxyfkkyazwr6g9.jpg",
+      "precioUSD": 16,
+      "precioCUP": 15680,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1788907857613
+    },
+    {
       "id": "p_1782259192464",
       "codigo": "PLDE",
       "name": "Delineador Permanente de pincel",
@@ -2779,6 +2871,33 @@
       "envioGratis": true,
       "creado": 1785357151546,
       "regreso": 1794420997233.233
+    },
+    {
+      "id": "p_1791632060761",
+      "codigo": "Y2AH",
+      "name": "Faro frontal",
+      "cat": "Electrodomésticos",
+      "subcat": "",
+      "notes": "Luz led frontal ,para uso en la cabeza, incluye su cinta ajustable elastizada au cómoda. Útil y ligero, ideal para trabajos que requieran iluminación directa, excursiones al aire libre o cualquier tipo de iluminación sin ocupar las manos. Doble modo de luz",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791631877/productos/w7ddcadgayefzohyohwv.jpg",
+      "precioUSD": 6,
+      "precioCUP": 5880,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895077/productos/lhvsbjikdufibiekerlt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895087/productos/iekrt0frplrcut8soqin.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895092/productos/fzqrbc7s5s8b25beqrzu.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895097/productos/nthq3bjm3jou4ytmoyrl.jpg"
+      ],
+      "max": 9,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1791632060761
     },
     {
       "id": "p_1795127511541",
@@ -4584,6 +4703,44 @@
       }
     },
     {
+      "id": "p_1780452122083",
+      "codigo": "LX3Z",
+      "name": "Mini Lavadora",
+      "cat": "Electrodomésticos",
+      "subcat": "",
+      "notes": "Lavadora plegable y portátil\nCompacta, ahorra espacio y se guarda fácilmente. Perfecta para lavar ropa interior, calcetines, pañales y prendas delicadas. Ahorra agua y esfuerzo. 110V -220v\nIncluye su transformador, manguera de desagüe y cesta de secado\nCapacidad 11L",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784912344/productos/pkjeaowywyiykoigcxok.jpg",
+      "precioUSD": 35,
+      "precioCUP": 34300,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791870947/productos/bv24wn9avfesp9hd7rmw.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791870968/productos/dncpe9fphgc8v6bxtxby.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791870995/productos/wazysb6m70j6g3djrteo.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "MORADO",
+          "VERDE"
+        ]
+      },
+      "maxOpciones": {
+        "MORADO": 1,
+        "VERDE": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1780452122083
+    },
+    {
       "id": "p_1780451802473",
       "codigo": "WM7G",
       "name": "Mini Licuadora Recargable",
@@ -4828,7 +4985,7 @@
       "moneda": "usd",
       "enOferta": true,
       "destacado": false,
-      "max": 2,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4837,6 +4994,32 @@
       "creado": 1786922026243,
       "precioNormalUSD": 8,
       "precioNormalCUP": 7840
+    },
+    {
+      "id": "p_1784914843855",
+      "codigo": "E8WV",
+      "name": "Nebulizador",
+      "cat": "Salud y Gym",
+      "subcat": "",
+      "notes": "Nebulizador de sistema respiratorio portátil con aprobación de la FDA, nebulizador portátil, adecuado para uso en el hogar, la oficina y los viajes",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784914749/productos/vv9dzqsudnufwodzfrzv.jpg",
+      "precioUSD": 33,
+      "precioCUP": 32340,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791891093/productos/urbd30x3cvlolb3yjufj.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791891100/productos/stk6gfq3ieki0ulah8h8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791891105/productos/macvdfestpikb6gfgpob.jpg"
+      ],
+      "max": 3,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1784914843855
     },
     {
       "id": "p_1786708481607",
@@ -4860,6 +5043,31 @@
       "creado": 1786708481607,
       "precioNormalUSD": 30,
       "precioNormalCUP": 29400
+    },
+    {
+      "id": "p_1784919312828",
+      "codigo": "CLFT",
+      "name": "Organizador de Zapatos y accesorios",
+      "cat": "Muebles y Organizadores",
+      "subcat": "",
+      "notes": "Organizador multifuncional con perchero, zapatero y banco. Incluye ganchos para chaquetas, bolsos, sombreros y paraguas, más espacio para zapatos. Ideal para mantener la casa ordenada y ahorrar espacio.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784918880/productos/eoxba4ovbw1m6qgkxdlx.jpg",
+      "precioUSD": 20,
+      "precioCUP": 19600,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888689/productos/wpwovneswqhshtcahb3j.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1784919312828,
+      "regreso": 1794420997233.233
     },
     {
       "id": "p_1785006327470",
@@ -7864,19 +8072,25 @@
     "8X9D",
     "ETBN",
     "FWZY",
-    "Y78D",
     "38KS",
     "7VDV",
     "KLNL",
     "MEQW",
     "MY9U",
-    "ZWHX"
+    "ZWHX",
+    "29UZ"
   ],
   "agotados": [
     {
       "codigo": "5HP4",
       "name": "Abrigo de Chihuahua de rayas rosas ra",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786921728/productos/giihqmplkgyweovdisky.jpg",
+      "cat": "Mascotas"
+    },
+    {
+      "codigo": "NRMB",
+      "name": "Abrigo de Chihuahua de rayas rosas y moradas",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786921857/productos/w7gntcvjf4co0qn3tben.jpg",
       "cat": "Mascotas"
     },
     {
@@ -7916,7 +8130,7 @@
       "name": "Ajustador invisible sin tirantes",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
       "cat": "Ropa Interior",
-      "esperando": 3
+      "esperando": 4
     },
     {
       "codigo": "EJBN",
@@ -8055,12 +8269,6 @@
       "name": "Bolsas de malla de nailón con cremallera",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785180400/productos/m4mufoxnbeo8nqvjmage.jpg",
       "cat": "Muebles y Organizadores"
-    },
-    {
-      "codigo": "426Q",
-      "name": "Bolso Bandolera",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785179753/productos/lcudri88kzgrej0oelef.jpg",
-      "cat": "Calzado y Bolsos"
     },
     {
       "codigo": "EPM9",
@@ -8267,12 +8475,6 @@
       "cat": "Decoración y Fiestas"
     },
     {
-      "codigo": "DNHA",
-      "name": "Creatina Monohidratada Micronizada",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788907712/productos/on2wggnxyfkkyazwr6g9.jpg",
-      "cat": "Salud y Gym"
-    },
-    {
       "codigo": "MEBH",
       "name": "Crema sólida para callosidades",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794019013/productos/by2b3p0ciymmwue1zbmv.jpg",
@@ -8322,13 +8524,6 @@
       "name": "Exprimidor",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788839767/productos/qpnmcilryql7g6ewatrl.jpg",
       "cat": "Cocina"
-    },
-    {
-      "codigo": "Y2AH",
-      "name": "Faro frontal",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791631877/productos/w7ddcadgayefzohyohwv.jpg",
-      "cat": "Electrodomésticos",
-      "esperando": 1
     },
     {
       "codigo": "8WWY",
@@ -8629,13 +8824,6 @@
       "cat": "Calzado y Bolsos"
     },
     {
-      "codigo": "LX3Z",
-      "name": "Mini Lavadora",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784912344/productos/pkjeaowywyiykoigcxok.jpg",
-      "cat": "Electrodomésticos",
-      "esperando": 1
-    },
-    {
       "codigo": "UESM",
       "name": "Mini máquina selladora",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786970222/productos/fmeuv9pq9ifxozuqovm4.jpg",
@@ -8679,12 +8867,6 @@
       "esperando": 2
     },
     {
-      "codigo": "E8WV",
-      "name": "Nebulizador",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784914749/productos/vv9dzqsudnufwodzfrzv.jpg",
-      "cat": "Salud y Gym"
-    },
-    {
       "codigo": "24PU",
       "name": "Nebulizador portátil",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793581670/productos/v22bnnpvmsy8egwlry5d.jpg",
@@ -8707,12 +8889,6 @@
       "name": "Organizador de fregadero",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787956605/productos/p1a4znh4eauvckzv0jni.jpg",
       "cat": "Cocina"
-    },
-    {
-      "codigo": "CLFT",
-      "name": "Organizador de Zapatos y accesorios",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784918880/productos/eoxba4ovbw1m6qgkxdlx.jpg",
-      "cat": "Muebles y Organizadores"
     },
     {
       "codigo": "PYWJ",
