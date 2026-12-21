@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T16:35:21.550Z",
+  "generado": "2026-12-21T18:49:37.520Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3590,7 +3590,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450851/productos/awo1p9njjlmbjuucki0t.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450864/productos/zeuyvnnyokggwendberf.jpg"
       ],
-      "max": 3,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -5376,11 +5376,13 @@
       "maxOpciones": {
         "B": 3,
         "C": 3,
-        "D": 1,
         "F": 1,
         "G": 3,
         "VARIADOS": 3
       },
+      "esperaOpciones": [
+        "D"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5510,8 +5512,8 @@
       },
       "maxOpciones": {
         "ROJO": 3,
-        "ROSA": 7,
-        "MORADO": 4,
+        "ROSA": 6,
+        "MORADO": 3,
         "AZUL": 4,
         "VERDE": 7,
         "BLANCO": 7,
