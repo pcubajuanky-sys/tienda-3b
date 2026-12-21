@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-20T21:42:23.178Z",
+  "generado": "2026-12-21T03:03:42.978Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -958,7 +958,7 @@
         ]
       },
       "maxOpciones": {
-        "TIPO-C": 2,
+        "TIPO-C": 1,
         "MICRO USB": 3
       },
       "envio": {
@@ -2826,7 +2826,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 3
+        "TRANSPARENTE": 2
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -7858,13 +7858,13 @@
     "DATD",
     "8X9D",
     "ETBN",
-    "MY9U",
     "FWZY",
     "Y78D",
     "38KS",
     "7VDV",
     "KLNL",
     "MEQW",
+    "MY9U",
     "ZWHX"
   ],
   "agotados": [
