@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T17:10:39.700Z",
+  "generado": "2026-12-22T17:44:50.712Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -610,6 +610,11 @@
         "id": "lija-de-pies-metalica",
         "nombre": "lija de pies metálica",
         "lb": 0.1
+      },
+      {
+        "id": "liquido-reparador-de-gomas",
+        "nombre": "líquido reparador de gomas",
+        "lb": 0.75
       }
     ],
     "ejemplos": [
@@ -4284,6 +4289,33 @@
       "creado": 1782339511897
     },
     {
+      "id": "p_1797960526979",
+      "codigo": "4NF9",
+      "name": "Líquido multifuncional para reparación de gomas",
+      "cat": "Motos y Bicicletas",
+      "subcat": "",
+      "notes": "Sellador e inflador de neumáticos en aerosol. Ayuda a reparar pinchazos pequeños y recuperar la presión sin desmontar la rueda ni utilizar bomba de aire.\n\n✅ Fácil y rápido de usar.\n✅ No necesitas desmontar el neumático.\n✅ Ideal para autos, motos, bicicletas y vehículos eléctricos.\n✅ Compacto y práctico para llevar siempre en tu vehículo.\n\n¡Tu solución de emergencia para seguir en camino!",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797960376/productos/bgztxhtpoggvjouebn3l.jpg",
+      "precioUSD": 12,
+      "precioCUP": 11760,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797960378/productos/eqf9zp8m4s2hzsfyzkgo.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797960394/productos/i1fceuyx33i2vz5yykoi.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797960399/productos/oektuih868ls4a6l81ud.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797960403/productos/krnpycd8ce5ebn2ogegt.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1797960526979
+    },
+    {
       "id": "p_1788314603975",
       "codigo": "H458",
       "name": "Llave de paso 3/4",
@@ -7607,9 +7639,7 @@
           "AZUL"
         ]
       },
-      "maxOpciones": {
-        "ROSA": 1
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8724,7 +8754,7 @@
       "name": "Lámpara de uñas recargable profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794365135/productos/bnix6r2qv6y4bzgsambj.jpg",
       "cat": "Belleza y Cuidado",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "JSRK",
