@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T22:46:54.559Z",
+  "generado": "2026-12-22T23:06:54.589Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -317,8 +317,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-16|t3",
-        "2026-12-22|t2"
+        "2026-12-16|t3"
       ]
     }
   },
@@ -970,16 +969,15 @@
           "Diseño"
         ],
         "opciones": [
-          "TIPO-C",
           "MICRO USB"
+        ],
+        "agotadas": [
+          "TIPO-C"
         ]
       },
       "maxOpciones": {
         "MICRO USB": 3
       },
-      "esperaOpciones": [
-        "TIPO-C"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -1203,28 +1201,6 @@
       "creado": 1781552195237,
       "precioNormalUSD": 0.7,
       "precioNormalCUP": 686
-    },
-    {
-      "id": "p_1787957504529",
-      "codigo": "39TD",
-      "name": "Audífonos Inalámbricos A6S",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Auriculares Inalámbricos A6S, Audífonos Inalámbricos, Auriculares Internos, Control de Botones, Soporte para Reducción de Ruido en Llamadas, Luz Indicadora de Energía, Calidad de Sonido de Alta Definición, Puerto de Carga Tipo-C [Cable de Carga USB No Incluido]",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791226956/productos/kedky7empch1tl5jw8m9.jpg",
-      "precioUSD": 4.5,
-      "precioCUP": 4410,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1787957504529,
-      "regreso": 1795734776710.1235
     },
     {
       "id": "p_1790782043818",
@@ -6222,16 +6198,15 @@
           "Colores"
         ],
         "opciones": [
-          "VERDE",
+          "VERDE"
+        ],
+        "agotadas": [
           "ROSA"
         ]
       },
       "maxOpciones": {
         "VERDE": 2
       },
-      "esperaOpciones": [
-        "ROSA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7499,43 +7474,6 @@
       "creado": 1790975712068
     },
     {
-      "id": "p_1788546447070",
-      "codigo": "G2DK",
-      "name": "Tablet para niños",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Solo en Rosado con temática de astronauta. Incluye su cable de carga, un juego de audífonos de cable y un protector con sistema de apollo para mesa y para mejor sostén manual\nCaracterísticas:\nAndroid 14\n7 pulgadas\nWifi 5G\nBatería de gran Capacidad 4500mAh\nDoble camara\n4GB de ram\n128GB de almacenamiento\nPantalla IPS HD de 1280*800 de resolución",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793414574/productos/x1hgiw777ftvj4pqv9lw.jpg",
-      "precioUSD": 58,
-      "precioCUP": 56840,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792339401/productos/snew9r5evw9j2ify38s8.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792339412/productos/wc12g84wqbwyzhrezqnt.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792339437/productos/l96ouuk8bbvlayyrr9d4.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "ROSA"
-        ],
-        "agotadas": [
-          "AZUL"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1788546447071
-    },
-    {
       "id": "p_1785533206456",
       "codigo": "M82M",
       "name": "Tacones 🤍",
@@ -7683,30 +7621,6 @@
       },
       "envioGratis": true,
       "creado": 1794059153922
-    },
-    {
-      "id": "p_1788138688106",
-      "codigo": "CMSD",
-      "name": "Toallitas de patito",
-      "cat": "Hogar y Limpieza",
-      "subcat": "",
-      "notes": "Toallitas ultra suaves\nEn más de una",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788138399/productos/kqmjxder2nlypy2kbxcs.jpg",
-      "precioUSD": 1,
-      "precioCUP": 980,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1788138688106,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
     },
     {
       "id": "p_1780346613571",
@@ -8186,6 +8100,12 @@
       "codigo": "FPUF",
       "name": "Audífonos de Bluetooth tipo Casco 1",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784919017/productos/ymppx6ylkp13y8c2vhx6.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
+      "codigo": "39TD",
+      "name": "Audífonos Inalámbricos A6S",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791226956/productos/kedky7empch1tl5jw8m9.jpg",
       "cat": "Celulares y Audio"
     },
     {
@@ -9395,6 +9315,13 @@
       "cat": "Celulares y Audio"
     },
     {
+      "codigo": "G2DK",
+      "name": "Tablet para niños",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793414574/productos/x1hgiw777ftvj4pqv9lw.jpg",
+      "cat": "Celulares y Audio",
+      "esperando": 1
+    },
+    {
       "codigo": "DAMG",
       "name": "Tacitas 12 piezas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789411058/productos/xhdokldz5nbz707deyqs.jpg",
@@ -9411,6 +9338,12 @@
       "codigo": "DW5D",
       "name": "Toallitas de florecitas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788235088/productos/xymxcbmbcbvvwt3phemd.jpg",
+      "cat": "Hogar y Limpieza"
+    },
+    {
+      "codigo": "CMSD",
+      "name": "Toallitas de patito",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788138399/productos/kqmjxder2nlypy2kbxcs.jpg",
       "cat": "Hogar y Limpieza"
     },
     {
@@ -9488,15 +9421,6 @@
         "t": "Muy prácticas y cómodas ...muchas gracias x sus servicios ✨✨🤗",
         "f": "2026-12-03",
         "v": false
-      }
-    ],
-    "CMSD": [
-      {
-        "nombre": "Milena",
-        "e": 5,
-        "t": "",
-        "f": "2026-12-18",
-        "v": true
       }
     ]
   },
