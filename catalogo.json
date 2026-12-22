@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T09:29:03.442Z",
+  "generado": "2026-12-22T14:09:50.252Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1756,7 +1756,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 4,
+        "NEGRO": 3,
         "MARRÓN": 2,
         "GRIS": 2
       },
@@ -4062,7 +4062,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139066/productos/qo0vfbjdlw1gfimhxsti.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139074/productos/vtijtogl0abuxkx2wtbk.jpg"
       ],
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4083,7 +4083,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8093,7 +8093,8 @@
       "codigo": "8XH7",
       "name": "Adornos de pelo con diseño de pañuelo",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786714256/productos/s8blnhjs77ekcqi5d7hb.jpg",
-      "cat": "Cabello"
+      "cat": "Cabello",
+      "esperando": 1
     },
     {
       "codigo": "U6H2",
