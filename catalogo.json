@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T23:24:45.529Z",
+  "generado": "2026-12-22T00:54:45.684Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1697,10 +1697,7 @@
           "BLANCO"
         ]
       },
-      "maxOpciones": {
-        "NEGRO": 2,
-        "BLANCO": 1
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8642,7 +8639,7 @@
       "name": "Kit de barbería Profesional de 4 piezas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513270/productos/dqt2ro89bmo9axcesobf.jpg",
       "cat": "Barbería",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "CGUT",
