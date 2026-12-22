@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T16:34:50.551Z",
+  "generado": "2026-12-22T17:10:39.700Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -151,6 +151,10 @@
     {
       "code": "DEP01",
       "nombre": "Dependiente de la tienda"
+    },
+    {
+      "code": "Q7T7W",
+      "nombre": "Sinaí Hernández"
     }
   ],
   "categorias": [
@@ -601,6 +605,11 @@
         "id": "mini-faro-frontal",
         "nombre": "mini faro frontal",
         "lb": 0.2
+      },
+      {
+        "id": "lija-de-pies-metalica",
+        "nombre": "lija de pies metálica",
+        "lb": 0.1
       }
     ],
     "ejemplos": [
