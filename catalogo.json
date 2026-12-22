@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T16:14:50.444Z",
+  "generado": "2026-12-22T16:34:50.551Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1217,7 +1217,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2225,44 +2225,6 @@
       "envioGratis": true,
       "creado": 1792276934627,
       "regreso": 1795734776710.1235
-    },
-    {
-      "id": "p_1796586156339",
-      "codigo": "HG4K",
-      "name": "Cintos extrafinos",
-      "cat": "Gafas y Accesorios",
-      "subcat": "",
-      "notes": "Medidas exactas en las imágenes 👀",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585999/productos/pguptulfdc9xeyprns0s.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586001/productos/vzerjpyntk9v1cy9dkco.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586004/productos/qoq2ypwkgmuri2zsxsaw.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586008/productos/xjubdn3seevhctgwkmmr.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "BEIGE"
-        ],
-        "agotadas": [
-          "NEGRO",
-          "MARRÓN",
-          "BLANCO"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1796586156339
     },
     {
       "id": "p_1787947439148",
@@ -7637,7 +7599,7 @@
         ]
       },
       "maxOpciones": {
-        "ROSA": 2
+        "ROSA": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -8104,13 +8066,13 @@
     "8X9D",
     "ETBN",
     "7VDV",
-    "FWZY",
     "38KS",
     "KLNL",
     "MEQW",
     "MY9U",
     "ZWHX",
-    "29UZ"
+    "29UZ",
+    "A9ZJ"
   ],
   "agotados": [
     {
@@ -8393,6 +8355,12 @@
       "codigo": "PWSW",
       "name": "Cintos 2",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1786998742/productos/q6yotu9lsmrhn7hfinsl.jpg",
+      "cat": "Gafas y Accesorios"
+    },
+    {
+      "codigo": "HG4K",
+      "name": "Cintos extrafinos",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585999/productos/pguptulfdc9xeyprns0s.jpg",
       "cat": "Gafas y Accesorios"
     },
     {
