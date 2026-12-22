@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T14:24:50.453Z",
+  "generado": "2026-12-22T15:29:50.527Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1288,12 +1288,14 @@
         "MANGO": 2,
         "LIMÓN": 7,
         "COCO": 8,
-        "VAINILLA": 1,
         "ALOE": 4,
         "ROSA": 3,
         "CAFÉ": 6,
         "MENTA": 2
       },
+      "esperaOpciones": [
+        "VAINILLA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2186,9 +2188,11 @@
       },
       "maxOpciones": {
         "BLANCO": 1,
-        "ROSA": 1,
         "BLANCO CON LUNARES": 1
       },
+      "esperaOpciones": [
+        "ROSA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2253,9 +2257,7 @@
           "BLANCO"
         ]
       },
-      "maxOpciones": {
-        "BEIGE": 1
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2908,7 +2910,7 @@
         ]
       },
       "maxOpciones": {
-        "TRANSPARENTE": 2
+        "TRANSPARENTE": 1
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3166,7 +3168,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251502/productos/b9wtluvp67g1t188zrpv.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251506/productos/jtxk11kifyba0pjd4f21.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3673,7 +3675,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450851/productos/awo1p9njjlmbjuucki0t.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450864/productos/zeuyvnnyokggwendberf.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3699,7 +3701,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062131/productos/aeuybg7kiuvpnmlvvydk.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062137/productos/pesyxwpp8ytkaxaflynp.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3971,7 +3973,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 6,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4002,7 +4004,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454942/productos/sszwhvoh7r0vs4ohwmos.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454953/productos/qfddzcmakkuu5wkc30se.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4086,7 +4088,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5442,7 +5444,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851582/productos/vb9y8z8yhywruvfumot5.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851587/productos/aj3xuwokwlwso1jsd0cq.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5574,7 +5576,7 @@
       },
       "maxOpciones": {
         "B": 3,
-        "C": 3,
+        "C": 2,
         "F": 1,
         "G": 3,
         "VARIADOS": 3
@@ -5614,7 +5616,7 @@
         ]
       },
       "maxOpciones": {
-        "VARIADOS🌈": 7,
+        "VARIADOS🌈": 6,
         "NEGRAS🖤": 2
       },
       "envio": {
@@ -5915,7 +5917,7 @@
         ]
       },
       "maxOpciones": {
-        "CHOCOLATE": 2,
+        "CHOCOLATE": 1,
         "CHOCOLATE CLARO": 1,
         "BEIGE": 2
       },
@@ -5995,10 +5997,12 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 1,
         "MORADO": 3,
         "ROSADO": 3
       },
+      "esperaOpciones": [
+        "NEGRO"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6059,7 +6063,7 @@
         ]
       },
       "maxOpciones": {
-        "A": 5,
+        "A": 4,
         "B": 5,
         "C": 5,
         "D": 5,
@@ -6299,7 +6303,7 @@
         ]
       },
       "maxOpciones": {
-        "A": 2,
+        "A": 1,
         "B": 5,
         "C": 4,
         "D": 5,
@@ -6356,7 +6360,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 4,
+      "max": 3,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7487,6 +7491,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794455015/productos/orzhkq0d40ew84wts20d.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794455030/productos/v09mbuoaxsnwrmtn0zoq.jpg"
       ],
+      "max": 9,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8060,11 +8065,11 @@
     "7VDV",
     "FWZY",
     "38KS",
-    "3EA5",
     "KLNL",
     "MEQW",
     "MY9U",
-    "ZWHX"
+    "ZWHX",
+    "29UZ"
   ],
   "agotados": [
     {
