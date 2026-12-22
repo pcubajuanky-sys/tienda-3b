@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T18:06:46.555Z",
+  "generado": "2026-12-22T18:16:46.746Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1293,13 +1293,13 @@
           "MANGO",
           "LIMÓN",
           "COCO",
-          "VAINILLA",
           "ALOE",
           "ROSA",
           "CAFÉ",
           "MENTA"
         ],
         "agotadas": [
+          "VAINILLA",
           "CEREZA"
         ]
       },
@@ -1313,9 +1313,6 @@
         "CAFÉ": 6,
         "MENTA": 2
       },
-      "esperaOpciones": [
-        "VAINILLA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2199,10 +2196,10 @@
         ],
         "opciones": [
           "BLANCO",
-          "ROSA",
           "BLANCO CON LUNARES"
         ],
         "agotadas": [
+          "ROSA",
           "NEGRO CON LUNARES"
         ]
       },
@@ -2210,9 +2207,6 @@
         "BLANCO": 1,
         "BLANCO CON LUNARES": 1
       },
-      "esperaOpciones": [
-        "ROSA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -3135,32 +3129,6 @@
       "creado": 1785357535523
     },
     {
-      "id": "p_1794251657792",
-      "codigo": "CLQM",
-      "name": "GORGIQUE – Crema Facial de Día y Noche con Colágeno y Retinol",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "✨ ¡Cuida tu piel de día y de noche con una sola crema! ✨\n\nDescubre la crema facial GORGIQUE con colágeno y retinol, una fórmula hidratante enriquecida con ácido hialurónico, vitamina E y péptidos, diseñada para complementar tu rutina diaria de cuidado facial.\n\nBeneficios:\n\n💧 Ayuda a mantener la piel hidratada y suave.\n\n✨ Contribuye a mejorar la apariencia y textura de la piel.\n\n🌸 Ayuda a mantener la piel con una apariencia más fresca y luminosa.\n\n💎 Enriquecida con colágeno, retinol, ácido hialurónico y vitamina E.\n\n🧴 Textura ligera, de rápida absorción y sin sensación grasosa.\n\n❤️ Ideal para incorporar tanto en tu rutina de día como de noche.\n\nContenido: 50 ml.\n\nDale a tu rostro el cuidado que merece y disfruta de una piel suave, hidratada y radiante todos los días.\n\n¡Consiente tu piel y haz del cuidado facial parte de tu rutina!",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251495/productos/npw7pmnhkdf0vnwxz8di.jpg",
-      "precioUSD": 10,
-      "precioCUP": 9800,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251498/productos/gqcunoe073bcz8x9ws4x.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251502/productos/b9wtluvp67g1t188zrpv.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251506/productos/jtxk11kifyba0pjd4f21.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1794251657792
-    },
-    {
       "id": "p_1796580066368",
       "codigo": "ZZRF",
       "name": "Gorritos Navideños",
@@ -3668,32 +3636,6 @@
       "creado": 1794450995208
     },
     {
-      "id": "p_1795062326838",
-      "codigo": "LMQ8",
-      "name": "Kit de 16 piezas de brochas y esponjas de maquillaje",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062116/productos/ilahwtpikqjzcxpdgk4p.jpg",
-      "precioUSD": 8,
-      "precioCUP": 7840,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062124/productos/anvcvfnjsekc1v435bx9.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062131/productos/aeuybg7kiuvpnmlvvydk.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062137/productos/pesyxwpp8ytkaxaflynp.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1795062326838
-    },
-    {
       "id": "p_1791140326794",
       "codigo": "KK34",
       "name": "Kit de 30 Globos",
@@ -3967,36 +3909,6 @@
       "regreso": 1794420997233.233
     },
     {
-      "id": "p_1794451729488",
-      "codigo": "9LHT",
-      "name": "Kit de SkinCare de gran capacidad",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "Control de grasa y tono uniforme\nSérums SEYHZE\nTres fórmulas potentes para una piel equilibrada, luminosa y sin exceso de grasa:\nRetinol 0.1%: Suave e hidratante. Reduce manchas,decoloraciones y líneas de expresión\nNiacinamida 5%: Ilumina, minimiza poros, unifica el tono y controla el brillo.\nÁcido Salicílico 0.2%: Ayuda a reducir manchas y controlar la grasa y los puntos negros.\nIdeal para todo tipo de piel. 60 ml con gotero de precisión.\n¡Piel más uniforme, limpia y radiante todos los días!",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454925/productos/sgwaydjhmlttfcfqkdny.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "colecciones": [
-        "regalar"
-      ],
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454931/productos/breib0loyneyjr1hqaty.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454936/productos/beyr8toolgiejnbiokf8.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454942/productos/sszwhvoh7r0vs4ohwmos.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454953/productos/qfddzcmakkuu5wkc30se.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1794451729488
-    },
-    {
       "id": "p_1792621415401",
       "codigo": "4XWR",
       "name": "Kit de uñas de 5 piezas",
@@ -4058,26 +3970,6 @@
       },
       "envioGratis": true,
       "creado": 1793139148847
-    },
-    {
-      "id": "p_1782259309845",
-      "codigo": "3EA5",
-      "name": "Lápiz de ojos",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "Lápiz Delineador Negro Impermeable y Resistente al Sudor - Duradero, No Mancha para un Maquillaje de Ojos Audaz, Fórmula Suave",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259227/productos/wzdbps1jg3clzkhat6tj.jpg",
-      "precioUSD": 0.5,
-      "precioCUP": 490,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1782259309845
     },
     {
       "id": "p_1790714894835",
@@ -5438,31 +5330,6 @@
       "creado": 1788533425716
     },
     {
-      "id": "p_1788150972260",
-      "codigo": "5W6S",
-      "name": "Paquete de 5 pellizquitos de metal",
-      "cat": "Cabello",
-      "subcat": "",
-      "notes": "Paquete de 5 pellisquitos de metal de colores variados 🌈. Alta calidad y belleza",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788150845/productos/gvk0moampbqyylvdi65d.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851573/productos/anqt1y7i3gfergakwxgx.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851582/productos/vb9y8z8yhywruvfumot5.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851587/productos/aj3xuwokwlwso1jsd0cq.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1788150972260
-    },
-    {
       "id": "p_1791650740474",
       "codigo": "X357",
       "name": "Paquete de 5 pulseras",
@@ -6002,18 +5869,17 @@
           "Color"
         ],
         "opciones": [
-          "NEGRO",
           "MORADO",
           "ROSADO"
+        ],
+        "agotadas": [
+          "NEGRO"
         ]
       },
       "maxOpciones": {
         "MORADO": 3,
         "ROSADO": 3
       },
-      "esperaOpciones": [
-        "NEGRO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8703,6 +8569,12 @@
       "esperando": 1
     },
     {
+      "codigo": "CLQM",
+      "name": "GORGIQUE – Crema Facial de Día y Noche con Colágeno y Retinol",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794251495/productos/npw7pmnhkdf0vnwxz8di.jpg",
+      "cat": "Belleza y Cuidado"
+    },
+    {
       "codigo": "RJAP",
       "name": "Guaflera",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1784912469/productos/nmguwc9rnndrdkrtbzun.jpg",
@@ -8740,6 +8612,12 @@
       "cat": "Cocina"
     },
     {
+      "codigo": "LMQ8",
+      "name": "Kit de 16 piezas de brochas y esponjas de maquillaje",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062116/productos/ilahwtpikqjzcxpdgk4p.jpg",
+      "cat": "Belleza y Cuidado"
+    },
+    {
       "codigo": "7VS9",
       "name": "Kit de 4 Pellizcos de pelo de flores",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793410428/productos/mysuydafgv52ektmscvc.jpg",
@@ -8756,6 +8634,12 @@
       "name": "Kit de Máquinas de Pelar y Afeitar",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791138172/productos/q6cquakboa0pgukho4am.jpg",
       "cat": "Barbería"
+    },
+    {
+      "codigo": "9LHT",
+      "name": "Kit de SkinCare de gran capacidad",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794454925/productos/sgwaydjhmlttfcfqkdny.jpg",
+      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "8YTJ",
@@ -8782,6 +8666,12 @@
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794365135/productos/bnix6r2qv6y4bzgsambj.jpg",
       "cat": "Belleza y Cuidado",
       "esperando": 2
+    },
+    {
+      "codigo": "3EA5",
+      "name": "Lápiz de ojos",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782259227/productos/wzdbps1jg3clzkhat6tj.jpg",
+      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "JSRK",
@@ -8837,7 +8727,8 @@
       "codigo": "4KZR",
       "name": "Máquina de Pelar Profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896104/productos/pxnnsadz8grhw3sdhrkq.jpg",
-      "cat": "Barbería"
+      "cat": "Barbería",
+      "esperando": 1
     },
     {
       "codigo": "4NDS",
@@ -9039,6 +8930,12 @@
       "codigo": "UBNJ",
       "name": "Paquete de 5 mariposas Brillantes Blancas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788131774/productos/uzzzxzk5rbvv2wztosn8.jpg",
+      "cat": "Cabello"
+    },
+    {
+      "codigo": "5W6S",
+      "name": "Paquete de 5 pellizquitos de metal",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788150845/productos/gvk0moampbqyylvdi65d.jpg",
       "cat": "Cabello"
     },
     {
