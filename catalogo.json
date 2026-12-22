@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T00:54:45.684Z",
+  "generado": "2026-12-22T09:29:03.442Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3902,6 +3902,33 @@
       "creado": 1792342171217
     },
     {
+      "id": "p_1794513377026",
+      "codigo": "6G97",
+      "name": "Kit de barbería Profesional de 4 piezas",
+      "cat": "Barbería",
+      "subcat": "",
+      "notes": "El set completo de cuidado personal en elegante diseño negro y dorado. Todo lo que necesitas para un look impecable en casa.\nQué incluye:\n1. Cortapelos eléctrico\nPotente, con pantalla digital de batería. Ideal para cortes de cabello y barba.\n2. Recortador de precisión\nPerfecto para contornos, patillas y detalles definidos.\n3. Recortador de nariz y orejas\nCompacto, con luces LED. Elimina el vello de forma rápida y segura.\n4. Afeitadora de láminas\nAfeitado suave y cercano, con pantalla digital.\nIncluye: peines guía, cepillo de limpieza y cables de carga USB.\nTodo inalámbrico, fácil de usar y listo para llevar.\n¡Lleva tu estilo al siguiente nivel con Wtispot!",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513270/productos/dqt2ro89bmo9axcesobf.jpg",
+      "precioUSD": 35,
+      "precioCUP": 34300,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513264/productos/rn5zhmr1zho139dm8qrp.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513278/productos/azigiffyqf3331ajjbnm.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513284/productos/svpxo4m2qjfjditlbeqa.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513293/productos/xan1ckofcenkwffy1bsn.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1794513377026
+    },
+    {
       "id": "p_1793418630130",
       "codigo": "A9BG",
       "name": "Kit de coladores de acero inoxidable",
@@ -7045,10 +7072,10 @@
       "subcat": "",
       "notes": "Ratón Inalámbrico Silencioso – Ratón Inalámbrico para Computadora, Ratón para Laptop, Ratón USB, Ratón para Chromebook, Ratón Inalámbrico, Ratón Inalámbrico, Ratón para PC, Ratones para Computadora, Ratón Silencioso",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788528508/productos/te3bwxztbrhsvbm7kjgt.jpg",
-      "precioUSD": 15,
-      "precioCUP": 14700,
+      "precioUSD": 14.25,
+      "precioCUP": 13965,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895246/productos/qmekoufeciroszddpozn.jpg",
@@ -7061,7 +7088,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1788528610951
+      "creado": 1788528610951,
+      "precioNormalUSD": 15,
+      "precioNormalCUP": 14700
     },
     {
       "id": "p_1796328691760",
@@ -7749,19 +7778,17 @@
       "subcat": "",
       "notes": "Tomacorrientes de 20A Maxima Calidad Ideal para súper consumo,no se derriten",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791079338/productos/cfkfobz84waxqznqhbq2.jpg",
-      "precioUSD": 2.85,
-      "precioCUP": 2793,
+      "precioUSD": 3,
+      "precioCUP": 2940,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1780346613571,
-      "precioNormalUSD": 3,
-      "precioNormalCUP": 2940
+      "creado": 1780346613571
     },
     {
       "id": "p_1790954066390",
@@ -8635,13 +8662,6 @@
       "cat": "Cabello"
     },
     {
-      "codigo": "6G97",
-      "name": "Kit de barbería Profesional de 4 piezas",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513270/productos/dqt2ro89bmo9axcesobf.jpg",
-      "cat": "Barbería",
-      "esperando": 2
-    },
-    {
       "codigo": "CGUT",
       "name": "Kit de Máquinas de pelar Profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788538964/productos/l9ohqlvdz5oaimz5laiu.jpg",
@@ -9464,8 +9484,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "YRGG",
-    "hasta": 1797912000000
+    "codigo": "L53P",
+    "hasta": 1797998400000
   },
   "cupones": {
     "visibles": [],
