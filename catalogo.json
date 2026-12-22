@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T20:26:47.907Z",
+  "generado": "2026-12-22T21:11:47.798Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1868,7 +1868,7 @@
       "cat": "Relojes y Prendas",
       "subcat": "",
       "notes": "Variedad de diseños. Escribir al pv para ver los disponibles en ese momento",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062766/productos/slste2qy5dduzilzt8ea.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797972855/productos/ifg31g1w3pefn9chtitk.jpg",
       "precioUSD": 1.3,
       "precioCUP": 1274,
       "moneda": "usd",
@@ -1880,7 +1880,8 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969887/productos/lo9hdxxp9cqcizqgarfi.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969905/productos/hu06pxvmvbwb6iszpr4n.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969912/productos/ee8ewtkldm3r21khyvvw.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969912/productos/ee8ewtkldm3r21khyvvw.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797972852/productos/qzywsml0gpmv75bt7prh.jpg"
       ],
       "variantes": {
         "ejes": [
@@ -4182,7 +4183,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 4,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7726,13 +7727,18 @@
       "name": "Trípode manual con mando a distancia",
       "cat": "Celulares y Audio",
       "subcat": "",
-      "notes": "Máxima calidad y utilidad. Alcanza un alto de más de 1 metro",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788542693/productos/umskj5gg4isekmlakjfg.jpg",
+      "notes": "Máxima calidad y utilidad. Alcanza un alto de 1 metro. Mando a distancia",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973093/productos/kb27ihy8suvhkomxwexd.jpg",
       "precioUSD": 7,
       "precioCUP": 6860,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973097/productos/izk6adhnmnh8fbj5pheb.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973103/productos/d9ryf6zmjnaoaf0ujuz4.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973106/productos/rnrhkfcun7tt5pm6l9cy.jpg"
+      ],
       "max": 6,
       "envio": {
         "corto": "🛵 Mensajería gratis",
