@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T18:21:46.749Z",
+  "generado": "2026-12-22T18:36:46.915Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6758,10 +6758,12 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO CON ROJO / M": 1,
         "NEGRO CON VERDE / M": 4,
         "NEGRO CON VERDE / L": 2
       },
+      "esperaOpciones": [
+        "NEGRO CON ROJO / M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8215,13 +8217,15 @@
       "codigo": "LACW",
       "name": "Bolsos de hombre imitación cuero",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585764/productos/v08uvxlugiyzejiz9zt1.jpg",
-      "cat": "Calzado y Bolsos"
+      "cat": "Calzado y Bolsos",
+      "esperando": 1
     },
     {
       "codigo": "JHP6",
       "name": "Bolsos de pecho",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785182616/productos/mkiut7qu8g9eckwr9evg.jpg",
-      "cat": "Calzado y Bolsos"
+      "cat": "Calzado y Bolsos",
+      "esperando": 1
     },
     {
       "codigo": "AEAV",
