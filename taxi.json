@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T19:24:44.605Z",
+  "generado": "2026-12-22T17:10:58.380Z",
   "vigenciaHoras": 48,
   "activo": true,
   "electripowerActivo": false,
@@ -245,77 +245,93 @@
     {
       "code": "M3N2Q",
       "nombre": "Stephany Díaz Ramírez"
+    },
+    {
+      "code": "R3W4C",
+      "nombre": "Eimy"
+    },
+    {
+      "code": "VKB6W",
+      "nombre": "Heidy"
+    },
+    {
+      "code": "DEP01",
+      "nombre": "Dependiente de la tienda"
+    },
+    {
+      "code": "Q7T7W",
+      "nombre": "Sinaí Hernández"
     }
   ],
   "comisionPorKmCUP": 20,
   "agenda": [
     {
-      "fecha": "2026-12-08",
+      "fecha": "2026-12-22",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-09",
+      "fecha": "2026-12-23",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-24",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-11",
+      "fecha": "2026-12-25",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-26",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-27",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-28",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-29",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-30",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-31",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2027-01-01",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-19",
+      "fecha": "2027-01-02",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-20",
+      "fecha": "2027-01-03",
       "manana": false,
       "tarde": false
     },
     {
-      "fecha": "2026-12-21",
+      "fecha": "2027-01-04",
       "manana": false,
       "tarde": false
     }
