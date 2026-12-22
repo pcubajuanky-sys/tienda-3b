@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T18:36:46.915Z",
+  "generado": "2026-12-22T20:26:47.907Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1878,7 +1878,9 @@
         "regalar"
       ],
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062793/productos/mw3ginqxcyvsiokvys2d.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969887/productos/lo9hdxxp9cqcizqgarfi.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969905/productos/hu06pxvmvbwb6iszpr4n.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969912/productos/ee8ewtkldm3r21khyvvw.jpg"
       ],
       "variantes": {
         "ejes": [
@@ -2355,9 +2357,11 @@
       },
       "maxOpciones": {
         "ROSA": 2,
-        "NEGRO": 3,
-        "NEGRO CON ROSA": 1
+        "NEGRO": 3
       },
+      "esperaOpciones": [
+        "NEGRO CON ROSA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
