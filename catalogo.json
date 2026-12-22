@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T17:44:50.712Z",
+  "generado": "2026-12-22T18:01:46.424Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -317,7 +317,8 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-16|t3"
+        "2026-12-16|t3",
+        "2026-12-22|t2"
       ]
     }
   },
@@ -615,6 +616,11 @@
         "id": "liquido-reparador-de-gomas",
         "nombre": "líquido reparador de gomas",
         "lb": 0.75
+      },
+      {
+        "id": "tripode-pequeno",
+        "nombre": "trípode pequeño",
+        "lb": 0.8
       }
     ],
     "ejemplos": [
@@ -2462,7 +2468,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796338367/productos/kpc8m6tlxnq4hj91bixb.jpg"
       ],
-      "max": 5,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7841,6 +7847,27 @@
       "creado": 1780346613571
     },
     {
+      "id": "p_1788541433924",
+      "codigo": "D95V",
+      "name": "Trípode manual con mando a distancia",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Máxima calidad y utilidad. Alcanza un alto de más de 1 metro",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788542693/productos/umskj5gg4isekmlakjfg.jpg",
+      "precioUSD": 7,
+      "precioCUP": 6860,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 6,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1788541433924
+    },
+    {
       "id": "p_1790954066390",
       "codigo": "82HF",
       "name": "Velocímetro",
@@ -9450,13 +9477,6 @@
       "name": "Top Rosa 🩷",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789239275/productos/pmfqwel3flhdlmn2gpgy.jpg",
       "cat": "Ropa Interior"
-    },
-    {
-      "codigo": "D95V",
-      "name": "Trípode manual con mando a distancia",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788542693/productos/umskj5gg4isekmlakjfg.jpg",
-      "cat": "Celulares y Audio",
-      "esperando": 1
     },
     {
       "codigo": "2RXL",
