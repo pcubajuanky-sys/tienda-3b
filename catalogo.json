@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T21:11:47.798Z",
+  "generado": "2026-12-22T21:26:47.975Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -621,6 +621,11 @@
         "id": "tripode-pequeno",
         "nombre": "trípode pequeño",
         "lb": 0.8
+      },
+      {
+        "id": "tripode-profesional",
+        "nombre": "trípode profesional",
+        "lb": 0.6
       }
     ],
     "ejemplos": [
@@ -7737,7 +7742,8 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973097/productos/izk6adhnmnh8fbj5pheb.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973103/productos/d9ryf6zmjnaoaf0ujuz4.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973106/productos/rnrhkfcun7tt5pm6l9cy.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973106/productos/rnrhkfcun7tt5pm6l9cy.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797974129/productos/wp0i06dnvs1w7zvbpa2o.jpg"
       ],
       "max": 6,
       "envio": {
@@ -7746,6 +7752,32 @@
       },
       "envioGratis": true,
       "creado": 1788541433924
+    },
+    {
+      "id": "p_1797974178554",
+      "codigo": "FYJC",
+      "name": "Trípode profesional alto alcance",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Palo selfie extensible para teléfono de 66.9 pulgadas, trípode de suelo profesional diseñado para transmisiones en vivo, trípode para smartphone con control remoto sin varillas, giratorio 360°, soporte de suelo para palo selfie de mano sin varillas, antivibración estable, ideal para vlogging y",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797974052/productos/knworhwg6hbsds2qi68n.jpg",
+      "precioUSD": 10,
+      "precioCUP": 9800,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797974062/productos/u53wz1g7gippumni6gev.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797974066/productos/xxanrhzvf9lz2nzvjbdj.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797974069/productos/w3jjeiitch6lwq3k0z0z.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1797974178554
     },
     {
       "id": "p_1790954066390",
@@ -7918,7 +7950,7 @@
       },
       "maxOpciones": {
         "S / MORADO": 1,
-        "M / VERDE": 2
+        "M / VERDE": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
