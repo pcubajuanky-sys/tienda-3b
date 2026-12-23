@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T02:16:55.029Z",
+  "generado": "2026-12-23T02:26:54.979Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1201,33 +1201,6 @@
       "creado": 1781552195237,
       "precioNormalUSD": 0.7,
       "precioNormalCUP": 686
-    },
-    {
-      "id": "p_1790782043818",
-      "codigo": "FWZY",
-      "name": "Audífonos Inalámbricos E6S TWS",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Auriculares Inalámbricos E7S TWS con Estuche de Carga y Pantalla Digital LED, Control Táctil, Sonido 9D, Cancelación de Ruido en Llamadas de Voz, Batería Recargable de Polímero de Litio de 150Mah USB, Compatibilidad Universal",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790781910/productos/zzgc9cymptovjyjnbgmi.jpg",
-      "precioUSD": 5,
-      "precioCUP": 4900,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047437/productos/yu4pz08yd8kmkcm9uh3i.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1790782043818,
-      "regreso": 1795058596754.604
     },
     {
       "id": "p_1796158191181",
@@ -2908,11 +2881,11 @@
         "opciones": [
           "A",
           "B",
-          "D",
-          "E"
+          "D"
         ],
         "agotadas": [
           "C",
+          "E",
           "F"
         ]
       },
@@ -2921,9 +2894,6 @@
         "B": 4,
         "D": 7
       },
-      "esperaOpciones": [
-        "E"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -6735,11 +6705,11 @@
           "Talla"
         ],
         "opciones": [
-          "NEGRO CON ROJO / M",
           "NEGRO CON VERDE / M",
           "NEGRO CON VERDE / L"
         ],
         "agotadas": [
+          "NEGRO CON ROJO / M",
           "NEGRO CON ROJO / L"
         ]
       },
@@ -6747,9 +6717,6 @@
         "NEGRO CON VERDE / M": 4,
         "NEGRO CON VERDE / L": 2
       },
-      "esperaOpciones": [
-        "NEGRO CON ROJO / M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7865,7 +7832,7 @@
       },
       "maxOpciones": {
         "S / MORADO": 1,
-        "M / VERDE": 1
+        "M / VERDE": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -8105,6 +8072,12 @@
       "codigo": "39TD",
       "name": "Audífonos Inalámbricos A6S",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791226956/productos/kedky7empch1tl5jw8m9.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
+      "codigo": "FWZY",
+      "name": "Audífonos Inalámbricos E6S TWS",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790781910/productos/zzgc9cymptovjyjnbgmi.jpg",
       "cat": "Celulares y Audio"
     },
     {
