@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T01:56:54.926Z",
+  "generado": "2026-12-23T02:16:55.029Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -317,7 +317,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-16|t3"
+        "2026-12-23|t1"
       ]
     }
   },
@@ -1762,7 +1762,7 @@
       },
       "maxOpciones": {
         "NEGRO": 3,
-        "MARRÓN": 2,
+        "MARRÓN": 1,
         "GRIS": 2
       },
       "envio": {
@@ -5481,7 +5481,7 @@
         ]
       },
       "maxOpciones": {
-        "VARIADOS🌈": 6,
+        "VARIADOS🌈": 5,
         "NEGRAS🖤": 2
       },
       "envio": {
