@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T21:52:06.444Z",
+  "generado": "2026-12-23T21:57:06.359Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -317,8 +317,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-23|t1",
-        "2026-12-23|t2"
+        "2026-12-23|t1"
       ]
     }
   },
@@ -4514,7 +4513,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 2,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
