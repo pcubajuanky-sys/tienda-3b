@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798150140089,
+  "generado": 1798150393052,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "RRGC",
+      "nombre": "Combo de vestidos",
+      "precio": 6,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "usado",
+      "zona": "SAB",
+      "descripcion": "Conjunto de 6 vestidos de uso en perfecto estado, las tallas rondan entre S y M",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798150276/particulares/yc1shngvbkau83yyqtbg.jpg"
+      ],
+      "creado": 1798150277050,
+      "publicado": 1798150389399,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "LLSY",
       "nombre": "Combo de blusitas faja",
