@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T20:26:55.950Z",
+  "generado": "2026-12-24T23:34:58.222Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -287,9 +287,9 @@
     "taxiActivo": true,
     "encargosActivo": true,
     "cierre": {
-      "activo": true,
-      "titulo": "🌴 Estamos de vacaciones",
-      "texto": "Queridos clientes: permaneceremos cerrados hasta el día 25. \nEsperamos que disfruten mucho el día 24 junto a sus seres queridos.\n\n ¡Les deseamos muchas bendiciones y les agradecemos de corazón por su preferencia y confianza! 💛"
+      "activo": false,
+      "titulo": "",
+      "texto": ""
     },
     "entregas": {
       "turnos": [
