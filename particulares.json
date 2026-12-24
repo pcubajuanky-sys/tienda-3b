@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1797961463662,
+  "generado": 1798123015168,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "LLSY",
+      "nombre": "Combo de blusitas faja",
+      "precio": 1,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "usado",
+      "zona": "Centro,San Antonio",
+      "descripcion": "Combo de 6 blusitas de uso",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798122864/particulares/wqoke00qs3y56fy9xsql.jpg"
+      ],
+      "creado": 1798122864934,
+      "publicado": 1798123010550,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "JC36",
       "nombre": "Camara de seguridad",
