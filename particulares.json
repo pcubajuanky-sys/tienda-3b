@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798150393052,
+  "generado": 1798150453158,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "2E2W",
+      "nombre": "Combo de 6 blusitas",
+      "precio": 2,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "usado",
+      "zona": "SAB",
+      "descripcion": "Conjunto de 6 blusitas de uso",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798150336/particulares/ter1e7ardzdefnmszcpq.jpg"
+      ],
+      "creado": 1798150337321,
+      "publicado": 1798150449026,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "RRGC",
       "nombre": "Combo de vestidos",
