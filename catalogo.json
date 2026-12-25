@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T19:22:38.499Z",
+  "generado": "2026-12-25T20:27:40.125Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -981,7 +981,7 @@
         ]
       },
       "maxOpciones": {
-        "MICRO USB": 3
+        "MICRO USB": 2
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -3900,7 +3900,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139066/productos/qo0vfbjdlw1gfimhxsti.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139074/productos/vtijtogl0abuxkx2wtbk.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6165,6 +6165,38 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1780945492775
+    },
+    {
+      "id": "p_1798228406658",
+      "codigo": "2HRQ",
+      "name": "Pequeñas Ositas de juguete rígidas",
+      "cat": "Otro",
+      "subcat": "",
+      "notes": "De un alto de 12cm aproximadamente",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798228237/productos/z9roxpzcwcn8ajeadnt7.jpg",
+      "precioUSD": 1,
+      "precioCUP": 980,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Color de vestido"
+        ],
+        "opciones": [
+          "ROSA",
+          "VIOLETA"
+        ]
+      },
+      "maxOpciones": {
+        "ROSA": 7,
+        "VIOLETA": 8
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1798228406658
     },
     {
       "id": "p_1782329655762",
