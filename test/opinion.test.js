@@ -1,4 +1,4 @@
-﻿// test/opinion.test.js â€” pruebas de opinion.js (modulo puro, sin navegador).
+// test/opinion.test.js — pruebas de opinion.js (modulo puro, sin navegador).
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('node:fs');
@@ -11,31 +11,31 @@ vm.createContext(sandbox);
 vm.runInContext(fs.readFileSync(path.join(RAIZ, 'opinion.js'), 'utf8'), sandbox);
 const { mensaje, enlace, estrellasTexto, resumen, MARCA, TEXTO_BOTON, MAX_TEXTO } = sandbox.window.Opinion;
 
-const D = { producto: 'Nebulizador portÃ¡til', codigo: '24PU', estrellas: 4, nombre: 'MarÃ­a PÃ©rez', texto: 'Muy bueno\nllegÃ³ rÃ¡pido' };
+const D = { producto: 'Nebulizador portátil', codigo: '24PU', estrellas: 4, nombre: 'María Pérez', texto: 'Muy bueno\nllegó rápido' };
 
-test('ðŸ”´ la marca es la del contrato con lib/opiniones.js de Stock+', () => {
-  assert.strictEqual(MARCA, 'â­ *MI OPINIÃ“N*');
+test('🔴 la marca es la del contrato con lib/opiniones.js de Stock+', () => {
+  assert.strictEqual(MARCA, '⭐ *MI OPINIÓN*');
 });
 
 test('mensaje: marca, producto, estrellas con (N/5), nombre, opinion y Ref como ULTIMA linea', () => {
   const l = mensaje(D).split('\n');
   assert.strictEqual(l[0], MARCA);
-  assert.strictEqual(l[1], 'Producto: Nebulizador portÃ¡til');
-  assert.strictEqual(l[2], 'Estrellas: â˜…â˜…â˜…â˜…â˜† (4/5)');
-  assert.strictEqual(l[3], 'Nombre: MarÃ­a PÃ©rez');
-  assert.strictEqual(l[4], 'OpiniÃ³n: Muy bueno');
-  assert.strictEqual(l[5], 'llegÃ³ rÃ¡pido');
+  assert.strictEqual(l[1], 'Producto: Nebulizador portátil');
+  assert.strictEqual(l[2], 'Estrellas: ★★★★☆ (4/5)');
+  assert.strictEqual(l[3], 'Nombre: María Pérez');
+  assert.strictEqual(l[4], 'Opinión: Muy bueno');
+  assert.strictEqual(l[5], 'llegó rápido');
   assert.strictEqual(l[l.length - 1], 'Ref: 24PU');
 });
 
 test('mensaje: sin nombre ni texto vale (solo estrellas)', () => {
   const m = mensaje({ ...D, nombre: '', texto: '' });
-  assert.match(m, /\nNombre: \nOpiniÃ³n: \nRef: 24PU$/);
+  assert.match(m, /\nNombre: \nOpinión: \nRef: 24PU$/);
 });
 
 test('mensaje: el texto se limita a 300 caracteres', () => {
   const m = mensaje({ ...D, texto: 'a'.repeat(500) });
-  assert.strictEqual(m.match(/OpiniÃ³n: (a+)/)[1].length, MAX_TEXTO);
+  assert.strictEqual(m.match(/Opinión: (a+)/)[1].length, MAX_TEXTO);
 });
 
 test('mensaje: nota invalida o datos esenciales ausentes -> vacio', () => {
@@ -59,27 +59,27 @@ test('enlace: sin numero o sin datos devuelve null', () => {
 });
 
 test('estrellasTexto: medias redondeadas y acotadas', () => {
-  assert.strictEqual(estrellasTexto(5), 'â˜…â˜…â˜…â˜…â˜…');
-  assert.strictEqual(estrellasTexto(4.4), 'â˜…â˜…â˜…â˜…â˜†');
-  assert.strictEqual(estrellasTexto(4.5), 'â˜…â˜…â˜…â˜…â˜…');
-  assert.strictEqual(estrellasTexto(0), 'â˜†â˜†â˜†â˜†â˜†');
-  assert.strictEqual(estrellasTexto(9), 'â˜…â˜…â˜…â˜…â˜…');
+  assert.strictEqual(estrellasTexto(5), '★★★★★');
+  assert.strictEqual(estrellasTexto(4.4), '★★★★☆');
+  assert.strictEqual(estrellasTexto(4.5), '★★★★★');
+  assert.strictEqual(estrellasTexto(0), '☆☆☆☆☆');
+  assert.strictEqual(estrellasTexto(9), '★★★★★');
   assert.strictEqual(estrellasTexto(NaN), '');
 });
 
-test('resumen: Â«â­ 4.7 (12)Â» o vacio', () => {
-  assert.strictEqual(resumen({ estrellas: { prom: 4.7, n: 12 } }), 'â­ 4.7 (12)');
-  assert.strictEqual(resumen({ estrellas: { prom: 5, n: 1 } }), 'â­ 5.0 (1)');
+test('resumen: «⭐ 4.7 (12)» o vacio', () => {
+  assert.strictEqual(resumen({ estrellas: { prom: 4.7, n: 12 } }), '⭐ 4.7 (12)');
+  assert.strictEqual(resumen({ estrellas: { prom: 5, n: 1 } }), '⭐ 5.0 (1)');
   assert.strictEqual(resumen({}), '');
   assert.strictEqual(resumen(null), '');
   assert.strictEqual(resumen({ estrellas: { prom: 4, n: 0 } }), '');
 });
 
 test('TEXTO_BOTON del plan', () => {
-  assert.strictEqual(TEXTO_BOTON, 'â­ Dejar mi opiniÃ³n');
+  assert.strictEqual(TEXTO_BOTON, '⭐ Dejar mi opinión');
 });
 
-test('ðŸ”´ el cableado existe: script y #modal-opiniones en las TRES cascaras, y en sw.js', () => {
+test('🔴 el cableado existe: script y #modal-opiniones en las TRES cascaras, y en sw.js', () => {
   for (const f of ['index.html', 'electripower.html', 'delmar.html']) {
     const h = fs.readFileSync(path.join(RAIZ, f), 'utf8');
     assert.match(h, /<script src="opinion\.js"><\/script>/, f + ': falta el script');

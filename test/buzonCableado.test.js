@@ -1,4 +1,4 @@
-﻿// test/buzonCableado.test.js â€” el buzon cableado en aviso.js, opinion.js, las tres cascaras, sw.js y app.js.
+// test/buzonCableado.test.js — el buzon cableado en aviso.js, opinion.js, las tres cascaras, sw.js y app.js.
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('node:fs');
@@ -16,23 +16,23 @@ const { Aviso, Opinion } = sandbox.window;
 const P = { name: 'Nebulizador', codigo: '24PU' };
 const textoDe = (url) => decodeURIComponent(url.split('&text=')[1]);
 
-test('Aviso.enlace con id: la linea CÃ³digo: va antes de Ref: (que sigue siendo la ultima)', () => {
+test('Aviso.enlace con id: la linea Código: va antes de Ref: (que sigue siendo la ultima)', () => {
   const l = textoDe(Aviso.enlace('5354978966', P, null, 'AB23CD')).split('\n');
   assert.strictEqual(l[l.length - 1], 'Ref: 24PU');
-  assert.strictEqual(l[l.length - 2], 'CÃ³digo: AB23CD');
+  assert.strictEqual(l[l.length - 2], 'Código: AB23CD');
   assert.ok(l.includes(Aviso.MARCA));
 });
 
-test('Aviso.enlace sin id: el mensaje es el de siempre (sin CÃ³digo:)', () => {
-  assert.ok(!textoDe(Aviso.enlace('5354978966', P, null)).includes('CÃ³digo:'));
+test('Aviso.enlace sin id: el mensaje es el de siempre (sin Código:)', () => {
+  assert.ok(!textoDe(Aviso.enlace('5354978966', P, null)).includes('Código:'));
 });
 
-test('Opinion.enlace con id: CÃ³digo: antes de Ref:, y sin id no cambia nada', () => {
+test('Opinion.enlace con id: Código: antes de Ref:, y sin id no cambia nada', () => {
   const d = { producto: 'Nebulizador', codigo: '24PU', estrellas: 5, nombre: 'Ana', texto: 'bien' };
   const l = textoDe(Opinion.enlace('5354978966', d, 'AB23CD')).split('\n');
   assert.strictEqual(l[l.length - 1], 'Ref: 24PU');
-  assert.strictEqual(l[l.length - 2], 'CÃ³digo: AB23CD');
-  assert.ok(!textoDe(Opinion.enlace('5354978966', d)).includes('CÃ³digo:'));
+  assert.strictEqual(l[l.length - 2], 'Código: AB23CD');
+  assert.ok(!textoDe(Opinion.enlace('5354978966', d)).includes('Código:'));
 });
 
 test('las tres cascaras cargan buzon.js, antes de opinion.js', () => {

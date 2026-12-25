@@ -1,4 +1,4 @@
-﻿// test/baja.test.js â€” pruebas de baja.js (modulo puro) y de su cableado.
+// test/baja.test.js — pruebas de baja.js (modulo puro) y de su cableado.
 // Se corre desde la raiz del repo con: node --test
 const test = require('node:test');
 const assert = require('node:assert');
@@ -18,27 +18,27 @@ const { Baja, Buzon } = sandbox.window;
 const P = { name: 'Ganchos adhesivos', codigo: '8N4Y', moneda: 'usd', precioUSD: 1.5, precioCUP: 1395, enOferta: false };
 const textoDe = (url) => decodeURIComponent(url.split('&text=')[1]);
 
-test('ðŸ”´ la marca es la del contrato con lib/avisoBaja.js de Stock+', () => {
-  assert.strictEqual(Baja.MARCA, 'ðŸ“‰ *AVÃSAME SI BAJA DE PRECIO*');
+test('🔴 la marca es la del contrato con lib/avisoBaja.js de Stock+', () => {
+  assert.strictEqual(Baja.MARCA, '📉 *AVÍSAME SI BAJA DE PRECIO*');
 });
 
 test('texto: marca, producto, precio ahora y Ref al final', () => {
   const l = Baja.texto(P).split('\n');
   assert.ok(l.includes(Baja.MARCA));
   assert.ok(l.includes('Producto: Ganchos adhesivos'));
-  assert.ok(l.includes('Precio ahora: $1.5 USD Â· 1,395 CUP'));
+  assert.ok(l.includes('Precio ahora: $1.5 USD · 1,395 CUP'));
   assert.strictEqual(l[l.length - 1], 'Ref: 8N4Y');
 });
 
-test('texto con codigo del buzon: CÃ³digo: justo antes de Ref (que sigue ultima)', () => {
+test('texto con codigo del buzon: Código: justo antes de Ref (que sigue ultima)', () => {
   const l = Baja.texto(P, 'AB23CD').split('\n');
   assert.strictEqual(l[l.length - 1], 'Ref: 8N4Y');
-  assert.strictEqual(l[l.length - 2], 'CÃ³digo: AB23CD');
+  assert.strictEqual(l[l.length - 2], 'Código: AB23CD');
 });
 
 test('precio en CUP: el CUP va primero', () => {
   const l = Baja.texto({ ...P, moneda: 'cup', precioCUP: 18500 }).split('\n');
-  assert.ok(l.includes('Precio ahora: 18,500 CUP Â· $1.5 USD'));
+  assert.ok(l.includes('Precio ahora: 18,500 CUP · $1.5 USD'));
 });
 
 test('sin nombre o sin codigo: texto vacio', () => {
@@ -50,9 +50,9 @@ test('sin nombre o sin codigo: texto vacio', () => {
 test('enlace: api.whatsapp.com/send al numero de la casa (acepta objeto CAT o cadena)', () => {
   const a = Baja.enlace({ whatsapp: '+53 5497 8966' }, P, 'AB23CD');
   assert.ok(a.startsWith('https://api.whatsapp.com/send?phone=5354978966&text='), a);
-  assert.ok(textoDe(a).includes('CÃ³digo: AB23CD'));
+  assert.ok(textoDe(a).includes('Código: AB23CD'));
   assert.ok(Baja.enlace('5354978966', P).startsWith('https://api.whatsapp.com/send?phone=5354978966'));
-  assert.ok(!textoDe(Baja.enlace('5354978966', P)).includes('CÃ³digo:'));
+  assert.ok(!textoDe(Baja.enlace('5354978966', P)).includes('Código:'));
 });
 
 test('enlace: sin numero o sin texto, vacio', () => {
@@ -69,10 +69,10 @@ test('puede: solo con stock y SIN oferta', () => {
 });
 
 test('TEXTO_BOTON del plan', () => {
-  assert.strictEqual(Baja.TEXTO_BOTON, 'ðŸ“‰ AvÃ­same si baja de precio');
+  assert.strictEqual(Baja.TEXTO_BOTON, '📉 Avísame si baja de precio');
 });
 
-test('ðŸ”´ cableado: tres cascaras cargan baja.js (tras buzon.js), con su caja, y sw.js lo cachea en v55', () => {
+test('🔴 cableado: tres cascaras cargan baja.js (tras buzon.js), con su caja, y sw.js lo cachea en v55', () => {
   for (const f of ['index.html', 'electripower.html', 'delmar.html']) {
     const h = leer(f);
     const b = h.indexOf('<script src="buzon.js"></script>');
@@ -86,7 +86,7 @@ test('ðŸ”´ cableado: tres cascaras cargan baja.js (tras buzon.js), con su c
 assert.ok(sw.includes("const CACHE = 'tienda-3b-v93'"));
 });
 
-test('ðŸ”´ cableado: la ficha usa window.Baja, delegacion sin onclick y el buzon manda tipo baja', () => {
+test('🔴 cableado: la ficha usa window.Baja, delegacion sin onclick y el buzon manda tipo baja', () => {
   const app = leer('app.js');
   assert.match(app, /window\.Baja/);
   assert.ok(app.includes("closest('a[data-buzon=\"baja\"]')"));
@@ -100,7 +100,7 @@ test('ðŸ”´ cableado: la ficha usa window.Baja, delegacion sin onclick y el 
   assert.ok(fn.includes('CAT') && !fn.includes('destinoWhatsApp'));
 });
 
-test('ðŸ”´ api/buzon.js acepta el tipo baja con su marca', () => {
+test('🔴 api/buzon.js acepta el tipo baja con su marca', () => {
   const { validar, MARCAS } = require('../api/buzon.js');
   assert.strictEqual(MARCAS.baja, Baja.MARCA);
   assert.ok(validar({ tipo: 'baja', id: 'AB23CD', texto: 'x ' + Baja.MARCA + ' y' }));
