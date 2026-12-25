@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T09:27:02.056Z",
+  "generado": "2026-12-25T13:17:26.867Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4884,7 +4884,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888689/productos/wpwovneswqhshtcahb3j.jpg"
       ],
-      "max": 5,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8908,7 +8908,8 @@
       "codigo": "PR93",
       "name": "Pareja de neblineros diseño Búho",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795061443/productos/jczniwdpwaf4llcuitlv.jpg",
-      "cat": "Motos y Bicicletas"
+      "cat": "Motos y Bicicletas",
+      "esperando": 1
     },
     {
       "codigo": "W7BG",
