@@ -1,4 +1,4 @@
-﻿// sw.js â€” para que la tienda abra con mala seÃ±al. Lee docs/superpowers/plans/
+// sw.js â€” para que la tienda abra con mala seÃ±al. Lee docs/superpowers/plans/
 // 2026-10-12-tienda-instalable-pwa.md antes de tocar esto.
 //
 // ðŸ”´ TRES REGLAS QUE NO SE NEGOCIAN:
@@ -8,7 +8,7 @@
 //    clientes seguiran viendo el CSS y el JS viejos.
 // 3. Solo se guarda lo del propio dominio. Las fotos de Cloudinary NO: son muchas,
 //    pesan, y la CSP de la pagina ya decide quien puede servirlas.
-const CACHE = 'tienda-3b-v92';
+const CACHE = 'tienda-3b-v93';
 
 // Los <script src> de index.html tienen que estar TODOS aqui (y los archivos nuevos que
 // cargue la pagina): lo que falte en esta lista no esta disponible sin conexion.

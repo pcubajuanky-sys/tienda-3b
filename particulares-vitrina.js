@@ -520,7 +520,7 @@
   }
 
   function actualizarScroll() {
-    document.body.classList.toggle('sin-scroll', !$('modal').hidden || !$('pedido').hidden);
+    document.body.classList.toggle('sin-scroll', !$('modal').hidden || !$('pedido').hidden || !$('consulta').hidden);
   }
 
   function enfocarTarjeta(codigo) {
@@ -553,6 +553,12 @@
     $('modal-desc').textContent = item.descripcion || 'Sin descripción.';
     const aviso = $('compartir-aviso');
     if (aviso) aviso.textContent = '';
+    if ($('comentario-form')) {
+      $('comentario-form').reset();
+      $('co-error').textContent = '';
+      $('co-aviso').textContent = '';
+      pintarComentarios(item);
+    }
     $('modal').hidden = false;
     if (!estado.modalHistorial) {
       try {
@@ -615,6 +621,86 @@
     $('pedido-ok').hidden = true;
     $('p-error').textContent = '';
     actualizarScroll();
+  }
+
+  function abrirConsulta() {
+    const item = estado.actual;
+    if (!item) return;
+    $('consulta-resumen').textContent = `¿«${item.nombre}» (${item.codigo}) sigue disponible?`;
+    $('consulta-form').reset();
+    $('consulta-form').hidden = false;
+    $('consulta-ok').hidden = true;
+    $('c-error').textContent = '';
+    $('consulta').hidden = false;
+    actualizarScroll();
+    $('c-nombre').focus();
+  }
+
+  function cerrarConsulta() {
+    $('consulta').hidden = true;
+    $('consulta-form').reset();
+    $('consulta-form').hidden = false;
+    $('consulta-ok').hidden = true;
+    $('c-error').textContent = '';
+    actualizarScroll();
+    if (estado.actual && $('modal').hidden) enfocarTarjeta(estado.actual.codigo);
+  }
+
+  function fechaCorta(ts) {
+    try { return new Date(Number(ts)).toLocaleDateString('es-MX', { day: '2-digit', month: 'short' }); }
+    catch (_) { return ''; }
+  }
+
+  function pintarComentarios(item) {
+    const cont = $('comentarios-lista');
+    if (!cont) return;
+    const lista = Array.isArray(item && item.comentarios) ? item.comentarios : [];
+    if (!lista.length) {
+      cont.innerHTML = '<p class="sin-comentarios">Todavía no hay preguntas. Deja la primera.</p>';
+      return;
+    }
+    cont.innerHTML = lista.slice().reverse().map((c) => {
+      const resp = c.respuesta && c.respuesta.texto
+        ? `<div class="comentario-respuesta"><strong>Vendedor</strong><p>${esc(c.respuesta.texto)}</p></div>`
+        : '';
+      return `<article class="comentario">
+        <p class="comentario-cabeza"><strong>${esc(c.nombre)}</strong><span>${esc(fechaCorta(c.ts))}</span></p>
+        <p class="comentario-texto">${esc(c.texto)}</p>
+        ${resp}
+      </article>`;
+    }).join('');
+  }
+
+  async function refrescarComentarios(codigo) {
+    try {
+      const r = await fetch('/particulares.json?v=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return null;
+      const datos = await r.json();
+      const items = datos && Array.isArray(datos.items) ? datos.items : [];
+      estado.items = items;
+      const nuevo = items.find((x) => x && x.codigo === codigo) || null;
+      if (nuevo && estado.actual && estado.actual.codigo === codigo) {
+        estado.actual = nuevo;
+        pintarComentarios(nuevo);
+      }
+      return nuevo;
+    } catch (_) { return null; }
+  }
+
+  function esperarComentario(codigo, antes) {
+    let intentos = 0;
+    const reloj = setInterval(async () => {
+      intentos += 1;
+      const item = await refrescarComentarios(codigo);
+      const ahora = item && Array.isArray(item.comentarios) ? item.comentarios.length : 0;
+      if (ahora > antes) {
+        clearInterval(reloj);
+        $('co-aviso').textContent = 'Tu comentario ya está publicado.';
+      } else if (intentos >= 8) {
+        clearInterval(reloj);
+        $('co-aviso').textContent = 'Tu comentario se publicará en un momento; recarga la ficha si no aparece.';
+      }
+    }, 7000);
   }
 
   function telefonoValido(valor) {
@@ -798,6 +884,10 @@
   $('modal-pedir').addEventListener('click', () => {
     if (estado.actual) abrirPedido(estado.actual.codigo);
   });
+  $('modal-consultar').addEventListener('click', abrirConsulta);
+  for (const el of document.querySelectorAll('[data-cerrar-consulta]')) {
+    el.addEventListener('click', cerrarConsulta);
+  }
 
   $('compartir-foto').addEventListener('click', compartirFoto);
   $('compartir-wa').addEventListener('click', compartirWhatsApp);
@@ -817,13 +907,88 @@
 
   document.addEventListener('keydown', (evento) => {
     if (evento.key === 'Escape') {
-      if (!$('pedido').hidden) cerrarPedido();
+      if (!$('consulta').hidden) cerrarConsulta();
+      else if (!$('pedido').hidden) cerrarPedido();
       else if (!$('modal').hidden) cerrarDetalle();
       return;
     }
     if (!$('modal').hidden && estado.fotos.length > 1) {
       if (evento.key === 'ArrowLeft') mostrarFoto(estado.fotoIdx - 1);
       if (evento.key === 'ArrowRight') mostrarFoto(estado.fotoIdx + 1);
+    }
+  });
+
+  $('comentario-form').addEventListener('submit', async (evento) => {
+    evento.preventDefault();
+    const item = estado.actual;
+    const nombre = $('co-nombre').value.trim();
+    const texto = $('co-texto').value.trim();
+    const error = $('co-error');
+    $('co-aviso').textContent = '';
+    error.textContent = '';
+    if (!item) { error.textContent = 'No hay un artículo seleccionado.'; return; }
+    if (nombre.length < 2) { error.textContent = 'Escribe tu nombre.'; $('co-nombre').focus(); return; }
+    if (texto.length < 2) { error.textContent = 'Escribe tu pregunta o comentario.'; $('co-texto').focus(); return; }
+    const boton = $('co-enviar');
+    const textoBoton = boton.textContent;
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    const antes = Array.isArray(item.comentarios) ? item.comentarios.length : 0;
+    try {
+      const r = await fetch('/api/comentario-particular', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ codigo: item.codigo, nombre, texto, website: '' }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) {
+        error.textContent = (j.errores && j.errores[0]) || j.error || 'No pude publicar el comentario. Inténtalo de nuevo.';
+        return;
+      }
+      $('comentario-form').reset();
+      $('co-aviso').textContent = 'Comentario enviado. Aparecerá en un momento.';
+      esperarComentario(item.codigo, antes);
+    } catch (_) {
+      error.textContent = 'No pude conectar con la tienda. Revisa tu conexión.';
+    } finally {
+      boton.disabled = false;
+      boton.textContent = textoBoton;
+    }
+  });
+
+  $('consulta-form').addEventListener('submit', async (evento) => {
+    evento.preventDefault();
+    const item = estado.actual;    const nombre = $('c-nombre').value.trim();
+    const telefono = $('c-tel').value.trim();
+    const nota = $('c-nota').value.trim();
+    const error = $('c-error');
+    error.textContent = '';
+    if (!item) { error.textContent = 'No hay un artículo seleccionado.'; return; }
+    if (nombre.length < 2) { error.textContent = 'Escribe tu nombre.'; $('c-nombre').focus(); return; }
+    if (!telefonoValido(telefono)) { error.textContent = 'El teléfono no es válido.'; $('c-tel').focus(); return; }
+    const boton = $('c-enviar');
+    const textoBoton = boton.textContent;
+    boton.disabled = true;
+    boton.textContent = 'Enviando…';
+    try {
+      const r = await fetch('/api/consulta-particular', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ codigo: item.codigo, nombre, telefono, nota, website: '' }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.ok) {
+        error.textContent = (j.errores && j.errores[0]) || j.error || 'No pude enviar la consulta. Inténtalo de nuevo.';
+        return;
+      }
+      $('consulta-form').hidden = true;
+      $('consulta-ok').hidden = false;
+      actualizarScroll();
+    } catch (_) {
+      error.textContent = 'No pude conectar con la tienda. Revisa tu conexión.';
+    } finally {
+      boton.disabled = false;
+      boton.textContent = textoBoton;
     }
   });
 

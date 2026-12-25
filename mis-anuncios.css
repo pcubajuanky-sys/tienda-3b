@@ -245,3 +245,10 @@
   .mis-login { margin: 0.5rem auto; }
   .mis-cab { align-items: flex-start; }
 }
+
+/* ── Comentarios en Mis anuncios ─────────────────────────────── */
+.mis-comentarios { margin-top: 0.7rem; padding-top: 0.6rem; border-top: 1px dashed var(--linea, #ddd); }
+.mis-comentarios-titulo { margin: 0 0 0.35rem; font-size: 0.78rem; font-weight: 700; }
+.mis-comentario { margin-top: 0.45rem; padding: 0.45rem 0.55rem; border: 1px solid var(--linea, #ddd); border-radius: 8px; font-size: 0.82rem; }
+.mis-comentario p { margin: 0 0 0.3rem; overflow-wrap: anywhere; }
+.mis-respuesta { color: var(--verde-oscuro, #14532d); }

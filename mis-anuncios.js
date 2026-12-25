@@ -54,13 +54,38 @@
 
   function editorStock(a) {
     if (!['publicado', 'reservado', 'pausado'].includes(a.status)) return '';
-    const n = Math.max(0, Math.floor(Number(a.stockDisponible != null ? a.stockDisponible : 1)));
+    // El backend guarda `cantidad` como el TOTAL de unidades (stockCantidad) y
+    // calcula las disponibles restando lo reservado. Antes aquí se precargaba
+    // stockDisponible con la etiqueta "Unidades disponibles": si el vendedor
+    // tenía 1 unidad y escribía 10, parecía que solo podía editar las libres.
+    // Ahora se muestra y edita el total, y se aclara cuántas están libres.
+    const total = Math.max(1, Math.min(99, Math.floor(Number(a.stockCantidad != null ? a.stockCantidad : (a.stockDisponible != null ? a.stockDisponible : 1)) || 1)));
+    const disp = Math.max(0, Math.min(total, Math.floor(Number(a.stockDisponible != null ? a.stockDisponible : total) || 0)));
     return `<div class="mis-stock">
-      <label>Unidades disponibles</label>
+      <label for="stock-${esc(a.codigo)}">Unidades totales</label>
       <div class="mis-stock-fila">
-        <input type="number" min="1" max="99" step="1" value="${n || 1}" data-stock-input="${esc(a.codigo)}">
+        <input id="stock-${esc(a.codigo)}" type="number" min="1" max="99" step="1" value="${total}" data-stock-input="${esc(a.codigo)}">
         <button type="button" data-stock-guardar="${esc(a.codigo)}">Guardar</button>
       </div>
+      <p class="mis-meta">Disponibles ahora: ${disp}. Si tienes más unidades, sube el total; las reservadas se respetan.</p>
+    </div>`;
+  }
+
+  function comentariosDe(a) {
+    const cs = Array.isArray(a.comentarios) ? a.comentarios : [];
+    if (!cs.length) return '';
+    const filas = cs.slice().reverse().map((c) => {
+      const resp = c.respuesta && c.respuesta.texto
+        ? `<p class="mis-respuesta"><strong>Tu respuesta:</strong> ${esc(c.respuesta.texto)}</p>`
+        : `<div class="mis-stock-fila">
+            <input type="text" maxlength="300" placeholder="Responder…" data-comentario-input="${esc(c.id)}">
+            <button type="button" data-comentario-guardar="${esc(c.id)}" data-codigo="${esc(a.codigo)}">Responder</button>
+          </div>`;
+      return `<div class="mis-comentario"><p><strong>${esc(c.nombre)}</strong>: ${esc(c.texto)}</p>${resp}</div>`;
+    }).join('');
+    return `<div class="mis-comentarios">
+      <p class="mis-comentarios-titulo">Preguntas y comentarios (${cs.length})</p>
+      ${filas}
     </div>`;
   }
 
@@ -82,6 +107,7 @@
         </div>
         ${accionesDe(a)}
         ${editorStock(a)}
+        ${comentariosDe(a)}
       </div>
     </article>`;
   }
@@ -158,6 +184,36 @@
   });
 
   $('mis-lista').addEventListener('click', async (evento) => {
+    const responder = evento.target.closest('[data-comentario-guardar]');
+    if (responder) {
+      const codigo = responder.dataset.codigo;
+      const comentarioId = responder.dataset.comentarioGuardar;
+      const caja = responder.closest('.mis-comentario');
+      const input = caja && caja.querySelector('[data-comentario-input]');
+      const texto = input ? input.value.trim() : '';
+      if (texto.length < 2) {
+        $('mis-aviso').textContent = 'Escribe una respuesta.';
+        return;
+      }
+      responder.disabled = true;
+      responder.textContent = 'Enviando…';
+      try {
+        const r = await fetch('/api/mis-anuncios', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ codigo, accion: 'responder', comentarioId, texto }),
+        });
+        const j = await r.json();
+        if (!r.ok || !j.ok) throw new Error(j.error || 'No pude enviar la respuesta.');
+        $('mis-aviso').textContent = j.mensaje || 'Respuesta enviada. Se publicará en el próximo minuto.';
+        setTimeout(cargar, 5000);
+      } catch (e) {
+        $('mis-aviso').textContent = e.message || 'No pude enviar la respuesta.';
+        responder.disabled = false;
+        responder.textContent = 'Responder';
+      }
+      return;
+    }
     const guardar = evento.target.closest('[data-stock-guardar]');
     if (guardar) {
       const codigo = guardar.dataset.stockGuardar;

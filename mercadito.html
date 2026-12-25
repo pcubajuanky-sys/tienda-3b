@@ -204,6 +204,20 @@
         </div>
         <p class="compartir-aviso" id="compartir-aviso" role="status" aria-live="polite"></p>
 
+        <section class="comentarios" aria-labelledby="comentarios-titulo">
+          <h3 id="comentarios-titulo">Preguntas y comentarios</h3>
+          <div id="comentarios-lista" class="comentarios-lista"></div>
+          <form id="comentario-form" novalidate>
+            <label for="co-nombre">Tu nombre</label>
+            <input id="co-nombre" type="text" maxlength="50" required autocomplete="name" placeholder="Tu nombre">
+            <label for="co-texto">Pregunta o comentario</label>
+            <textarea id="co-texto" rows="3" maxlength="500" required placeholder="Escribe tu duda sobre este artículo"></textarea>
+            <p id="co-error" class="error" role="alert"></p>
+            <button type="submit" class="btn-suave" id="co-enviar">Publicar comentario</button>
+          </form>
+          <p id="co-aviso" class="letra-fina" role="status"></p>
+        </section>
+
         <div class="modal-pasos">
           <p><strong>Qué pasa si lo pides:</strong></p>
           <ol>
@@ -213,6 +227,33 @@
           </ol>
         </div>
         <button id="modal-pedir" class="btn-principal" type="button">Pedir con 3B</button>
+        <button id="modal-consultar" class="btn-suave modal-consultar" type="button">Consultar disponibilidad</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="consulta" class="modal" hidden>
+    <div class="modal-fondo" data-cerrar-consulta></div>
+    <div class="modal-caja modal-caja-pedido" role="dialog" aria-modal="true" aria-labelledby="consulta-titulo">
+      <button class="modal-cerrar" type="button" data-cerrar-consulta aria-label="Cerrar consulta">×</button>
+      <h2 id="consulta-titulo">Consultar disponibilidad</h2>
+      <p id="consulta-resumen" class="pedido-resumen"></p>
+      <p class="letra-fina" style="text-align:left">Le preguntamos al vendedor por Mía. No haces pedido ni reservas el artículo. Te respondemos por WhatsApp.</p>
+      <form id="consulta-form" novalidate>
+        <label for="c-nombre">Nombre</label>
+        <input id="c-nombre" type="text" required autocomplete="name" placeholder="Tu nombre">
+        <label for="c-tel">Teléfono (WhatsApp)</label>
+        <input id="c-tel" type="tel" required autocomplete="tel" placeholder="+53 5555 1234">
+        <label for="c-nota">¿Alguna duda? (opcional)</label>
+        <textarea id="c-nota" rows="3" maxlength="300" placeholder="Ej.: ¿las hamburguesas son de pollo o de res?"></textarea>
+        <p id="c-error" class="error" role="alert"></p>
+        <button type="submit" class="btn-principal" id="c-enviar">Enviar consulta</button>
+      </form>
+      <div id="consulta-ok" class="pedido-ok" hidden>
+        <p class="ok-sello">✅ Consulta enviada</p>
+        <h3>Te respondemos por WhatsApp</h3>
+        <p>Mía le pregunta al vendedor si el artículo sigue disponible. No es un pedido y no reserva el artículo.</p>
+        <button type="button" class="btn-suave" data-cerrar-consulta>Cerrar</button>
       </div>
     </div>
   </div>
@@ -266,6 +307,6 @@
   </div>
 
   <script src="/entregas.js" defer></script>
-  <script src="/particulares-vitrina.js?v=10" defer></script>
+  <script src="/particulares-vitrina.js?v=13" defer></script>
 </body>
 </html>

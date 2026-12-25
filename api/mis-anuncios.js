@@ -83,11 +83,16 @@ module.exports = async function handler(req, res) {
   const accion = String(body.accion || '').trim();
   const codigo = String(body.codigo || '').trim().toUpperCase();
   const cantidad = Math.floor(Number(body.cantidad));
-  if (!['renovar', 'vendido', 'retirar', 'stock'].includes(accion) || !/^[A-Z0-9]{4,8}$/.test(codigo)) {
+  const comentarioId = String(body.comentarioId || '').trim();
+  const texto = String(body.texto || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+  if (!['renovar', 'vendido', 'retirar', 'stock', 'responder'].includes(accion) || !/^[A-Z0-9]{4,8}$/.test(codigo)) {
     return json(res, 400, { ok: false, error: 'Acción inválida.' });
   }
   if (accion === 'stock' && (!Number.isInteger(cantidad) || cantidad < 1 || cantidad > 99)) {
     return json(res, 400, { ok: false, error: 'La cantidad debe ser un número entre 1 y 99.' });
+  }
+  if (accion === 'responder' && (!/^[a-zA-Z0-9_-]{2,40}$/.test(comentarioId) || texto.length < 2)) {
+    return json(res, 400, { ok: false, error: 'Escribe una respuesta válida.' });
   }
 
   try {
@@ -99,7 +104,8 @@ module.exports = async function handler(req, res) {
     const permitido = (accion === 'renovar' && anuncio.status === 'caducado')
       || (accion === 'vendido' && ['publicado', 'reservado'].includes(anuncio.status))
       || (accion === 'retirar' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status))
-      || (accion === 'stock' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status));
+      || (accion === 'stock' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status))
+      || (accion === 'responder' && ['publicado', 'reservado', 'pausado'].includes(anuncio.status));
     if (!permitido) return json(res, 409, { ok: false, error: 'Ese anuncio ya no permite esa acción.' });
 
     const nombre = `${Date.now()}-${crypto.randomBytes(5).toString('hex')}.json`;
@@ -112,6 +118,10 @@ module.exports = async function handler(req, res) {
       origen: 'mis-anuncios',
     };
     if (accion === 'stock') accionGuardada.cantidad = cantidad;
+    if (accion === 'responder') {
+      accionGuardada.comentarioId = comentarioId;
+      accionGuardada.texto = texto;
+    }
     await auth.escribirRepo(process.env, `acciones-mercadito/${nombre}`, accionGuardada, `mercadito: ${accion} ${codigo}`);
     return json(res, 202, { ok: true, mensaje: 'Acción recibida. Se aplicará en el próximo minuto.' });
   } catch (e) {
