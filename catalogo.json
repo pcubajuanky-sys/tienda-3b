@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T13:17:26.867Z",
+  "generado": "2026-12-25T14:37:28.357Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6466,9 +6466,11 @@
         ]
       },
       "maxOpciones": {
-        "S": 1,
-        "M": 1
+        "S": 1
       },
+      "esperaOpciones": [
+        "M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6564,20 +6566,22 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / M": 1,
         "GRIS / S": 1,
-        "GRIS / M": 1,
         "BEIGE / S": 1,
-        "VERDE / M": 1,
         "ROJO / S": 1,
-        "ROJO / M": 1,
         "ROJO / L": 1,
         "AZUL / S": 1,
-        "AZUL / M": 1,
         "AZUL / L": 1,
-        "AZUL MARINO / S": 1,
-        "AZUL MARINO / M": 1
+        "AZUL MARINO / S": 1
       },
+      "esperaOpciones": [
+        "NEGRO / M",
+        "GRIS / M",
+        "VERDE / M",
+        "ROJO / M",
+        "AZUL / M",
+        "AZUL MARINO / M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6614,9 +6618,11 @@
       },
       "maxOpciones": {
         "S": 1,
-        "M": 1,
         "L": 1
       },
+      "esperaOpciones": [
+        "M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6653,9 +6659,11 @@
       },
       "maxOpciones": {
         "S": 2,
-        "M": 1,
         "L": 1
       },
+      "esperaOpciones": [
+        "M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6691,7 +6699,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO CON VERDE / M": 4,
+        "NEGRO CON VERDE / M": 3,
         "NEGRO CON VERDE / L": 2
       },
       "envio": {
@@ -6724,9 +6732,11 @@
         ]
       },
       "maxOpciones": {
-        "M": 1,
         "L": 1
       },
+      "esperaOpciones": [
+        "M"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6768,10 +6778,10 @@
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "NEGRO / M": 2,
+        "NEGRO / M": 1,
         "NEGRO / L": 1,
         "BLANCO / S": 1,
-        "BLANCO / M": 2,
+        "BLANCO / M": 1,
         "BLANCO / L": 1
       },
       "envio": {
@@ -6820,7 +6830,7 @@
         "NEGRO / S": 2,
         "NEGRO / L": 2,
         "BLANCO / S": 2,
-        "BLANCO / M": 2,
+        "BLANCO / M": 1,
         "BLANCO / L": 2
       },
       "envio": {
