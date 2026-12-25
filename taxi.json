@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T17:10:58.380Z",
+  "generado": "2026-12-25T15:42:00.453Z",
   "vigenciaHoras": 48,
   "activo": true,
   "electripowerActivo": false,
@@ -261,25 +261,14 @@
     {
       "code": "Q7T7W",
       "nombre": "Sinaí Hernández"
+    },
+    {
+      "code": "VJGRS",
+      "nombre": "Solange"
     }
   ],
   "comisionPorKmCUP": 20,
   "agenda": [
-    {
-      "fecha": "2026-12-22",
-      "manana": false,
-      "tarde": false
-    },
-    {
-      "fecha": "2026-12-23",
-      "manana": false,
-      "tarde": false
-    },
-    {
-      "fecha": "2026-12-24",
-      "manana": false,
-      "tarde": false
-    },
     {
       "fecha": "2026-12-25",
       "manana": false,
@@ -332,6 +321,21 @@
     },
     {
       "fecha": "2027-01-04",
+      "manana": false,
+      "tarde": false
+    },
+    {
+      "fecha": "2027-01-05",
+      "manana": false,
+      "tarde": false
+    },
+    {
+      "fecha": "2027-01-06",
+      "manana": false,
+      "tarde": false
+    },
+    {
+      "fecha": "2027-01-07",
       "manana": false,
       "tarde": false
     }
