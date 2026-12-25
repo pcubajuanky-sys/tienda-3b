@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798150816187,
+  "generado": 1798210694684,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -399,7 +399,15 @@
         "https://res.cloudinary.com/w36zu0f9/image/upload/v1797035336/particulares/k0l5vskxkrvusnv7e2w9.jpg"
       ],
       "creado": 1797035337088,
-      "publicado": 1797035438403
+      "publicado": 1797035438403,
+      "comentarios": [
+        {
+          "id": "77e876db350e",
+          "nombre": "Juan",
+          "texto": "Muy buena calidad y muy ricos",
+          "ts": 1798210694069
+        }
+      ]
     },
     {
       "codigo": "RZCQ",
