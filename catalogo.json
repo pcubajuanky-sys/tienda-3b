@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T15:09:28.770Z",
+  "generado": "2026-12-25T15:26:29.960Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2604,6 +2604,9 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": true,
+      "colecciones": [
+        "apagones"
+      ],
       "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -8754,7 +8757,7 @@
       "name": "Mueble de puertas 5 pisos",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788897736/productos/tiyjgnltdqhxewtva8zb.jpg",
       "cat": "Muebles y Organizadores",
-      "esperando": 2
+      "esperando": 3
     },
     {
       "codigo": "24PU",
