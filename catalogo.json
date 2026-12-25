@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T20:27:40.125Z",
+  "generado": "2026-12-25T22:09:48.296Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -321,8 +321,8 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-23|t1",
-        "2026-12-25|t2"
+        "2026-12-25|t2",
+        "2026-12-25|t3"
       ]
     }
   },
@@ -8184,7 +8184,7 @@
       "name": "Bolsos de hombre imitación cuero",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796585764/productos/v08uvxlugiyzejiz9zt1.jpg",
       "cat": "Calzado y Bolsos",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "JHP6",
