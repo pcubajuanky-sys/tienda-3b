@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798210694684,
+  "generado": 1798247715879,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,25 +92,6 @@
     }
   ],
   "items": [
-    {
-      "codigo": "J7ZQ",
-      "nombre": "Conjunto de Dormir",
-      "precio": 1,
-      "moneda": "USD",
-      "cat": "Ropa",
-      "catId": "ropa",
-      "estado": "usado",
-      "zona": "SAB",
-      "descripcion": "3 conjuntos de dormir talla S",
-      "fotos": [
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798150705/particulares/oh6y6hafh9l12ubgpvsj.jpg",
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798150705/particulares/cir3hqwxleviqqegmkyr.jpg"
-      ],
-      "creado": 1798150705922,
-      "publicado": 1798150810277,
-      "stockCantidad": 1,
-      "stockDisponible": 1
-    },
     {
       "codigo": "R5NQ",
       "nombre": "Conjunto de vestidos de salir",
