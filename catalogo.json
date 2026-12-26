@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T16:47:50.238Z",
+  "generado": "2026-12-26T17:57:50.600Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2014,7 +2014,7 @@
       "maxOpciones": {
         "37": 4,
         "38": 6,
-        "39": 4
+        "39": 3
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5521,7 +5521,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 6,
+      "max": 5,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
