@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T15:42:50.145Z",
+  "generado": "2026-12-26T15:47:08.446Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -159,6 +159,10 @@
     {
       "code": "VJGRS",
       "nombre": "Solange"
+    },
+    {
+      "code": "PNYG9",
+      "nombre": "Anachely"
     }
   ],
   "categorias": [
