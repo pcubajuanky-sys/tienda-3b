@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T18:47:50.629Z",
+  "generado": "2026-12-26T21:02:50.961Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -633,6 +633,11 @@
         "id": "tripode-profesional",
         "nombre": "trípode profesional",
         "lb": 0.6
+      },
+      {
+        "id": "apollo-de-celular-tipo-tripode",
+        "nombre": "apollo de celular Tipo trípode",
+        "lb": 0.3
       }
     ],
     "ejemplos": [
@@ -1081,6 +1086,30 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1787499027905
+    },
+    {
+      "id": "p_1798316850468",
+      "codigo": "6PKW",
+      "name": "Apollo de celular Tipo trípode 2en1",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Trípode de mano para teléfono, soporte para teléfono antivibración de 360°, incluye 3 componentes: 1 trípode y 1 pinza para teléfono + 1 correa negra de (39.37 pulgadas de longitud) - Trípode portátil y ajustable, adecuado para transmisiones en vivo y fotografía | Regalo ideal para creadores de contenido.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798316710/productos/vqo5ozuyvbbzfyp5oxnw.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798316712/productos/ml5kjgdb5jue8a4ngvok.jpg"
+      ],
+      "max": 6,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798316850468
     },
     {
       "id": "p_1787457398463",
@@ -1827,7 +1856,7 @@
         ]
       },
       "maxOpciones": {
-        "PLATEADO": 4
+        "PLATEADO": 3
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -2788,7 +2817,7 @@
       "maxOpciones": {
         "A": 3,
         "B": 4,
-        "D": 7
+        "D": 6
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5651,10 +5680,12 @@
         ]
       },
       "maxOpciones": {
-        "CHOCOLATE": 1,
         "CHOCOLATE CLARO": 1,
         "BEIGE": 2
       },
+      "esperaOpciones": [
+        "CHOCOLATE"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8415,7 +8446,8 @@
       "codigo": "LMQ8",
       "name": "Kit de 16 piezas de brochas y esponjas de maquillaje",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062116/productos/ilahwtpikqjzcxpdgk4p.jpg",
-      "cat": "Belleza y Cuidado"
+      "cat": "Belleza y Cuidado",
+      "esperando": 1
     },
     {
       "codigo": "7VS9",
