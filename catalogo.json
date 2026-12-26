@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T00:07:41.761Z",
+  "generado": "2026-12-26T00:17:41.823Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4816,7 +4816,7 @@
       "moneda": "usd",
       "enOferta": true,
       "destacado": false,
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8228,7 +8228,8 @@
       "codigo": "9C9Q",
       "name": "Cartera billetera",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789009495/productos/sgovgdklrsvqo2kjornd.jpg",
-      "cat": "Calzado y Bolsos"
+      "cat": "Calzado y Bolsos",
+      "esperando": 1
     },
     {
       "codigo": "H8HN",
@@ -9049,7 +9050,8 @@
       "codigo": "WLKK",
       "name": "Pulover de hombre 1",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789240533/productos/qcwfdts5ddd82zcwp1bv.jpg",
-      "cat": "Pulóveres y Ropa de Hombre"
+      "cat": "Pulóveres y Ropa de Hombre",
+      "esperando": 1
     },
     {
       "codigo": "DECX",
