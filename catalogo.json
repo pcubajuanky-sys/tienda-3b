@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T21:02:50.961Z",
+  "generado": "2026-12-26T21:38:27.032Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -982,14 +982,9 @@
           "Diseño"
         ],
         "opciones": [
+          "TIPO-C",
           "MICRO USB"
-        ],
-        "agotadas": [
-          "TIPO-C"
         ]
-      },
-      "maxOpciones": {
-        "MICRO USB": 2
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -1211,6 +1206,32 @@
       "creado": 1781552195237,
       "precioNormalUSD": 0.7,
       "precioNormalCUP": 686
+    },
+    {
+      "id": "p_1790782043818",
+      "codigo": "FWZY",
+      "name": "Audífonos Inalámbricos E6S TWS",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Auriculares Inalámbricos E7S TWS con Estuche de Carga y Pantalla Digital LED, Control Táctil, Sonido 9D, Cancelación de Ruido en Llamadas de Voz, Batería Recargable de Polímero de Litio de 150Mah USB, Compatibilidad Universal",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790781910/productos/zzgc9cymptovjyjnbgmi.jpg",
+      "precioUSD": 5,
+      "precioCUP": 4900,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047437/productos/yu4pz08yd8kmkcm9uh3i.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047443/productos/hdcj7i1kworw5txovsag.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047449/productos/y16ilsx3hzs9r3dl1crc.jpg"
+      ],
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1790782043818,
+      "regreso": 1795058596754.604
     },
     {
       "id": "p_1796158191181",
@@ -3246,6 +3267,27 @@
       "precioNormalCUP": 8820
     },
     {
+      "id": "p_1785008412468",
+      "codigo": "7VTL",
+      "name": "Hamaca roja ❤️",
+      "cat": "Muebles y Organizadores",
+      "subcat": "",
+      "notes": "Hamaca de uso personal con capacidad para adultos y niños",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785008341/productos/f8dhc1t8mcn3yodirdvx.jpg",
+      "precioUSD": 13,
+      "precioCUP": 12740,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": true,
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1785008412468
+    },
+    {
       "id": "p_1792886712538",
       "codigo": "8HGF",
       "name": "Hebillas de mariposas multialas",
@@ -4364,7 +4406,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896193/productos/bzkupirfjeoaidp2zgk5.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791896212/productos/wf2bsewh8zmcrkoxncag.jpg"
       ],
-      "max": 2,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7295,6 +7337,45 @@
       "creado": 1790975712068
     },
     {
+      "id": "p_1788546447070",
+      "codigo": "G2DK",
+      "name": "Tablet para niños",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "Solo en Rosado con temática de astronauta. Incluye su cable de carga, un juego de audífonos de cable y un protector con sistema de apollo para mesa y para mejor sostén manual\nCaracterísticas:\nAndroid 14\n7 pulgadas\nWifi 5G\nBatería de gran Capacidad 4500mAh\nDoble camara\n4GB de ram\n128GB de almacenamiento\nPantalla IPS HD de 1280*800 de resolución",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793414574/productos/x1hgiw777ftvj4pqv9lw.jpg",
+      "precioUSD": 58,
+      "precioCUP": 56840,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792339401/productos/snew9r5evw9j2ify38s8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792339412/productos/wc12g84wqbwyzhrezqnt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792339437/productos/l96ouuk8bbvlayyrr9d4.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "AZUL"
+        ],
+        "agotadas": [
+          "ROSA"
+        ]
+      },
+      "maxOpciones": {
+        "AZUL": 2
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1788546447071
+    },
+    {
       "id": "p_1785533206456",
       "codigo": "M82M",
       "name": "Tacones 🤍",
@@ -7782,14 +7863,14 @@
     "DATD",
     "ETBN",
     "T4RY",
+    "FWZY",
     "MEQW",
     "ZWHX",
     "38KS",
     "7VDV",
     "KLNL",
     "MY9U",
-    "29UZ",
-    "A9ZJ"
+    "29UZ"
   ],
   "agotados": [
     {
@@ -7935,12 +8016,6 @@
       "codigo": "39TD",
       "name": "Audífonos Inalámbricos A6S",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791226956/productos/kedky7empch1tl5jw8m9.jpg",
-      "cat": "Celulares y Audio"
-    },
-    {
-      "codigo": "FWZY",
-      "name": "Audífonos Inalámbricos E6S TWS",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790781910/productos/zzgc9cymptovjyjnbgmi.jpg",
       "cat": "Celulares y Audio"
     },
     {
@@ -8428,12 +8503,6 @@
       "codigo": "BSLH",
       "name": "Hamaca azul",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
-      "cat": "Playa y Verano"
-    },
-    {
-      "codigo": "7VTL",
-      "name": "Hamaca roja ❤️",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785008341/productos/f8dhc1t8mcn3yodirdvx.jpg",
       "cat": "Playa y Verano"
     },
     {
@@ -9201,13 +9270,6 @@
       "name": "Soportes para teléfono en forma de silla",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785092261/productos/hbmgly5aw4zcolnpjeun.jpg",
       "cat": "Celulares y Audio"
-    },
-    {
-      "codigo": "G2DK",
-      "name": "Tablet para niños",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793414574/productos/x1hgiw777ftvj4pqv9lw.jpg",
-      "cat": "Celulares y Audio",
-      "esperando": 1
     },
     {
       "codigo": "DAMG",
