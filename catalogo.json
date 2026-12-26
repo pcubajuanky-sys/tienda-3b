@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T02:07:49.190Z",
+  "generado": "2026-12-26T02:22:43.889Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2192,7 +2192,7 @@
       "colecciones": [
         "regalar"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -2611,7 +2611,7 @@
       "colecciones": [
         "apagones"
       ],
-      "max": 5,
+      "max": 3,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2798,44 +2798,6 @@
       },
       "envioGratis": true,
       "creado": 1795127511541
-    },
-    {
-      "id": "p_1785957052228",
-      "codigo": "8X9D",
-      "name": "Gafas Cristal transparente",
-      "cat": "Gafas y Accesorios",
-      "subcat": "",
-      "notes": "Protección contra luz azul, ideal para personas que usan mucho pantallas como celulares ,laptops y televisión.\nTambién es un muy buen accesorio para personas que manejan moto en horario nocturno, protege los ojos sin afectar la visibilidad en la oscuridad",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785956773/productos/gufvuhffd4ibygz29anq.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "TRANSPARENTE"
-        ],
-        "agotadas": [
-          "NEGRO",
-          "GRIS"
-        ]
-      },
-      "maxOpciones": {
-        "TRANSPARENTE": 1
-      },
-      "envio": {
-        "corto": "🛵 Gratis desde $2.50 USD",
-        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
-      },
-      "creado": 1785957052230,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
     },
     {
       "id": "p_1785957866193",
@@ -3286,27 +3248,6 @@
       },
       "envioGratis": true,
       "creado": 1796571780555
-    },
-    {
-      "id": "p_1785008058883",
-      "codigo": "BSLH",
-      "name": "Hamaca azul",
-      "cat": "Playa y Verano",
-      "subcat": "",
-      "notes": "Hamaca de uso personal con capacidad para adultos y niños",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "max": 1,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1785008058883
     },
     {
       "id": "p_1792886712538",
@@ -5120,7 +5061,7 @@
       },
       "maxOpciones": {
         "AZUL": 3,
-        "ROSA": 5
+        "ROSA": 4
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5298,7 +5239,7 @@
         ]
       },
       "maxOpciones": {
-        "A": 3,
+        "A": 2,
         "B": 4
       },
       "envio": {
@@ -5538,11 +5479,11 @@
           "C",
           "E",
           "G",
-          "I",
           "K",
           "N"
         ],
         "agotadas": [
+          "I",
           "L",
           "O",
           "P"
@@ -5552,7 +5493,6 @@
         "A": 1,
         "E": 1,
         "G": 1,
-        "I": 1,
         "K": 1,
         "N": 1
       },
@@ -6845,37 +6785,6 @@
       "creado": 1793996200980
     },
     {
-      "id": "p_1789242386934",
-      "codigo": "D5K2",
-      "name": "Pulover Unisex Navideño \"Muñecos de Nieve\"",
-      "cat": "Pulóveres y Ropa de Hombre",
-      "subcat": "",
-      "notes": "Pulover algodonada elastizado. Importado de USA",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791647059/productos/tivxwdhtdakn1ru5sjij.jpg",
-      "precioUSD": 4,
-      "precioCUP": 3920,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "variantes": {
-        "ejes": [
-          "Talla"
-        ],
-        "opciones": [
-          "S"
-        ]
-      },
-      "maxOpciones": {
-        "S": 1
-      },
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1789242386935
-    },
-    {
       "id": "p_1788034256550",
       "codigo": "ZST8",
       "name": "Rallador cortador multiusos",
@@ -7886,7 +7795,6 @@
   "masVendidos": [
     "Z9ND",
     "DATD",
-    "8X9D",
     "ETBN",
     "T4RY",
     "MEQW",
@@ -7895,7 +7803,8 @@
     "KLNL",
     "MY9U",
     "ZWHX",
-    "29UZ"
+    "29UZ",
+    "A9ZJ"
   ],
   "agotados": [
     {
@@ -8431,6 +8340,13 @@
       "cat": "Gafas y Accesorios"
     },
     {
+      "codigo": "8X9D",
+      "name": "Gafas Cristal transparente",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785956773/productos/gufvuhffd4ibygz29anq.jpg",
+      "cat": "Gafas y Accesorios",
+      "esperando": 1
+    },
+    {
       "codigo": "UZZC",
       "name": "Gafas Cristal Transparente CLÁSICAS",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791773684/productos/pzclpats8lmxuehmfebz.jpg",
@@ -8510,6 +8426,12 @@
       "name": "Guantillas Calidad Premium TALLA GRANDE",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794098964/productos/c9secstqbclzwvganpq8.jpg",
       "cat": "Salud y Gym"
+    },
+    {
+      "codigo": "BSLH",
+      "name": "Hamaca azul",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785007865/productos/cpkmq5uzrq5syrnkbwg0.jpg",
+      "cat": "Playa y Verano"
     },
     {
       "codigo": "7VTL",
@@ -9049,6 +8971,12 @@
       "esperando": 1
     },
     {
+      "codigo": "D5K2",
+      "name": "Pulover Unisex Navideño \"Muñecos de Nieve\"",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791647059/productos/tivxwdhtdakn1ru5sjij.jpg",
+      "cat": "Pulóveres y Ropa de Hombre"
+    },
+    {
       "codigo": "4QLL",
       "name": "Pulover Unisex Navideño \"Somos Familia\"",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789242098/productos/u6uvk5zmxtesf0aekplu.jpg",
@@ -9341,15 +9269,6 @@
         "t": "Muy práctico y de buena calidad, además de grande!",
         "f": "2026-12-02",
         "v": true
-      }
-    ],
-    "8X9D": [
-      {
-        "nombre": "Cliente",
-        "e": 5,
-        "t": "Encantada con mis gafas",
-        "f": "2026-12-11",
-        "v": false
       }
     ],
     "PBNJ": [
