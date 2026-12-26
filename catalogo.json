@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T01:12:41.939Z",
+  "generado": "2026-12-26T01:32:41.936Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -321,7 +321,6 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-25|t2",
         "2026-12-25|t3"
       ]
     }
@@ -1052,7 +1051,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -3533,9 +3532,11 @@
         ]
       },
       "maxOpciones": {
-        "ELEFANTE": 2,
-        "COCODRILO": 1
+        "ELEFANTE": 2
       },
+      "esperaOpciones": [
+        "COCODRILO"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3879,34 +3880,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1792621415401
-    },
-    {
-      "id": "p_1793139148847",
-      "codigo": "FBYR",
-      "name": "Lámpara de exterior con panel solar",
-      "cat": "Electrodomésticos",
-      "subcat": "",
-      "notes": "Lámpara con 3 modos de iluminación,base y mando a distancia. Incluye se panel solar",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139063/productos/yjendx00cyo77lwvtviv.jpg",
-      "precioUSD": 14,
-      "precioCUP": 13720,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "colecciones": [
-        "apagones"
-      ],
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139066/productos/qo0vfbjdlw1gfimhxsti.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139074/productos/vtijtogl0abuxkx2wtbk.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1793139148847
     },
     {
       "id": "p_1790714894835",
@@ -5471,7 +5444,7 @@
       "maxOpciones": {
         "NEGRO": 6,
         "PLATEADO": 3,
-        "DORADO": 3
+        "DORADO": 5
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5567,12 +5540,12 @@
           "G",
           "I",
           "K",
-          "N",
-          "P"
+          "N"
         ],
         "agotadas": [
           "L",
-          "O"
+          "O",
+          "P"
         ]
       },
       "maxOpciones": {
@@ -5584,8 +5557,7 @@
         "N": 1
       },
       "esperaOpciones": [
-        "C",
-        "P"
+        "C"
       ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -6507,11 +6479,9 @@
         ]
       },
       "maxOpciones": {
-        "S": 1
+        "S": 1,
+        "M": 1
       },
-      "esperaOpciones": [
-        "M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6585,7 +6555,6 @@
           "Talla"
         ],
         "opciones": [
-          "NEGRO / M",
           "GRIS / S",
           "GRIS / M",
           "BEIGE / S",
@@ -6601,6 +6570,7 @@
         ],
         "agotadas": [
           "NEGRO / S",
+          "NEGRO / M",
           "BEIGE / M",
           "VERDE / S",
           "VERDE / L"
@@ -6608,21 +6578,18 @@
       },
       "maxOpciones": {
         "GRIS / S": 1,
+        "GRIS / M": 1,
         "BEIGE / S": 1,
+        "VERDE / M": 1,
         "ROJO / S": 1,
+        "ROJO / M": 1,
         "ROJO / L": 1,
         "AZUL / S": 1,
+        "AZUL / M": 1,
         "AZUL / L": 1,
-        "AZUL MARINO / S": 1
+        "AZUL MARINO / S": 1,
+        "AZUL MARINO / M": 1
       },
-      "esperaOpciones": [
-        "NEGRO / M",
-        "GRIS / M",
-        "VERDE / M",
-        "ROJO / M",
-        "AZUL / M",
-        "AZUL MARINO / M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6653,17 +6620,16 @@
         ],
         "opciones": [
           "S",
-          "M",
           "L"
+        ],
+        "agotadas": [
+          "M"
         ]
       },
       "maxOpciones": {
         "S": 1,
         "L": 1
       },
-      "esperaOpciones": [
-        "M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6694,17 +6660,16 @@
         ],
         "opciones": [
           "S",
-          "M",
           "L"
+        ],
+        "agotadas": [
+          "M"
         ]
       },
       "maxOpciones": {
         "S": 2,
         "L": 1
       },
-      "esperaOpciones": [
-        "M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6740,7 +6705,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO CON VERDE / M": 3,
+        "NEGRO CON VERDE / M": 4,
         "NEGRO CON VERDE / L": 1
       },
       "envio": {
@@ -6773,11 +6738,9 @@
         ]
       },
       "maxOpciones": {
+        "M": 1,
         "L": 1
       },
-      "esperaOpciones": [
-        "M"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6819,10 +6782,10 @@
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "NEGRO / M": 1,
+        "NEGRO / M": 2,
         "NEGRO / L": 1,
         "BLANCO / S": 1,
-        "BLANCO / M": 1,
+        "BLANCO / M": 2,
         "BLANCO / L": 1
       },
       "envio": {
@@ -6871,7 +6834,7 @@
         "NEGRO / S": 2,
         "NEGRO / L": 2,
         "BLANCO / S": 2,
-        "BLANCO / M": 1,
+        "BLANCO / M": 2,
         "BLANCO / L": 2
       },
       "envio": {
@@ -6932,32 +6895,6 @@
       },
       "envioGratis": true,
       "creado": 1788034256550
-    },
-    {
-      "id": "p_1788528610951",
-      "codigo": "L53P",
-      "name": "Ratón inalámbrico",
-      "cat": "Celulares y Audio",
-      "subcat": "",
-      "notes": "Ratón Inalámbrico Silencioso – Ratón Inalámbrico para Computadora, Ratón para Laptop, Ratón USB, Ratón para Chromebook, Ratón Inalámbrico, Ratón Inalámbrico, Ratón para PC, Ratones para Computadora, Ratón Silencioso",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788528508/productos/te3bwxztbrhsvbm7kjgt.jpg",
-      "precioUSD": 15,
-      "precioCUP": 14700,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895246/productos/qmekoufeciroszddpozn.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895258/productos/s2arjod0ldwvl27q3fbm.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895266/productos/hhdglcfdsu5ggsok5z9b.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1788528610951
     },
     {
       "id": "p_1796328691760",
@@ -7218,7 +7155,7 @@
       "maxOpciones": {
         "MARRÓN / 38": 2,
         "MARRÓN / 39": 2,
-        "BLANCO / 38": 1
+        "BLANCO / 38": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -7952,10 +7889,10 @@
     "8X9D",
     "ETBN",
     "T4RY",
+    "MEQW",
     "38KS",
     "7VDV",
     "KLNL",
-    "MEQW",
     "MY9U",
     "ZWHX",
     "29UZ"
@@ -8623,6 +8560,12 @@
       "cat": "Belleza y Cuidado"
     },
     {
+      "codigo": "FBYR",
+      "name": "Lámpara de exterior con panel solar",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793139063/productos/yjendx00cyo77lwvtviv.jpg",
+      "cat": "Electrodomésticos"
+    },
+    {
       "codigo": "SEJX",
       "name": "Lámpara de techo corta",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785769141/productos/ecuea6rhnqy7bejz0lkk.jpg",
@@ -9134,6 +9077,12 @@
       "codigo": "QG6J",
       "name": "Puntero para pantallas digitales",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781216225/productos/u2wd8r9aczkwgl5m051d.jpg",
+      "cat": "Celulares y Audio"
+    },
+    {
+      "codigo": "L53P",
+      "name": "Ratón inalámbrico",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788528508/productos/te3bwxztbrhsvbm7kjgt.jpg",
       "cat": "Celulares y Audio"
     },
     {
