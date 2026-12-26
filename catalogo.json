@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T03:17:44.078Z",
+  "generado": "2026-12-26T04:00:29.653Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4787,10 +4787,10 @@
       "subcat": "",
       "notes": "Organizador Delgado (Madera) para Baño con Soporte para Papel Higiénico - Gabinete de Almacenamiento de PVC Blanco, Fácil de Montar, Adecuado para Espacios Estrechos, Ideal para Cocina/ Dormitorio/Sala de Estar/Sala de Comedor y Negocios, Estética Moderna, Diseño Minimalista",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785006024/productos/vajsqmfrccqjqcq1bydg.jpg",
-      "precioUSD": 36.1,
-      "precioCUP": 35378,
+      "precioUSD": 38,
+      "precioCUP": 37240,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -4798,9 +4798,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785006327470,
-      "precioNormalUSD": 38,
-      "precioNormalCUP": 37240
+      "creado": 1785006327470
     },
     {
       "id": "p_1785183311846",
@@ -6453,14 +6451,10 @@
           "Talla"
         ],
         "opciones": [
-          "GRIS / S",
-          "GRIS / M",
+          "NEGRO / M",
           "BEIGE / S",
-          "VERDE / M",
           "ROJO / S",
-          "ROJO / M",
           "ROJO / L",
-          "AZUL / S",
           "AZUL / M",
           "AZUL / L",
           "AZUL MARINO / S",
@@ -6468,21 +6462,16 @@
         ],
         "agotadas": [
           "NEGRO / S",
-          "NEGRO / M",
           "BEIGE / M",
           "VERDE / S",
           "VERDE / L"
         ]
       },
       "maxOpciones": {
-        "GRIS / S": 1,
-        "GRIS / M": 1,
+        "NEGRO / M": 1,
         "BEIGE / S": 1,
-        "VERDE / M": 1,
         "ROJO / S": 1,
-        "ROJO / M": 1,
         "ROJO / L": 1,
-        "AZUL / S": 1,
         "AZUL / M": 1,
         "AZUL / L": 1,
         "AZUL MARINO / S": 1,
@@ -6517,16 +6506,15 @@
           "Talla"
         ],
         "opciones": [
-          "S",
-          "L"
-        ],
-        "agotadas": [
-          "M"
+          "M",
+          "L",
+          "S"
         ]
       },
       "maxOpciones": {
-        "S": 1,
-        "L": 1
+        "M": 1,
+        "L": 1,
+        "S": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -6603,7 +6591,7 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO CON VERDE / M": 4,
+        "NEGRO CON VERDE / M": 3,
         "NEGRO CON VERDE / L": 1
       },
       "envio": {
@@ -6636,7 +6624,7 @@
         ]
       },
       "maxOpciones": {
-        "M": 1,
+        "M": 2,
         "L": 1
       },
       "envio": {
@@ -6680,10 +6668,10 @@
       },
       "maxOpciones": {
         "NEGRO / S": 1,
-        "NEGRO / M": 2,
+        "NEGRO / M": 1,
         "NEGRO / L": 1,
         "BLANCO / S": 1,
-        "BLANCO / M": 2,
+        "BLANCO / M": 1,
         "BLANCO / L": 1
       },
       "envio": {
@@ -7214,7 +7202,7 @@
         ],
         "opciones": [
           "NEGRO / M",
-          "GRIS / M",
+          "GRIS / S",
           "AZUL MARINO / M",
           "AZUL MARINO / L"
         ],
@@ -7223,10 +7211,10 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / M": 2,
-        "GRIS / M": 2,
-        "AZUL MARINO / M": 2,
-        "AZUL MARINO / L": 1
+        "NEGRO / M": 1,
+        "GRIS / S": 2,
+        "AZUL MARINO / M": 1,
+        "AZUL MARINO / L": 2
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -7426,17 +7414,19 @@
       "subcat": "",
       "notes": "Tomacorrientes de 20A Maxima Calidad Ideal para súper consumo,no se derriten",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791079338/productos/cfkfobz84waxqznqhbq2.jpg",
-      "precioUSD": 3,
-      "precioCUP": 2940,
+      "precioUSD": 2.85,
+      "precioCUP": 2793,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1780346613571
+      "creado": 1780346613571,
+      "precioNormalUSD": 3,
+      "precioNormalCUP": 2940
     },
     {
       "id": "p_1788541433924",
@@ -9267,8 +9257,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "V6QG",
-    "hasta": 1798257600000
+    "codigo": "YRGG",
+    "hasta": 1798344000000
   },
   "cupones": {
     "visibles": [],
