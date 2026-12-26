@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T02:22:43.889Z",
+  "generado": "2026-12-26T03:17:44.078Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1361,10 +1361,10 @@
           "Diseño"
         ],
         "opciones": [
-          "A",
           "E"
         ],
         "agotadas": [
+          "A",
           "B",
           "C",
           "D"
@@ -1373,9 +1373,6 @@
       "maxOpciones": {
         "E": 2
       },
-      "esperaOpciones": [
-        "A"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1856,27 +1853,6 @@
       "creado": 1790983107410
     },
     {
-      "id": "p_1790801699259",
-      "codigo": "96J6",
-      "name": "Candado/Alarma de motos y bicicletas de Pilas",
-      "cat": "Motos y Bicicletas",
-      "subcat": "",
-      "notes": "Candado de disco con alarma para motocicleta, candado antirrobo de seguridad para rueda de disco de motocicleta, sonido de alarma de 110 dB, para motocicletas ligeras, bicicletas, motocicletas y scooters.",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790801561/productos/vnj2xw8zekwu9noskula.jpg",
-      "precioUSD": 18,
-      "precioCUP": 17640,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1790801699260
-    },
-    {
       "id": "p_1781707937680",
       "codigo": "ECQJ",
       "name": "Candado/Alarma de Motos y Bicicletas Recargable",
@@ -2007,31 +1983,6 @@
       },
       "envioGratis": true,
       "creado": 1788234125684
-    },
-    {
-      "id": "p_1791729019839",
-      "codigo": "GHDW",
-      "name": "Cesto de ropa Premium",
-      "cat": "Hogar y Limpieza",
-      "subcat": "",
-      "notes": "Cesto de tela de alta calidad y Súper Gran Capacidad. Agarraderas metálicas",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791728837/productos/la1c8t3m8fmm5pybllmq.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1791729019839,
-      "estrellas": {
-        "prom": 5,
-        "n": 1
-      }
     },
     {
       "id": "p_1785528271738",
@@ -2959,8 +2910,8 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417047/productos/oht5hiomac923k81ham8.jpg",
-      "precioUSD": 4,
-      "precioCUP": 3920,
+      "precioUSD": 3,
+      "precioCUP": 2940,
       "moneda": "usd",
       "enOferta": true,
       "destacado": false,
@@ -2986,8 +2937,8 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417101/productos/uzgc7zgmzepgc4u1o58s.jpg",
-      "precioUSD": 4.2,
-      "precioCUP": 4116,
+      "precioUSD": 3,
+      "precioCUP": 2940,
       "moneda": "usd",
       "enOferta": true,
       "destacado": false,
@@ -3034,16 +2985,18 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579899/productos/wi99qfg62hfeafximz5u.jpg",
-      "precioUSD": 1.5,
-      "precioCUP": 1470,
+      "precioUSD": 1,
+      "precioCUP": 980,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1796580066368
+      "creado": 1796580066368,
+      "precioNormalUSD": 1.5,
+      "precioNormalCUP": 1470
     },
     {
       "id": "p_1796496295750",
@@ -3053,8 +3006,8 @@
       "subcat": "",
       "notes": "Requiere 2 pilas AA no incluídas. Mide 3m de largo. Variedad de funciones a elección",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796496109/productos/nclr2nguofpu8yervwbz.jpg",
-      "precioUSD": 8,
-      "precioCUP": 7840,
+      "precioUSD": 7,
+      "precioCUP": 6860,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
@@ -3112,10 +3065,10 @@
       "subcat": "",
       "notes": "6 metros de largo. Alimentación por pilas AA no incluídas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796571910/productos/zyvyunwmnkh8yps5axyl.jpg",
-      "precioUSD": 9,
-      "precioCUP": 8820,
+      "precioUSD": 7,
+      "precioCUP": 6860,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -3123,7 +3076,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1796572096571
+      "creado": 1796572096571,
+      "precioNormalUSD": 9,
+      "precioNormalCUP": 8820
     },
     {
       "id": "p_1796515626432",
@@ -3133,10 +3088,10 @@
       "subcat": "",
       "notes": "Alimentación por USB no requiere pilas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796515227/productos/mflyqty4ihnx5iqaecuy.jpg",
-      "precioUSD": 18,
-      "precioCUP": 17640,
+      "precioUSD": 13,
+      "precioCUP": 12740,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796515230/productos/iqndptmt5ogbrhz5y3dr.jpg",
@@ -3148,7 +3103,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1796515626432
+      "creado": 1796515626432,
+      "precioNormalUSD": 18,
+      "precioNormalCUP": 17640
     },
     {
       "id": "p_1796571586668",
@@ -3158,10 +3115,10 @@
       "subcat": "",
       "notes": "6 metros de largo. Alimentación por pilas AA no incluidas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579085/productos/socwnk4gadgolpfntgt6.jpg",
-      "precioUSD": 9,
-      "precioCUP": 8820,
+      "precioUSD": 7,
+      "precioCUP": 6860,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796572757/productos/fy5pnpc6cymyjh5utxsy.jpg",
@@ -3185,7 +3142,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1796571586669
+      "creado": 1796571586669,
+      "precioNormalUSD": 9,
+      "precioNormalCUP": 8820
     },
     {
       "id": "p_1796513835893",
@@ -3195,10 +3154,10 @@
       "subcat": "",
       "notes": "Mide 13 metros de largo. Alimentación por USB, no requiere pilas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796513479/productos/rqk55c3mcoaflytmnn5e.jpg",
-      "precioUSD": 12,
-      "precioCUP": 11760,
+      "precioUSD": 10,
+      "precioCUP": 9800,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796513575/productos/vw70u8r0qgxre7upzwcb.jpg",
@@ -3223,7 +3182,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1796513835893
+      "creado": 1796513835893,
+      "precioNormalUSD": 12,
+      "precioNormalCUP": 11760
     },
     {
       "id": "p_1796571780555",
@@ -3233,10 +3194,10 @@
       "subcat": "",
       "notes": "6 metros de largo. Alimentación por pilas AA no incluídas",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796571613/productos/uh9y7oipttzdjft4iwvn.jpg",
-      "precioUSD": 9,
-      "precioCUP": 8820,
+      "precioUSD": 7,
+      "precioCUP": 6860,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796571616/productos/v0wukbzn9hfh9rpysnuf.jpg"
@@ -3247,7 +3208,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1796571780555
+      "creado": 1796571780555,
+      "precioNormalUSD": 9,
+      "precioNormalCUP": 8820
     },
     {
       "id": "p_1792886712538",
@@ -3795,10 +3758,10 @@
       "subcat": "",
       "notes": "El paquete contiene 5 accesorios útiles para el cuidado diario de las uñas tanto en casa como para uso profesional",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792621290/productos/dgibanohmulvz9kbnuwr.jpg",
-      "precioUSD": 2,
-      "precioCUP": 1960,
+      "precioUSD": 1.5,
+      "precioCUP": 1470,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "colecciones": [
         "regalar"
@@ -3820,7 +3783,9 @@
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
-      "creado": 1792621415401
+      "creado": 1792621415401,
+      "precioNormalUSD": 2,
+      "precioNormalCUP": 1960
     },
     {
       "id": "p_1790714894835",
@@ -4859,6 +4824,38 @@
       "creado": 1785183311846
     },
     {
+      "id": "p_1798253434118",
+      "codigo": "5SPU",
+      "name": "Ositas de juguete",
+      "cat": "Niños y Escuela",
+      "subcat": "",
+      "notes": "Ositas rígidas de aproximadamente 12cm. Textura lanuda imitación peluche",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798252823/productos/rusnd4zh7n5gp95z381x.jpg",
+      "precioUSD": 1,
+      "precioCUP": 980,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "ROSA",
+          "MORADO"
+        ]
+      },
+      "maxOpciones": {
+        "ROSA": 6,
+        "MORADO": 8
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1798253434118
+    },
+    {
       "id": "p_1794450502682",
       "codigo": "4ZYB",
       "name": "Oxímetro",
@@ -5079,10 +5076,10 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417465/productos/efykumxmydcnmlkoxw8n.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
+      "precioUSD": 6,
+      "precioCUP": 5880,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -5090,7 +5087,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1793417570266
+      "creado": 1793417570266,
+      "precioNormalUSD": 7,
+      "precioNormalCUP": 6860
     },
     {
       "id": "p_1793417523428",
@@ -5100,10 +5099,10 @@
       "subcat": "",
       "notes": "",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793417415/productos/nglpjjowkysxg9tbx2b4.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
+      "precioUSD": 6,
+      "precioCUP": 5880,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -5111,7 +5110,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1793417523428
+      "creado": 1793417523428,
+      "precioNormalUSD": 7,
+      "precioNormalCUP": 6860
     },
     {
       "id": "p_1792791923752",
@@ -6428,49 +6429,6 @@
       },
       "envioGratis": true,
       "creado": 1791837295509
-    },
-    {
-      "id": "p_1796706734153",
-      "codigo": "MPVZ",
-      "name": "Pulover de hombre \"New York\"",
-      "cat": "Pulóveres y Ropa de Hombre",
-      "subcat": "",
-      "notes": "Tela de alta calidad. Poliéster elastizado. La tela que se lava mil veces y continúa exactamente como nueva. La mejor adquisición para completar el outfit de cualquier ocasión",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706468/productos/frc9cfssdlczcf3tdyvh.jpg",
-      "precioUSD": 5,
-      "precioCUP": 4900,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706469/productos/qbqlttgaqqnnxqlx0vcp.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706473/productos/wqa7jva3a2xgglynhwjl.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color",
-          "Talla"
-        ],
-        "opciones": [
-          "GRIS / S"
-        ],
-        "agotadas": [
-          "NEGRO / S",
-          "NEGRO / M",
-          "NEGRO / L",
-          "GRIS / M",
-          "GRIS / L"
-        ]
-      },
-      "maxOpciones": {
-        "GRIS / S": 1
-      },
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1796706734153
     },
     {
       "id": "p_1796765731190",
@@ -7798,11 +7756,11 @@
     "ETBN",
     "T4RY",
     "MEQW",
+    "ZWHX",
     "38KS",
     "7VDV",
     "KLNL",
     "MY9U",
-    "ZWHX",
     "29UZ",
     "A9ZJ"
   ],
@@ -8067,6 +8025,12 @@
       "esperando": 3
     },
     {
+      "codigo": "96J6",
+      "name": "Candado/Alarma de motos y bicicletas de Pilas",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790801561/productos/vnj2xw8zekwu9noskula.jpg",
+      "cat": "Motos y Bicicletas"
+    },
+    {
       "codigo": "JAVN",
       "name": "Cargador de batería",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787438078/productos/kupn88b6jblzymggz1td.jpg",
@@ -8084,6 +8048,12 @@
       "name": "Cesta organizadora",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788842125/productos/le7zv3buhoescjdcu4em.jpg",
       "cat": "Muebles y Organizadores"
+    },
+    {
+      "codigo": "GHDW",
+      "name": "Cesto de ropa Premium",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791728837/productos/la1c8t3m8fmm5pybllmq.jpg",
+      "cat": "Hogar y Limpieza"
     },
     {
       "codigo": "49N3",
@@ -8914,6 +8884,12 @@
       "cat": "Pulóveres y Ropa de Hombre"
     },
     {
+      "codigo": "MPVZ",
+      "name": "Pulover de hombre \"New York\"",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796706468/productos/frc9cfssdlczcf3tdyvh.jpg",
+      "cat": "Pulóveres y Ropa de Hombre"
+    },
+    {
       "codigo": "WLKK",
       "name": "Pulover de hombre 1",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789240533/productos/qcwfdts5ddd82zcwp1bv.jpg",
@@ -9262,15 +9238,6 @@
     }
   ],
   "opiniones": {
-    "GHDW": [
-      {
-        "nombre": "Lazarita",
-        "e": 5,
-        "t": "Muy práctico y de buena calidad, además de grande!",
-        "f": "2026-12-02",
-        "v": true
-      }
-    ],
     "PBNJ": [
       {
         "nombre": "Cliente",
