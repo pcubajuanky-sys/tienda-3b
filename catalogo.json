@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T01:52:52.520Z",
+  "generado": "2026-12-27T04:00:09.308Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4780,6 +4780,27 @@
       "precioNormalCUP": 7840
     },
     {
+      "id": "p_1788897814510",
+      "codigo": "GTZK",
+      "name": "Mueble de puertas 5 pisos",
+      "cat": "Muebles y Organizadores",
+      "subcat": "",
+      "notes": "Mueble con rueditas, y puertas con imanes para mejor cierre. Ideal organizador para cualquier lugar de la casa, tanto habitaciones,cocina, baño,oficina,etc...",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788897736/productos/tiyjgnltdqhxewtva8zb.jpg",
+      "precioUSD": 50,
+      "precioCUP": 49000,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1788897814510
+    },
+    {
       "id": "p_1784914843855",
       "codigo": "E8WV",
       "name": "Nebulizador",
@@ -6345,10 +6366,10 @@
       "subcat": "",
       "notes": "Plancha antiadherente para hacer barquillos,tabaquitos, cesticas y demás.",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789488621/productos/ruwvkfvlywf73grlk01m.jpg",
-      "precioUSD": 30,
-      "precioCUP": 29400,
+      "precioUSD": 28.5,
+      "precioCUP": 27930,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792356818/productos/gipz8bvnsfpghb0tbphk.jpg",
@@ -6361,7 +6382,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1789488822597
+      "creado": 1789488822597,
+      "precioNormalUSD": 30,
+      "precioNormalCUP": 29400
     },
     {
       "id": "p_1782343083267",
@@ -7489,19 +7512,17 @@
       "subcat": "",
       "notes": "Tomacorrientes de 20A Maxima Calidad Ideal para súper consumo,no se derriten",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791079338/productos/cfkfobz84waxqznqhbq2.jpg",
-      "precioUSD": 2.85,
-      "precioCUP": 2793,
+      "precioUSD": 3,
+      "precioCUP": 2940,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1780346613571,
-      "precioNormalUSD": 3,
-      "precioNormalCUP": 2940
+      "creado": 1780346613571
     },
     {
       "id": "p_1788541433924",
@@ -8300,7 +8321,8 @@
       "codigo": "8UHU",
       "name": "Estera para el Gym",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782340028/productos/cihevmtaeacp4ciyvmas.jpg",
-      "cat": "Salud y Gym"
+      "cat": "Salud y Gym",
+      "esperando": 1
     },
     {
       "codigo": "C825",
@@ -8679,13 +8701,6 @@
       "name": "Mueble de puertas 3 pisos",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788897774/productos/unvimltpxn8k3vfrvqoh.jpg",
       "cat": "Muebles y Organizadores"
-    },
-    {
-      "codigo": "GTZK",
-      "name": "Mueble de puertas 5 pisos",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788897736/productos/tiyjgnltdqhxewtva8zb.jpg",
-      "cat": "Muebles y Organizadores",
-      "esperando": 3
     },
     {
       "codigo": "24PU",
@@ -9321,8 +9336,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "YRGG",
-    "hasta": 1798344000000
+    "codigo": "MNJC",
+    "hasta": 1798430400000
   },
   "cupones": {
     "visibles": [],
