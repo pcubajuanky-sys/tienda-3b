@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T21:03:17.316Z",
+  "generado": "2026-12-27T22:38:34.752Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -326,6 +326,7 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-26|t3",
+        "2026-12-28|t1",
         "2026-12-28|t2"
       ]
     }
@@ -1034,7 +1035,7 @@
       },
       "maxOpciones": {
         "NEGRO / B": 5,
-        "BEIGE / B": 4
+        "BEIGE / B": 3
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5329,7 +5330,7 @@
         ]
       },
       "maxOpciones": {
-        "FLOR": 5,
+        "FLOR": 4,
         "CÍRCULO": 5
       },
       "envio": {
@@ -8263,7 +8264,8 @@
       "codigo": "EPM9",
       "name": "Bolso bandolera mostaza",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785182905/productos/fnzafrosko3h4nehplug.jpg",
-      "cat": "Calzado y Bolsos"
+      "cat": "Calzado y Bolsos",
+      "esperando": 1
     },
     {
       "codigo": "EMGB",
@@ -8495,7 +8497,7 @@
       "name": "Desodorante de piedra de alumbre",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
       "cat": "Belleza y Cuidado",
-      "esperando": 2
+      "esperando": 3
     },
     {
       "codigo": "D5Q2",
