@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T01:07:52.478Z",
+  "generado": "2026-12-27T01:42:52.558Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1250,7 +1250,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558146/productos/yve3nvqjpn2upln7mwxf.jpg"
       ],
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -3506,16 +3506,15 @@
           "Diseño"
         ],
         "opciones": [
-          "ELEFANTE",
+          "ELEFANTE"
+        ],
+        "agotadas": [
           "COCODRILO"
         ]
       },
       "maxOpciones": {
         "ELEFANTE": 2
       },
-      "esperaOpciones": [
-        "COCODRILO"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6041,7 +6040,6 @@
           "F",
           "G",
           "H",
-          "J",
           "K",
           "L",
           "M",
@@ -6051,6 +6049,7 @@
           "S"
         ],
         "agotadas": [
+          "J",
           "O"
         ]
       },
@@ -6070,9 +6069,6 @@
         "R": 1,
         "S": 2
       },
-      "esperaOpciones": [
-        "J"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7130,11 +7126,11 @@
         "NEGRO / 36 37": 2,
         "NEGRO / 38 39": 1,
         "MARRÓN / 36 37": 2,
-        "BLANCO / 38 39": 1
+        "BLANCO / 36 37": 1,
+        "BLANCO / 38 39": 2
       },
       "esperaOpciones": [
-        "MARRÓN / 38 39",
-        "BLANCO / 36 37"
+        "MARRÓN / 38 39"
       ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -7862,13 +7858,13 @@
     "ETBN",
     "T4RY",
     "FWZY",
+    "38KS",
     "MEQW",
     "ZWHX",
-    "38KS",
     "7VDV",
+    "A9ZJ",
     "KLNL",
-    "MY9U",
-    "29UZ"
+    "MY9U"
   ],
   "agotados": [
     {
