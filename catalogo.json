@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T16:13:13.913Z",
+  "generado": "2026-12-27T17:33:14.371Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5536,7 +5536,7 @@
       },
       "maxOpciones": {
         "ROJO": 3,
-        "ROSA": 6,
+        "ROSA": 5,
         "MORADO": 3,
         "AZUL": 4,
         "VERDE": 7,
@@ -7623,7 +7623,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791860137/productos/jnfvkqarlunnquccmbwt.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791860156/productos/sqeqow9ztynt5p5wisyh.jpg"
       ],
-      "max": 6,
+      "max": 8,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
