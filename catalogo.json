@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T17:33:14.371Z",
+  "generado": "2026-12-27T18:38:15.885Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -639,6 +639,11 @@
         "id": "apollo-de-celular-tipo-tripode",
         "nombre": "apollo de celular Tipo trípode",
         "lb": 0.3
+      },
+      {
+        "id": "fregona-sencilla",
+        "nombre": "fregona sencilla",
+        "lb": 1.5
       }
     ],
     "ejemplos": [
@@ -994,6 +999,50 @@
       "creado": 1789489796373
     },
     {
+      "id": "p_1788814692844",
+      "codigo": "C76G",
+      "name": "Ajustador invisible sin tirantes",
+      "cat": "Ropa Interior",
+      "subcat": "",
+      "notes": "Útil e imprescindible prenda, reutilizable y comoda. Brinda un soporte muy estético a pechos sin importar talla,forma o edad.Colores disponibles, beige y negro.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
+      "precioUSD": 2,
+      "precioCUP": 1960,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794082991/productos/eg46ndosac3s44krsrdd.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333671/productos/yb9dh5clwqyxqldo5zm1.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333679/productos/ahgsneise4kcu0ibw9w5.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333684/productos/goad7n8wluovjsjo4lvw.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Diseño"
+        ],
+        "opciones": [
+          "NEGRO / B",
+          "BEIGE / B"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / B": 5,
+        "BEIGE / B": 4
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1788814692844,
+      "regreso": 1796340508117.5183,
+      "estrellas": {
+        "prom": 5,
+        "n": 1
+      }
+    },
+    {
       "id": "p_1796331967773",
       "codigo": "BHNR",
       "name": "Alarma con sensor de movimiento y panel solar",
@@ -1258,6 +1307,32 @@
       },
       "envioGratis": true,
       "creado": 1796158191181
+    },
+    {
+      "id": "p_1798396628711",
+      "codigo": "DH64",
+      "name": "Auriculares Imperdibles",
+      "cat": "Celulares y Audio",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798396429/productos/g0oprmurggnhhmowrt1o.jpg",
+      "precioUSD": 7,
+      "precioCUP": 6860,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798396433/productos/xilbq7rjimk07x3egnqu.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798396457/productos/g9t1w3314zczpdkij3nj.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798396466/productos/spvk8zrxbsxhjnus5nee.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798396628711
     },
     {
       "id": "p_1786923820539",
@@ -2247,6 +2322,27 @@
       "creado": 1795062786203
     },
     {
+      "id": "p_1788150804465",
+      "codigo": "EC4V",
+      "name": "Conjunto de 2 forros de asientos",
+      "cat": "Motos y Bicicletas",
+      "subcat": "",
+      "notes": "El conjunto consta de una malla negra de asiento de moto y un forro color aluminio que repele el agua y el sol",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788150599/productos/fgyzktdzuinxtzxbjmg0.jpg",
+      "precioUSD": 6,
+      "precioCUP": 5880,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1788150804470
+    },
+    {
       "id": "p_1797179842428",
       "codigo": "NPGR",
       "name": "Conjunto de 5 Carpetas plásticas",
@@ -2804,6 +2900,33 @@
       },
       "envioGratis": true,
       "creado": 1795127511541
+    },
+    {
+      "id": "p_1798393990644",
+      "codigo": "D7BY",
+      "name": "Friega sueltos",
+      "cat": "Hogar y Limpieza",
+      "subcat": "",
+      "notes": "incluye 4 repuestos\nFriegue el piso sin doblar su espalda,sin dañar sus uñas y sin ensuciar sus manos. Son todas ventajas",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798394382/productos/hsbwzuprjblhjgq6pwnq.jpg",
+      "precioUSD": 20,
+      "precioCUP": 19600,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798394388/productos/cdnykokx9qhqtpdwxrga.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798394392/productos/uqwxz2gjk3jwif96nlov.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798394399/productos/hfgtsjembmsz59ey7wfs.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798394405/productos/otb2feov03kdwpag0z98.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798393990644
     },
     {
       "id": "p_1785957866193",
@@ -3544,7 +3667,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450851/productos/awo1p9njjlmbjuucki0t.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450864/productos/zeuyvnnyokggwendberf.jpg"
       ],
-      "max": 1,
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -4866,7 +4989,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888689/productos/wpwovneswqhshtcahb3j.jpg"
       ],
-      "max": 4,
+      "max": 9,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -5127,6 +5250,42 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1780620222381
+    },
+    {
+      "id": "p_1792975727964",
+      "codigo": "SEDP",
+      "name": "Paquete de 10 pezoneras desechables",
+      "cat": "Ropa Interior",
+      "subcat": "",
+      "notes": "El paquete consta de 10 unidades,o sea, 5 pares.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792975590/productos/zkdutmn8psiyrxylpfpv.jpg",
+      "precioUSD": 1,
+      "precioCUP": 980,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792975613/productos/jzzjjtm2coru4kc106wt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1792975618/productos/ipdl6jesibop1wrlf0da.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Diseño"
+        ],
+        "opciones": [
+          "FLOR",
+          "CÍRCULO"
+        ]
+      },
+      "maxOpciones": {
+        "FLOR": 5,
+        "CÍRCULO": 5
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1792975727964
     },
     {
       "id": "p_1781005769619",
@@ -5744,7 +5903,7 @@
       },
       "maxOpciones": {
         "CHOCOLATE CLARO": 1,
-        "BEIGE": 2
+        "BEIGE": 1
       },
       "esperaOpciones": [
         "CHOCOLATE"
@@ -7244,7 +7403,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794455015/productos/orzhkq0d40ew84wts20d.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794455030/productos/v09mbuoaxsnwrmtn0zoq.jpg"
       ],
-      "max": 9,
+      "max": 8,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7842,6 +8001,7 @@
   "masVendidos": [
     "Z9ND",
     "DATD",
+    "C76G",
     "ETBN",
     "T4RY",
     "FWZY",
@@ -7850,8 +8010,7 @@
     "ZWHX",
     "7VDV",
     "A9ZJ",
-    "KLNL",
-    "MY9U"
+    "KLNL"
   ],
   "agotados": [
     {
@@ -7904,13 +8063,6 @@
       "name": "Afeitadora electrica 3en1",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1795047144/productos/etebvh4vdfpm4svzbyz1.jpg",
       "cat": "Barbería"
-    },
-    {
-      "codigo": "C76G",
-      "name": "Ajustador invisible sin tirantes",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333657/productos/ysnnbeypd4cedjk31sba.jpg",
-      "cat": "Ropa Interior",
-      "esperando": 4
     },
     {
       "codigo": "EJBN",
@@ -8206,12 +8358,6 @@
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1787501728/productos/eh3psubx3a0fzqndvqk4.jpg",
       "cat": "Relojes y Prendas",
       "esperando": 1
-    },
-    {
-      "codigo": "EC4V",
-      "name": "Conjunto de 2 forros de asientos",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788150599/productos/fgyzktdzuinxtzxbjmg0.jpg",
-      "cat": "Motos y Bicicletas"
     },
     {
       "codigo": "ZBGL",
@@ -8784,12 +8930,6 @@
       "cat": "Cabello"
     },
     {
-      "codigo": "SEDP",
-      "name": "Paquete de 20 pezoneras desechables",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792975590/productos/zkdutmn8psiyrxylpfpv.jpg",
-      "cat": "Ropa Interior"
-    },
-    {
       "codigo": "2XN8",
       "name": "Paquete de 25 florecitas tipo Piojitos",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792851192/productos/dtbzpo8iinyurnlekwha.jpg",
@@ -9310,6 +9450,15 @@
     }
   ],
   "opiniones": {
+    "C76G": [
+      {
+        "nombre": "Cliente",
+        "e": 5,
+        "t": "",
+        "f": "2026-12-09",
+        "v": false
+      }
+    ],
     "PBNJ": [
       {
         "nombre": "Cliente",
