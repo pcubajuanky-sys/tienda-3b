@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T14:39:27.857Z",
+  "generado": "2026-12-28T14:39:51.691Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1015,6 +1015,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Ropa Interior",
+        "Ropa de Mujer"
+      ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794082991/productos/eg46ndosac3s44krsrdd.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796333671/productos/yb9dh5clwqyxqldo5zm1.jpg",
