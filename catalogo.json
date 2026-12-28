@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T14:40:17.476Z",
+  "generado": "2026-12-28T14:40:38.707Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1088,6 +1088,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Ferretería y Seguridad",
+        "Hogar y Limpieza"
+      ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791861153/productos/fq3kfhciqxzputkxgkcr.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791861189/productos/p8le721er1pxu07hxvbm.jpg",
