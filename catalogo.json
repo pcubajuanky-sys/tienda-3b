@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T00:38:17.386Z",
+  "generado": "2026-12-28T00:43:35.575Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -326,7 +326,6 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-26|t3",
-        "2026-12-28|t1",
         "2026-12-28|t2"
       ]
     }
@@ -9529,7 +9528,7 @@
         "e": 5,
         "t": "Muy prácticas y cómodas ...muchas gracias x sus servicios ✨✨🤗",
         "f": "2026-12-03",
-        "v": false
+        "v": true
       }
     ]
   },
