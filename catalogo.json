@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T14:40:38.707Z",
+  "generado": "2026-12-28T14:53:53.860Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1761,44 +1761,6 @@
       },
       "envioGratis": true,
       "creado": 1795056605817
-    },
-    {
-      "id": "p_1785179891060",
-      "codigo": "426Q",
-      "name": "Bolso Bandolera",
-      "cat": "Calzado y Bolsos",
-      "subcat": "",
-      "notes": "Bolso Bandolera de Sarga Simple y Moderno, con Correa y Cierre de Cremallera. Nuevo y Trendy Bolso de Hombro Único, Ideal para Uso Diario y al Aire Libre",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797887938/productos/vifse9aixxxrv8yyscjk.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888134/productos/k7qpqoxoo5rtdgyyryvv.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888137/productos/izy9bxoi8mwl2k6ojfds.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888145/productos/g6gxzn7htksqzs4ixytm.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888149/productos/msvusdwcz5bq1lvetggz.jpg"
-      ],
-      "variantes": {
-        "ejes": [
-          "Color"
-        ],
-        "opciones": [
-          "BLANCO"
-        ],
-        "agotadas": [
-          "NEGRO"
-        ]
-      },
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1785179891064
     },
     {
       "id": "p_1790797351647",
@@ -8311,6 +8273,12 @@
       "name": "Bolsas de malla de nailón con cremallera",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785180400/productos/m4mufoxnbeo8nqvjmage.jpg",
       "cat": "Muebles y Organizadores"
+    },
+    {
+      "codigo": "426Q",
+      "name": "Bolso Bandolera",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797887938/productos/vifse9aixxxrv8yyscjk.jpg",
+      "cat": "Calzado y Bolsos"
     },
     {
       "codigo": "EPM9",
