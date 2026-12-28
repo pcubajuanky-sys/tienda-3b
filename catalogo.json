@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T23:39:06.372Z",
+  "generado": "2026-12-28T23:54:06.341Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3198,7 +3198,7 @@
         ]
       },
       "maxOpciones": {
-        "DORADO": 3,
+        "DORADO": 2,
         "ROJO CON VIOLETA": 8
       },
       "envio": {
@@ -5741,11 +5741,13 @@
       "maxOpciones": {
         "A": 1,
         "C": 1,
-        "E": 1,
         "G": 1,
-        "K": 1,
-        "N": 1
+        "K": 1
       },
+      "esperaOpciones": [
+        "E",
+        "N"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5765,7 +5767,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 5,
+      "max": 4,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8003,13 +8005,13 @@
     "C76G",
     "ETBN",
     "T4RY",
+    "KLNL",
     "FWZY",
     "ZWHX",
     "38KS",
     "7VDV",
     "MEQW",
-    "29UZ",
-    "A9ZJ"
+    "29UZ"
   ],
   "agotados": [
     {
