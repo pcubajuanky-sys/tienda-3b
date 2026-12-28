@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T02:03:21.432Z",
+  "generado": "2026-12-28T02:18:52.112Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -325,7 +325,8 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-26|t3"
+        "2026-12-26|t3",
+        "2026-12-28|t1"
       ]
     }
   },
@@ -1507,7 +1508,7 @@
         ]
       },
       "maxOpciones": {
-        "E": 2
+        "E": 1
       },
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -1998,6 +1999,10 @@
       "moneda": "usd",
       "enOferta": true,
       "destacado": true,
+      "cats": [
+        "Motos y Bicicletas",
+        "Ferretería y Seguridad"
+      ],
       "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -2828,6 +2833,11 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Salud y Gym",
+        "Ropa Interior",
+        "Ropa de Mujer"
+      ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062008/productos/mutmn0cahuwzhv8galig.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1795062012/productos/duilvem1m8kil2kb6hsw.jpg",
@@ -3888,6 +3898,11 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Barbería",
+        "Belleza y Cuidado",
+        "Electrodomésticos"
+      ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513264/productos/rn5zhmr1zho139dm8qrp.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1794513278/productos/azigiffyqf3331ajjbnm.jpg",
@@ -4625,6 +4640,11 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Decoración y Fiestas",
+        "Hogar y Limpieza",
+        "Niños y Escuela"
+      ],
       "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
@@ -4651,6 +4671,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Electrodomésticos",
+        "Hogar y Limpieza"
+      ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791870947/productos/bv24wn9avfesp9hd7rmw.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1791870968/productos/dncpe9fphgc8v6bxtxby.jpg",
@@ -4689,6 +4713,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Electrodomésticos",
+        "Cocina"
+      ],
       "colecciones": [
         "apagones"
       ],
@@ -5018,6 +5046,11 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Muebles y Organizadores",
+        "Calzado y Bolsos",
+        "Hogar y Limpieza"
+      ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797888689/productos/wpwovneswqhshtcahb3j.jpg"
       ],
@@ -5975,6 +6008,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Motos y Bicicletas",
+        "Pulóveres y Ropa de Hombre"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7161,6 +7198,10 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
+      "cats": [
+        "Niños y Escuela",
+        "Relojes y Prendas"
+      ],
       "colecciones": [
         "regalar"
       ],
@@ -9376,7 +9417,7 @@
       "codigo": "7W2G",
       "name": "Secador de pelo iónico de 1875W para salón profesional",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1792340203/productos/dgx1nkuhaansb4rmo93y.jpg",
-      "cat": "Cabello"
+      "cat": "Barbería"
     },
     {
       "codigo": "QW78",
