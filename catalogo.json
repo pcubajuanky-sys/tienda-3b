@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T00:18:17.306Z",
+  "generado": "2026-12-28T00:38:17.386Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2970,7 +2970,7 @@
       "maxOpciones": {
         "A": 3,
         "B": 4,
-        "D": 6
+        "D": 7
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5803,14 +5803,12 @@
       },
       "maxOpciones": {
         "A": 1,
+        "C": 1,
         "E": 1,
         "G": 1,
         "K": 1,
         "N": 1
       },
-      "esperaOpciones": [
-        "C"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -5951,21 +5949,18 @@
           "Color"
         ],
         "opciones": [
-          "CHOCOLATE",
           "CHOCOLATE CLARO",
           "BEIGE"
         ],
         "agotadas": [
-          "NEGRO"
+          "NEGRO",
+          "CHOCOLATE"
         ]
       },
       "maxOpciones": {
         "CHOCOLATE CLARO": 1,
         "BEIGE": 1
       },
-      "esperaOpciones": [
-        "CHOCOLATE"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8058,8 +8053,8 @@
     "Z9ND",
     "DATD",
     "C76G",
-    "ETBN",
     "T4RY",
+    "ETBN",
     "FWZY",
     "38KS",
     "MEQW",
@@ -8501,7 +8496,7 @@
       "name": "Desodorante de piedra de alumbre",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
       "cat": "Belleza y Cuidado",
-      "esperando": 4
+      "esperando": 5
     },
     {
       "codigo": "D5Q2",
