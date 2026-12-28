@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T16:38:55.828Z",
+  "generado": "2026-12-28T17:03:55.864Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3631,35 +3631,6 @@
       },
       "envioGratis": true,
       "creado": 1793502722172
-    },
-    {
-      "id": "p_1794450995208",
-      "codigo": "KTHZ",
-      "name": "Kit completo de SkinCare",
-      "cat": "Belleza y Cuidado",
-      "subcat": "",
-      "notes": "¡Lleva tu rutina de colágeno a donde vayas! ✈️✨\nDescubre el Travel Set de Colágeno SADOER: el kit completo y compacto que cabe en tu bolso y te da una piel suave, hidratada y luminosa en cualquier destino. 💖🧴\nIncluye:\nCleanser (30 g) 🧼\nFace Toner (30 ml) 💧\nFace Lotion (30 ml) 🌿\nFace Serum ✨\nCream 💮\nFácil de llevar. Fácil de usar. 👜\nSigue el orden perfecto:\nCleanser → Toner → Lotion → Serum → Cream 🔄\nFórmula con colágeno que limpia, tonifica, hidrata, nutre y sella la humedad. Ideal para viajes, el gym o el día a día. 🌍💪\nPiel radiante… ¡incluso de viaje! 🌟\nConsigue el tuyo y siente la diferencia SADOER. 🛍️💫",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450841/productos/beybcg6ssh6h9pgqjrgx.jpg",
-      "precioUSD": 14,
-      "precioCUP": 13720,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "colecciones": [
-        "regalar"
-      ],
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450843/productos/oexeeu7oho07wk58ouaw.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450851/productos/awo1p9njjlmbjuucki0t.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450864/productos/zeuyvnnyokggwendberf.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1794450995208
     },
     {
       "id": "p_1791140326794",
@@ -8708,6 +8679,12 @@
       "name": "Juego de 5 Calderos de acero inoxidable",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791143110/productos/pn03og4qehjxbqxyxqpn.jpg",
       "cat": "Cocina"
+    },
+    {
+      "codigo": "KTHZ",
+      "name": "Kit completo de SkinCare",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1794450841/productos/beybcg6ssh6h9pgqjrgx.jpg",
+      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "LMQ8",
