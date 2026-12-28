@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T00:43:35.575Z",
+  "generado": "2026-12-28T00:48:17.379Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -325,8 +325,7 @@
       "avisoSinEntrega": "Los domingos no hacemos entregas: empezamos el {Lunes} a las {9.00 am}.",
       "otroHorario": false,
       "llenos": [
-        "2026-12-26|t3",
-        "2026-12-28|t2"
+        "2026-12-26|t3"
       ]
     }
   },
@@ -1153,7 +1152,7 @@
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1798316712/productos/ml5kjgdb5jue8a4ngvok.jpg"
       ],
-      "max": 5,
+      "max": 6,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -1305,7 +1304,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158055/productos/jymvtqqcijtjk8ifxeyy.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558146/productos/yve3nvqjpn2upln7mwxf.jpg"
       ],
-      "max": 2,
+      "max": 3,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8052,8 +8051,8 @@
     "Z9ND",
     "DATD",
     "C76G",
-    "T4RY",
     "ETBN",
+    "T4RY",
     "FWZY",
     "38KS",
     "MEQW",
