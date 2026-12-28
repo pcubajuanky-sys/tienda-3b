@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T23:04:05.577Z",
+  "generado": "2026-12-28T23:14:05.600Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1362,12 +1362,12 @@
           "COCO",
           "ALOE",
           "ROSA",
-          "CAFÉ",
-          "MENTA"
+          "CAFÉ"
         ],
         "agotadas": [
           "VAINILLA",
-          "CEREZA"
+          "CEREZA",
+          "MENTA"
         ]
       },
       "maxOpciones": {
@@ -1379,9 +1379,6 @@
         "ROSA": 3,
         "CAFÉ": 6
       },
-      "esperaOpciones": [
-        "MENTA"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
