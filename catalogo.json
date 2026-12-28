@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T18:43:57.126Z",
+  "generado": "2026-12-28T19:03:57.336Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -103,18 +103,6 @@
     {
       "code": "5CFUK",
       "nombre": "Dalia Sosa Hernández"
-    },
-    {
-      "code": "7KPGR",
-      "nombre": "Diade"
-    },
-    {
-      "code": "T64JQ",
-      "nombre": "Yurisleisi Calzado Rondón"
-    },
-    {
-      "code": "RFWV6",
-      "nombre": "Rachel Martinez Alarcon"
     },
     {
       "code": "KVKRN",
@@ -942,7 +930,7 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "espera": true,
+      "max": 1,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2344,7 +2332,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558487/productos/hfmmpnx4w8feumc4d09k.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558490/productos/to32xx1nwbs3wo17gooo.jpg"
       ],
-      "max": 4,
+      "max": 5,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2893,84 +2881,6 @@
       },
       "envioGratis": true,
       "creado": 1798483126035
-    },
-    {
-      "id": "p_1798483134417",
-      "codigo": "Q8EL",
-      "name": "Fogón de queroseno",
-      "cat": "Cocina",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
-      "precioUSD": 24,
-      "precioCUP": 23520,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
-      ],
-      "max": 2,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1798483134417
-    },
-    {
-      "id": "p_1798483178310",
-      "codigo": "2QT4",
-      "name": "Fogón de queroseno",
-      "cat": "Cocina",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
-      "precioUSD": 24,
-      "precioCUP": 23520,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
-      ],
-      "max": 2,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1798483178310
-    },
-    {
-      "id": "p_1798483178729",
-      "codigo": "L3AU",
-      "name": "Fogón de queroseno",
-      "cat": "Cocina",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
-      "precioUSD": 24,
-      "precioCUP": 23520,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
-      ],
-      "max": 2,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1798483178729
     },
     {
       "id": "p_1795127511541",
