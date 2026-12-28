@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T14:39:51.691Z",
+  "generado": "2026-12-28T14:40:17.476Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3490,6 +3490,11 @@
       "moneda": "usd",
       "enOferta": false,
       "destacado": true,
+      "cats": [
+        "Electrodomésticos",
+        "Hogar y Limpieza",
+        "Belleza y Cuidado"
+      ],
       "colecciones": [
         "regalar"
       ],
