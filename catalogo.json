@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T00:03:17.213Z",
+  "generado": "2026-12-28T00:18:17.306Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1376,12 +1376,14 @@
         "MELOCOTÓN": 1,
         "MANGO": 2,
         "LIMÓN": 7,
-        "COCO": 8,
+        "COCO": 7,
         "ALOE": 4,
         "ROSA": 3,
-        "CAFÉ": 6,
-        "MENTA": 1
+        "CAFÉ": 6
       },
+      "esperaOpciones": [
+        "MENTA"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7367,12 +7369,10 @@
         "NEGRO / 36 37": 2,
         "NEGRO / 38 39": 1,
         "MARRÓN / 36 37": 2,
+        "MARRÓN / 38 39": 1,
         "BLANCO / 36 37": 1,
         "BLANCO / 38 39": 2
       },
-      "esperaOpciones": [
-        "MARRÓN / 38 39"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
