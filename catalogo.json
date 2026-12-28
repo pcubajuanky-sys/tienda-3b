@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T18:35:08.504Z",
+  "generado": "2026-12-28T18:43:57.126Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -645,6 +645,11 @@
         "id": "mini-bocina-bluetooth",
         "nombre": "mini bocina Bluetooth",
         "lb": 0.4
+      },
+      {
+        "id": "fogon-de-queroseno",
+        "nombre": "fogón de queroseno",
+        "lb": 2.2
       }
     ],
     "ejemplos": [
@@ -1033,9 +1038,11 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO / B": 5,
-        "BEIGE / B": 1
+        "NEGRO / B": 4
       },
+      "esperaOpciones": [
+        "BEIGE / B"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -2860,6 +2867,110 @@
       },
       "envioGratis": true,
       "creado": 1791632060761
+    },
+    {
+      "id": "p_1798483126035",
+      "codigo": "ZXUZ",
+      "name": "Fogón de queroseno",
+      "cat": "Cocina",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
+      "precioUSD": 24,
+      "precioCUP": 23520,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798483126035
+    },
+    {
+      "id": "p_1798483134417",
+      "codigo": "Q8EL",
+      "name": "Fogón de queroseno",
+      "cat": "Cocina",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
+      "precioUSD": 24,
+      "precioCUP": 23520,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798483134417
+    },
+    {
+      "id": "p_1798483178310",
+      "codigo": "2QT4",
+      "name": "Fogón de queroseno",
+      "cat": "Cocina",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
+      "precioUSD": 24,
+      "precioCUP": 23520,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798483178310
+    },
+    {
+      "id": "p_1798483178729",
+      "codigo": "L3AU",
+      "name": "Fogón de queroseno",
+      "cat": "Cocina",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
+      "precioUSD": 24,
+      "precioCUP": 23520,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
+      ],
+      "max": 2,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798483178729
     },
     {
       "id": "p_1795127511541",
