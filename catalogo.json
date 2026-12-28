@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T03:44:18.011Z",
+  "generado": "2026-12-28T04:00:59.625Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6610,10 +6610,10 @@
       "subcat": "",
       "notes": "Plancha antiadherente para hacer barquillos,tabaquitos, cesticas y demás.",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789488621/productos/ruwvkfvlywf73grlk01m.jpg",
-      "precioUSD": 28.5,
-      "precioCUP": 27930,
+      "precioUSD": 30,
+      "precioCUP": 29400,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792356818/productos/gipz8bvnsfpghb0tbphk.jpg",
@@ -6626,9 +6626,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1789488822597,
-      "precioNormalUSD": 30,
-      "precioNormalCUP": 29400
+      "creado": 1789488822597
     },
     {
       "id": "p_1782343083267",
@@ -7779,10 +7777,10 @@
       "subcat": "",
       "notes": "Máxima calidad y utilidad. Alcanza un alto de 1 metro. Mando a distancia",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973093/productos/kb27ihy8suvhkomxwexd.jpg",
-      "precioUSD": 7,
-      "precioCUP": 6860,
+      "precioUSD": 6.65,
+      "precioCUP": 6517,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973097/productos/izk6adhnmnh8fbj5pheb.jpg",
@@ -7796,7 +7794,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1788541433924
+      "creado": 1788541433924,
+      "precioNormalUSD": 7,
+      "precioNormalCUP": 6860
     },
     {
       "id": "p_1797974178554",
@@ -9568,8 +9568,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "MNJC",
-    "hasta": 1798430400000
+    "codigo": "D95V",
+    "hasta": 1798516800000
   },
   "cupones": {
     "visibles": [],
