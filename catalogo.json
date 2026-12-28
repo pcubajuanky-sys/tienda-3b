@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T18:18:57.035Z",
+  "generado": "2026-12-28T18:28:57.052Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4228,33 +4228,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1788314424331
-    },
-    {
-      "id": "p_1797545291744",
-      "codigo": "DJ7F",
-      "name": "Llave mezcladora de acero inoxidable",
-      "cat": "Ferretería y Seguridad",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557992/productos/tmelvgzltprny8sel6fb.jpg",
-      "precioUSD": 35,
-      "precioCUP": 34300,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557999/productos/vhjhggptntlanvahrhci.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558005/productos/tcdnddcnluigaevfkh7t.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558012/productos/oe4b8rayon0bsrgto6rt.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797558020/productos/kpqxylevudgcbpfhnxxx.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1797545291744
     },
     {
       "id": "p_1788036490389",
@@ -8779,6 +8752,12 @@
       "name": "Lija de pies recargable",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1790796551/productos/kwe7fu2g8pws8phgffcr.jpg",
       "cat": "Belleza y Cuidado"
+    },
+    {
+      "codigo": "DJ7F",
+      "name": "Llave mezcladora de acero inoxidable",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557992/productos/tmelvgzltprny8sel6fb.jpg",
+      "cat": "Ferretería y Seguridad"
     },
     {
       "codigo": "65R4",
