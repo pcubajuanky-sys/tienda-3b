@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798467850140,
+  "generado": 1798492029571,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,25 @@
     }
   ],
   "items": [
+    {
+      "codigo": "QZDW",
+      "nombre": "Camiseta De Fútbol Real Madrid Local",
+      "precio": 23,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "Real Madrid Local - Bellingham Talla M",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798491888/particulares/qniu1uwzzlitd5nswfo5.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798491888/particulares/g6nc7frvadkhwrebow2g.jpg"
+      ],
+      "creado": 1798491890014,
+      "publicado": 1798492026592,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "R5NQ",
       "nombre": "Conjunto de vestidos de salir",
