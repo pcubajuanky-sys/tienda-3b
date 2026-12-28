@@ -202,13 +202,21 @@ function limpiarFallback(img) {
 
 // ── Filtro y búsqueda ──
 
+// Categorías de un producto: principal + secundarias publicadas (`cats`). Los
+// productos sin `cats` siguen funcionando igual con su `cat` de siempre.
+function catsDe(p) {
+  const c = Array.isArray(p && p.cats) ? p.cats.filter(Boolean) : [];
+  if (c.length) return c;
+  return p && p.cat ? [p.cat] : [];
+}
+
 function visibles() {
   const lista = (CAT.items || []).filter((p) => {
     if (filtroOferta && !p.enOferta) return false;
-    if (!filtroOferta && filtroCat && p.cat !== filtroCat) return false;
+    if (!filtroOferta && filtroCat && !catsDe(p).includes(filtroCat)) return false;
     if (soloFavoritos && favoritos.indexOf(p.id) === -1) return false;
     if (!busqueda.trim()) return true;
-    return window.Buscar.coincide(p.name + ' ' + p.notes + ' ' + p.subcat + ' ' + p.cat, busqueda, p.name + ' ' + p.subcat);
+    return window.Buscar.coincide(p.name + ' ' + p.notes + ' ' + p.subcat + ' ' + catsDe(p).join(' '), busqueda, p.name + ' ' + p.subcat);
   });
   return window.Orden.filtrarPrecio(lista, rangoPrecio);
 }
@@ -229,7 +237,7 @@ function renderFiltroPill() {
   if (!activo) return;
   const texto = filtroOferta
     ? `🏷️ Ofertas (${items.filter((p) => p.enOferta).length})`
-    : `${filtroCat} (${items.filter((p) => p.cat === filtroCat).length})`;
+    : `${filtroCat} (${items.filter((p) => catsDe(p).includes(filtroCat)).length})`;
   document.getElementById('filtro-pill-texto').textContent = texto;
   pill.setAttribute('aria-label', `Quitar filtro: ${texto}`);
 }
@@ -267,7 +275,7 @@ function mosaicoFotos(items) {
 }
 
 function itemsDeCategoria(catName) {
-  return (CAT.items || []).filter((p) => p.cat === catName);
+  return (CAT.items || []).filter((p) => catsDe(p).includes(catName));
 }
 
 function itemsEnOferta() {
@@ -332,7 +340,7 @@ function renderCategorias3D() {
   // una categoría que se queda sin productos desaparece de la tira: es lo mismo que hace
   // `cats` cuando una categoría está vacía, y evita que se pueda entrar a una nada.
   const items = window.Orden.filtrar(CAT.items || [], soloEnvioGratis);
-  const cats = (CAT.categorias || []).filter((c) => items.some((p) => p.cat === c.n));
+  const cats = (CAT.categorias || []).filter((c) => items.some((p) => catsDe(p).includes(c.n)));
   const nOfertas = items.filter((p) => p.enOferta).length;
   const totalTarjetas = (nOfertas === 0 ? 0 : 1) + cats.length;
 
@@ -353,7 +361,7 @@ function renderCategorias3D() {
   })();
 
   const tarjetasCat = cats.map((c) => {
-    const n = items.filter((p) => p.cat === c.n).length;
+    const n = items.filter((p) => catsDe(p).includes(c.n)).length;
     const activo = !filtroOferta && filtroCat === c.n;
     const marcador = escapeHtml(c.e || c.n.charAt(0).toUpperCase());
     return `<button class="cat3d ${activo ? 'on' : ''}" type="button" data-cat="${escapeHtml(c.n)}" aria-pressed="${activo}">` +
@@ -1589,7 +1597,7 @@ function mostrarDetalle(id) {
   document.getElementById('modal-img').setAttribute('onerror', 'imgFallback(this)');
   galeriaFotos = window.Galeria.fotosDe(p);
   pintarGaleria(0);
-  document.getElementById('modal-cat').textContent = p.cat || '';
+  document.getElementById('modal-cat').textContent = catsDe(p).join(' · ');
   document.getElementById('modal-nombre').textContent = p.name;
   document.getElementById('modal-desc').textContent = p.notes || '';
   document.getElementById('modal-precio').innerHTML = precioHtml(p, true) +
@@ -3371,7 +3379,7 @@ function enviarPorWhatsApp(ev) {
 function renderHero() {
   const items = (CAT.items || []).filter((p) => esCloudinary(p.photo));
   const porCategoria = new Map();
-  items.forEach((p) => { if (!porCategoria.has(p.cat)) porCategoria.set(p.cat, p); });
+  items.forEach((p) => { for (const c of catsDe(p)) if (!porCategoria.has(c)) porCategoria.set(c, p); });
   let elegidos = Array.from(porCategoria.values());
   if (elegidos.length < 12) {
     for (const p of items) {
