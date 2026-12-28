@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T11:48:51.568Z",
+  "generado": "2026-12-28T14:23:53.783Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1778,8 +1778,10 @@
           "Color"
         ],
         "opciones": [
-          "NEGRO",
           "BLANCO"
+        ],
+        "agotadas": [
+          "NEGRO"
         ]
       },
       "espera": true,
@@ -8090,9 +8092,9 @@
     "ETBN",
     "T4RY",
     "FWZY",
+    "ZWHX",
     "38KS",
     "MEQW",
-    "ZWHX",
     "29UZ",
     "7VDV",
     "A9ZJ"
