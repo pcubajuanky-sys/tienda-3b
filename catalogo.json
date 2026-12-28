@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T19:17:07.222Z",
+  "generado": "2026-12-28T20:44:02.530Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -310,7 +310,6 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-28|t1",
-        "2026-12-28|t2",
         "2026-12-28|t3"
       ]
     }
@@ -2642,32 +2641,6 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1789256890851
-    },
-    {
-      "id": "p_1797545187926",
-      "codigo": "JHKT",
-      "name": "Ducha de acero inoxidable y doble cabezal",
-      "cat": "Ferretería y Seguridad",
-      "subcat": "",
-      "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557941/productos/mcryjuhcvdqb5klcpwiu.jpg",
-      "precioUSD": 25,
-      "precioCUP": 24500,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557949/productos/cny0kxs8bsyw6zwwrijq.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557959/productos/hfp6wxlwgfowholtexbt.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557968/productos/pe8px0un7uskjsydilfl.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1797545187926
     },
     {
       "id": "p_1785733992043",
@@ -8030,8 +8003,8 @@
   "masVendidos": [
     "Z9ND",
     "DATD",
-    "C76G",
     "ETBN",
+    "C76G",
     "T4RY",
     "FWZY",
     "ZWHX",
@@ -8481,6 +8454,12 @@
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796586647/productos/xlfxmwbmzmx95lmni40t.jpg",
       "cat": "Belleza y Cuidado",
       "esperando": 5
+    },
+    {
+      "codigo": "JHKT",
+      "name": "Ducha de acero inoxidable y doble cabezal",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797557941/productos/mcryjuhcvdqb5klcpwiu.jpg",
+      "cat": "Ferretería y Seguridad"
     },
     {
       "codigo": "D5Q2",
