@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798492029571,
+  "generado": 1798497080160,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,26 @@
     }
   ],
   "items": [
+    {
+      "codigo": "J5LZ",
+      "nombre": "Camiseta del Barcelona Local",
+      "precio": 23,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "Barcelona Local - Pedri Talla L",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798496935/particulares/vd8gbp6sfj7ksbqdl5fx.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798496935/particulares/lyi4ipndvt4yegbjkn7w.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798496935/particulares/bsdnxwa0unproyr6evp2.jpg"
+      ],
+      "creado": 1798496935776,
+      "publicado": 1798497075037,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "QZDW",
       "nombre": "Camiseta De Fútbol Real Madrid Local",
