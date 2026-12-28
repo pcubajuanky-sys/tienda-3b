@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T09:18:49.298Z",
+  "generado": "2026-12-28T11:08:51.415Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1033,7 +1033,7 @@
       },
       "maxOpciones": {
         "NEGRO / B": 5,
-        "BEIGE / B": 3
+        "BEIGE / B": 2
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5363,7 +5363,7 @@
         ]
       },
       "maxOpciones": {
-        "FLOR": 4,
+        "FLOR": 3,
         "CÍRCULO": 5
       },
       "envio": {
