@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T00:48:36.590Z",
+  "generado": "2026-12-28T00:58:17.348Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1783,9 +1783,11 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 1,
-        "BLANCO": 1
+        "NEGRO": 1
       },
+      "esperaOpciones": [
+        "BLANCO"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6969,20 +6971,19 @@
           "NEGRO / M",
           "NEGRO / L",
           "BLANCO / S",
-          "BLANCO / M",
           "BLANCO / L"
+        ],
+        "agotadas": [
+          "BLANCO / M"
         ]
       },
       "maxOpciones": {
         "NEGRO / S": 1,
         "NEGRO / M": 1,
         "NEGRO / L": 1,
-        "BLANCO / S": 1
+        "BLANCO / S": 1,
+        "BLANCO / L": 1
       },
-      "esperaOpciones": [
-        "BLANCO / M",
-        "BLANCO / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8057,9 +8058,9 @@
     "38KS",
     "MEQW",
     "ZWHX",
+    "29UZ",
     "7VDV",
-    "A9ZJ",
-    "KLNL"
+    "A9ZJ"
   ],
   "agotados": [
     {
