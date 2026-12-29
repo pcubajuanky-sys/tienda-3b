@@ -1,88 +1,30 @@
-{
+﻿{
   "rewrites": [
-    {
-      "source": "/p/:codigo",
-      "destination": "/api/producto?c=:codigo"
-    },
-    {
-      "source": "/c/:slug",
-      "destination": "/api/vitrina?tipo=c&slug=:slug"
-    },
-    {
-      "source": "/v/:slug",
-      "destination": "/api/vitrina?tipo=v&slug=:slug"
-    },
-    {
-      "source": "/vende",
-      "destination": "/vende.html"
-    },
-    {
-      "source": "/mercadito",
-      "destination": "/mercadito.html"
-    },
-    {
-      "source": "/mercadito/mis-anuncios",
-      "destination": "/mis-anuncios.html"
-    },
-    {
-      "source": "/particulares",
-      "destination": "/mercadito.html"
-    },
-    {
-      "source": "/qvapay",
-      "destination": "/qvapay.html"
-    },
-    {
-      "source": "/qvapay/pago/exito",
-      "destination": "/qvapay.html?pago=exito"
-    },
-    {
-      "source": "/qvapay/pago/cancelado",
-      "destination": "/qvapay.html?pago=cancelado"
-    },
-    {
-      "source": "/taxi",
-      "destination": "/taxi.html"
-    },
-    {
-      "source": "/electripower",
-      "destination": "/electripower.html"
-    },
-    {
-      "source": "/electricpower",
-      "destination": "/electripower.html"
-    },
-    {
-      "source": "/delmar",
-      "destination": "/delmar.html"
-    },
-    {
-      "source": "/((?!.*\\.).*)",
-      "destination": "/index.html"
-    }
+    { "source": "/p/:codigo", "destination": "/api/producto?c=:codigo" },
+    { "source": "/vende", "destination": "/vende.html" },
+    { "source": "/mercadito", "destination": "/mercadito.html" },
+    { "source": "/mercadito/mis-anuncios", "destination": "/mis-anuncios.html" },
+    { "source": "/particulares", "destination": "/mercadito.html" },
+    { "source": "/qvapay", "destination": "/qvapay.html" },
+    { "source": "/qvapay/pago/exito", "destination": "/qvapay.html?pago=exito" },
+    { "source": "/qvapay/pago/cancelado", "destination": "/qvapay.html?pago=cancelado" },
+    { "source": "/taxi", "destination": "/taxi.html" },
+    { "source": "/electripower", "destination": "/electripower.html" },
+    { "source": "/electricpower", "destination": "/electripower.html" },
+    { "source": "/delmar", "destination": "/delmar.html" },
+    { "source": "/((?!.*\\.).*)", "destination": "/index.html" }
   ],
   "functions": {
-    "api/producto.js": {
-      "includeFiles": "{index.html,electripower.html,delmar.html,catalogo.json}"
-    },
-    "api/vende.js": {
-      "includeFiles": "vende-config.json"
-    },
-    "api/qvapay/invoice.js": {
-      "includeFiles": "{catalogo.json,qvapay-config.json}"
-    },
-    "api/qvapay/config.js": {
-      "includeFiles": "qvapay-config.json"
-    }
+    "api/producto.js": { "includeFiles": "{index.html,electripower.html,delmar.html,catalogo.json}" },
+    "api/vende.js": { "includeFiles": "vende-config.json" },
+    "api/qvapay/invoice.js": { "includeFiles": "{catalogo.json,qvapay-config.json}" },
+    "api/qvapay/config.js": { "includeFiles": "qvapay-config.json" }
   },
   "headers": [
     {
       "source": "/sw.js",
       "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-cache"
-        }
+        { "key": "Cache-Control", "value": "no-cache" }
       ]
     },
     {
