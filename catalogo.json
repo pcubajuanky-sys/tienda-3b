@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T05:40:53.661Z",
+  "generado": "2026-12-29T10:49:01.224Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -638,6 +638,11 @@
         "id": "fogon-de-queroseno",
         "nombre": "fogón de queroseno",
         "lb": 2.2
+      },
+      {
+        "id": "kit-de-3-aceites-esenciales",
+        "nombre": "kit de 3 aceites esenciales",
+        "lb": 0.45
       }
     ],
     "ejemplos": [
