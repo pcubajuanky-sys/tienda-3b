@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T23:54:06.341Z",
+  "generado": "2026-12-29T03:04:07.028Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5741,13 +5741,11 @@
       "maxOpciones": {
         "A": 1,
         "C": 1,
+        "E": 1,
         "G": 1,
-        "K": 1
+        "K": 1,
+        "N": 1
       },
-      "esperaOpciones": [
-        "E",
-        "N"
-      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -8176,7 +8174,7 @@
       "name": "Audífonos M46",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796158605/productos/eilbugsdl7dlbqpfa6pd.jpg",
       "cat": "Celulares y Audio",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "J97W",
