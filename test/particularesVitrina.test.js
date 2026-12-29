@@ -53,6 +53,7 @@ test('la vitrina manda el pedido al API y pide la zona', () => {
   assert.match(js, /p-zona/);
   assert.match(js, /zonasMensajeria/);
   assert.match(js, /estado\.ref/);
+  assert.match(js, /localStorage\.getItem\('ref'\)/);
   assert.match(html, /id="p-zona"/);
   assert.strictEqual(html.includes('ok-enlace'), false);
 });
@@ -74,6 +75,7 @@ test('la portada de la tienda enlaza 3B Mercadito junto a Taxi', () => {
   assert.strictEqual(fs.existsSync(path.join(RAIZ, 'particulares-acceso.js')), false);
   const ref = fs.readFileSync(path.join(RAIZ, 'mercadito-ref.js'), 'utf8');
   assert.match(ref, /get\('ref'\)/);
+  assert.match(ref, /localStorage\.getItem\('ref'\)/);
   assert.match(ref, /\/mercadito\?ref=/);
 });
 
@@ -180,4 +182,25 @@ test('la galería se cierra con X y con el atrás del móvil', () => {
 
 test('particulares-vitrina.js compila (sin ejecutarlo)', () => {
   assert.doesNotThrow(() => new vm.Script(js, { filename: 'particulares-vitrina.js' }));
+});
+
+test('la comisión de 3B es 5% y el total publicado con el gestor es 10%', () => {
+  const vende = fs.readFileSync(path.join(RAIZ, 'vende.html'), 'utf8');
+  const terminos = fs.readFileSync(path.join(RAIZ, 'terminos.html'), 'utf8');
+  const publico = JSON.parse(fs.readFileSync(path.join(RAIZ, 'particulares.json'), 'utf8'));
+  const config = JSON.parse(fs.readFileSync(path.join(RAIZ, 'vende-config.json'), 'utf8'));
+  assert.strictEqual(publico.comisionPct, 5);
+  assert.strictEqual(publico.gestorPct, 5);
+  assert.strictEqual(config.comisionPct, 5);
+  assert.match(html, /5% de servicio 3B \+ 5% del gestor/);
+  assert.match(vende, /<strong>10%<\/strong> \(5% de servicio 3B \+ 5% del gestor\)/);
+  assert.match(terminos, /<strong>10%<\/strong> del precio: 5% de servicio de 3B y 5% del gestor/);
+  assert.strictEqual(html.includes('15%'), false);
+  assert.strictEqual(vende.includes('15%'), false);
+  assert.strictEqual(terminos.includes('15%'), false);
+});
+
+test('la vitrina avisa que 3B no vende ni conoce el estado del artículo', () => {
+  assert.match(html, /No conocemos el estado real de los artículos/);
+  assert.match(html, /revísalos bien delante de la mensajera antes de pagar/);
 });

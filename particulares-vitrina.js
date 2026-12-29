@@ -797,7 +797,15 @@
         pintarTurnos();
 
         const params = new URLSearchParams(location.search);
-        estado.ref = String(params.get('ref') || '').trim().toUpperCase().slice(0, 12);
+        let ref = String(params.get('ref') || '').trim();
+        if (!ref) {
+          try { ref = String(localStorage.getItem('ref') || '').trim(); } catch (_) { ref = ''; }
+        }
+        ref = ref.toUpperCase();
+        estado.ref = /^[A-Z0-9]{2,12}$/.test(ref) ? ref : '';
+        if (estado.ref) {
+          try { localStorage.setItem('ref', estado.ref); } catch (_) { /* sin almacenamiento */ }
+        }
         const codigo = String(params.get('codigo') || '').trim().toUpperCase();
         if (estado.activo && codigo && porCodigo(codigo)) {
           abrirDetalle(codigo);

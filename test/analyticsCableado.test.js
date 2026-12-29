@@ -1,4 +1,4 @@
-﻿// test/analyticsCableado.test.js â€” analÃ­tica y botÃ³n de instalar conectados (2026-12-13).
+// test/analyticsCableado.test.js â€” analÃ­tica y botÃ³n de instalar conectados (2026-12-13).
 // Se corre desde la raÃ­z con: node --test
 const test = require('node:test');
 const assert = require('node:assert');
@@ -20,7 +20,7 @@ test('las tres cÃ¡scaras cargan analytics.js antes de app.js', () => {
 test('el service worker cachea analytics.js y subiÃ³ la versiÃ³n', () => {
   const sw = leer('sw.js');
   assert.ok(sw.includes("'/analytics.js'"), 'falta analytics.js en ARMAZON');
-  assert.ok(sw.includes("const CACHE = 'tienda-3b-v95'"));
+  assert.ok(sw.includes("const CACHE = 'tienda-3b-v96'"));
 });
 
 test('app.js mide producto, carrito, checkout, bÃºsquedas y compartir', () => {

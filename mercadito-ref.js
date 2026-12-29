@@ -5,9 +5,12 @@
   const enlace = document.getElementById('mundo-mercadito');
   if (!enlace) return;
   try {
-    const ref = new URLSearchParams(window.location.search).get('ref');
+    let ref = new URLSearchParams(window.location.search).get('ref');
+    if (!ref) {
+      try { ref = localStorage.getItem('ref'); } catch (_) { ref = ''; }
+    }
     if (ref && /^[A-Za-z0-9]{2,12}$/.test(ref)) {
       enlace.href = '/mercadito?ref=' + encodeURIComponent(ref.toUpperCase());
     }
-  } catch (_) { /* sin query válido se queda en la vitrina normal */ }
+  } catch (_) { /* sin referido válido se queda en la vitrina normal */ }
 })();
