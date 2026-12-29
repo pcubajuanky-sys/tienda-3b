@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T16:39:34.124Z",
+  "generado": "2026-12-29T16:44:34.957Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1032,7 +1032,9 @@
           "BEIGE / B"
         ]
       },
-      "espera": true,
+      "maxOpciones": {
+        "NEGRO / B": 3
+      },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -7967,16 +7969,16 @@
   "masVendidos": [
     "Z9ND",
     "DATD",
+    "C76G",
     "ETBN",
     "T4RY",
-    "KLNL",
     "FWZY",
+    "KLNL",
     "ZWHX",
     "38KS",
     "7VDV",
     "MEQW",
-    "29UZ",
-    "A9ZJ"
+    "29UZ"
   ],
   "agotados": [
     {
