@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T20:08:38.280Z",
+  "generado": "2026-12-29T20:09:16.172Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -7451,6 +7451,37 @@
       },
       "envioGratis": true,
       "creado": 1794060931787
+    },
+    {
+      "id": "p_1798574174788",
+      "codigo": "4K8G",
+      "name": "Sombrillas",
+      "cat": "Gafas y Accesorios",
+      "subcat": "",
+      "notes": "La mejor protección contra la lluvia o el Sol. Con sistema de expansión y recogida con solo un botón. Fácil de llevar, en una pequeña mochila o en un bolso ,por su pequeño tamaño al contraerse pero es amplia y espaciosa al expandirse. Tela protectora contra los gallos UV. Solo disponible en color negro",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798573862/productos/cczxgblvlbjvknabh8dh.jpg",
+      "precioUSD": 12,
+      "precioCUP": 11760,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "cats": [
+        "Gafas y Accesorios",
+        "Playa y Verano"
+      ],
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798573864/productos/piqmyoupfetxac2ecy9j.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798573871/productos/hzqpmrj1e1pvuiyb4jhd.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798573881/productos/z79pvv2i5yotyewm47xt.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798573886/productos/xjz1ei0ni29ie0lzbdeq.jpg"
+      ],
+      "max": 8,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798574174788
     },
     {
       "id": "p_1790975712067",
