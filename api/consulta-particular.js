@@ -171,7 +171,18 @@ function crearHandler(deps = {}) {
   };
 }
 
-module.exports = crearHandler();
+// Vercel Hobby permite 12 funciones y la tienda ya está en el tope: el comentario
+// se atiende desde ESTA función y la URL /api/comentario-particular llega por rewrite
+// con ?accion=comentario. _comentario-particular.js empieza por _ y no cuenta como función.
+const comentarioHandler = require('./_comentario-particular');
+const consultaHandler = crearHandler();
+
+module.exports = async function handler(req, res) {
+  if (req && req.query && req.query.accion === 'comentario') return comentarioHandler(req, res);
+  return consultaHandler(req, res);
+};
 module.exports.crearHandler = crearHandler;
 module.exports.validarConsulta = validarConsulta;
 module.exports.ipDe = ipDe;
+module.exports.crearComentario = comentarioHandler.crearHandler;
+module.exports.validarComentario = comentarioHandler.validarComentario;

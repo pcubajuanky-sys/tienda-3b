@@ -3,7 +3,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const { crearHandler: crearConsulta, validarConsulta } = require('../api/consulta-particular');
-const { crearHandler: crearComentario, validarComentario } = require('../api/comentario-particular');
+const { crearHandler: crearComentario, validarComentario } = require('../api/_comentario-particular');
 
 const ENV = { PARTICULARES_REPO: 'dueno/cola', PARTICULARES_TOKEN: 'ghp_token' };
 

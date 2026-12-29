@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/p/:codigo", "destination": "/api/producto?c=:codigo" },
+    { "source": "/api/comentario-particular", "destination": "/api/consulta-particular?accion=comentario" },
     { "source": "/c/:slug", "destination": "/api/producto?tipo=c&slug=:slug" },
     { "source": "/v/:slug", "destination": "/api/producto?tipo=v&slug=:slug" },
     { "source": "/vende", "destination": "/vende.html" },
