@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798498424375,
+  "generado": 1798513414580,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -92,6 +92,27 @@
     }
   ],
   "items": [
+    {
+      "codigo": "QS6V",
+      "nombre": "Shorts",
+      "precio": 5,
+      "moneda": "USD",
+      "cat": "Hogar",
+      "catId": "hogar",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños, Artemisa",
+      "descripcion": "Shorts excelente para playa o día caluroso , cortos y cómodos, disponibles en rosa y azul",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798513270/particulares/uyu7p0flrm0upd9ihjqh.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798513270/particulares/vhrk5zlojaon2pulaj8i.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798513270/particulares/x2b8tx5gq8vxrmys6tjk.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798513270/particulares/ozoo9noqhm0k0krrdm8m.jpg"
+      ],
+      "creado": 1798513271635,
+      "publicado": 1798513412312,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "J5LZ",
       "nombre": "Camiseta del Barcelona Local",
