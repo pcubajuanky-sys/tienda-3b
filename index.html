@@ -53,6 +53,7 @@
 {"@context":"https://schema.org","@type":"Store","name":"3B Store","url":"https://www.3bqba.com/","image":"https://www.3bqba.com/og-3b.jpg","logo":"https://www.3bqba.com/logo-3b.png","description":"Tienda online en San Antonio de los Baños: cuidado personal, hogar, electrodomésticos, ropa y más. Pedidos por WhatsApp.","address":{"@type":"PostalAddress","addressLocality":"San Antonio de los Baños","addressRegion":"Artemisa","addressCountry":"CU"},"currenciesAccepted":"CUP, USD","areaServed":"San Antonio de los Baños"}
 </script>
 <link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="vitrinas.css">
 </head>
 <body class="mundo-tienda">
 
@@ -263,6 +264,7 @@
   </section>
 
   <main class="wrap" id="catalogo">
+    <section id="vitrina-hero" class="vitrina-hero" hidden></section>
     <section id="oferta-dia" class="od" hidden aria-labelledby="od-titulo">
       <div class="od-card">
         <div class="od-foto"><img id="od-foto" src="" alt="" decoding="async"><span class="od-sello" id="od-sello"></span></div>
@@ -291,10 +293,12 @@
     <section id="col-regalar" class="recientes" hidden aria-labelledby="col-regalar-tit">
       <h2 id="col-regalar-tit" class="mv-titulo"></h2>
       <div class="completar-tira" id="col-regalar-tira"></div>
+      <a class="vitrina-link" href="/v/regalos">Ver todos los regalos →</a>
     </section>
     <section id="col-apagones" class="recientes" hidden aria-labelledby="col-apagones-tit">
       <h2 id="col-apagones-tit" class="mv-titulo"></h2>
       <div class="completar-tira" id="col-apagones-tira"></div>
+      <a class="vitrina-link" href="/v/apagones">Ver todo para los apagones →</a>
     </section>
     <section id="recientes" class="recientes" hidden aria-labelledby="recientes-titulo">
       <h2 id="recientes-titulo" class="mv-titulo">Vistos hace poco</h2>

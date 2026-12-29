@@ -1,0 +1,60 @@
+{
+  "categorias": {
+    "barberia": {
+      "nombre": "Barbería",
+      "titulo": "Barbería en 3B | Máquinas de pelar, kits y cuidado personal",
+      "descripcion": "Máquinas de pelar, kits de barbería y cuidado personal para tu barbería o para casa. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Barbería: máquinas, kits y cuidado para tu barbero",
+      "intro": "Máquinas de pelar, kits de barbería y productos de cuidado personal para trabajar o mantener tu estilo en casa. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "cabello": {
+      "nombre": "Cabello",
+      "titulo": "Cabello en 3B | Secadores, pellizcos, cintillos y cuidado diario",
+      "descripcion": "Secadores, pellizcos, cintillos, felpas y cuidado diario para tu pelo. Encuentra lo que necesitas y pide por WhatsApp o desde el carrito.",
+      "h1": "Todo para tu cabello",
+      "intro": "Secadores, pellizcos, cintillos, felpas y cuidado diario para tu pelo. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "celulares-y-audio": {
+      "nombre": "Celulares y Audio",
+      "titulo": "Celulares y Audio en 3B | Audífonos, tablets y accesorios",
+      "descripcion": "Audífonos, tablets, soportes, barras de sonido y accesorios para tus equipos. Precios en CUP y USD; revisas todo antes de pagar.",
+      "h1": "Celulares, audio y accesorios",
+      "intro": "Audífonos, tablets, soportes, barras de sonido y accesorios para tus equipos. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "hogar-y-limpieza": {
+      "nombre": "Hogar y Limpieza",
+      "titulo": "Hogar y Limpieza en 3B | Aspiradoras, organizadores y más",
+      "descripcion": "Aspiradoras, organizadores, esponjas, lámparas y artículos para ordenar y limpiar tu casa. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Hogar y limpieza",
+      "intro": "Aspiradoras, organizadores, esponjas, lámparas y artículos para ordenar y limpiar tu casa. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    }
+  },
+  "vitrinas": {
+    "regalos": {
+      "tipo": "coleccion",
+      "id": "regalar",
+      "nombre": "Regalos",
+      "titulo": "Regalos en 3B | Ideas para cumpleaños y fechas especiales",
+      "descripcion": "Ideas para regalar: productos de hogar, belleza, tecnología y detalles que se comparten bien. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Para regalar",
+      "intro": "Ideas para regalar: productos de hogar, belleza, tecnología y detalles que se comparten bien. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "apagones": {
+      "tipo": "coleccion",
+      "id": "apagones",
+      "nombre": "Para los apagones",
+      "titulo": "Para los apagones | Recargables y luces en 3B",
+      "descripcion": "Recargables, luces y artículos útiles para cuando se va la corriente. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Para los apagones",
+      "intro": "Recargables, luces y artículos útiles para cuando se va la corriente. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "ofertas": {
+      "tipo": "oferta",
+      "nombre": "Ofertas",
+      "titulo": "Ofertas de hoy en 3B | Precios rebajados",
+      "descripcion": "Productos con descuento vigente en 3B. El precio que ves es el que se aplica; las ofertas cambian y el catálogo se actualiza.",
+      "h1": "Ofertas de hoy",
+      "intro": "Productos con descuento vigente. El precio que ves es el que se aplica; las ofertas cambian y el catálogo se actualiza. Revisas todo delante de la mensajera antes de pagar."
+    }
+  }
+}

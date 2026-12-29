@@ -1,6 +1,8 @@
 {
   "rewrites": [
     { "source": "/p/:codigo", "destination": "/api/producto?c=:codigo" },
+    { "source": "/c/:slug", "destination": "/api/vitrina?tipo=c&slug=:slug" },
+    { "source": "/v/:slug", "destination": "/api/vitrina?tipo=v&slug=:slug" },
     { "source": "/vende", "destination": "/vende.html" },
     { "source": "/mercadito", "destination": "/mercadito.html" },
     { "source": "/mercadito/mis-anuncios", "destination": "/mis-anuncios.html" },
@@ -16,6 +18,7 @@
   ],
   "functions": {
     "api/producto.js": { "includeFiles": "{index.html,electripower.html,delmar.html,catalogo.json}" },
+    "api/vitrina.js": { "includeFiles": "{index.html,catalogo.json,vitrinas.json}" },
     "api/vende.js": { "includeFiles": "vende-config.json" },
     "api/qvapay/invoice.js": { "includeFiles": "{catalogo.json,qvapay-config.json}" },
     "api/qvapay/config.js": { "includeFiles": "qvapay-config.json" }

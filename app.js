@@ -37,6 +37,9 @@ function guardarRecientes() { try { localStorage.setItem(CLAVE_RECIENTES, JSON.s
 let gestorRecargo = null;   // el gestor cuyos precios se estan enseñando, si los hay
 let filtroCat = '';      // categoría activa ('' = todas)
 let filtroOferta = false;
+let filtroColeccion = '';   // vitrina de colección activa ('' = ninguna)
+let VITRINAS = { categorias: {}, vitrinas: {} };   // copy de /c/ y /v/ (vitrinas.json)
+let vitrinaActual = null;   // { tipo, slug, nombre, copy } cuando la página es una vitrina
 let ordenSel = 'az';          // criterio de orden elegido; 'az' es el de siempre
 let soloEnvioGratis = false;  // filtro de mensajería gratis incondicional
 let busqueda = '';
@@ -210,10 +213,90 @@ function catsDe(p) {
   return p && p.cat ? [p.cat] : [];
 }
 
+// ── Vitrinas /c/<categoría> y /v/<vitrina> (2026-12-29) ──
+function slugDeCategoria(nombre) {
+  return String(nombre || '').normalize('NFD').replace(/\p{Diacritic}/gu, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+}
+function refActual() {
+  try {
+    const r = new URLSearchParams(location.search).get('ref') || '';
+    return /^[A-Za-z0-9]{1,10}$/.test(r) ? r.toUpperCase() : '';
+  } catch (e) { return ''; }
+}
+function queryRef() { const r = refActual(); return r ? '?ref=' + encodeURIComponent(r) : ''; }
+function urlCategoria(nombre) {
+  const slug = slugDeCategoria(nombre);
+  return VITRINAS && VITRINAS.categorias && VITRINAS.categorias[slug] ? '/c/' + slug + queryRef() : '';
+}
+function aplicarRutaVitrina() {
+  const m = location.pathname.match(/^\/([cv])\/([^/]+)\/?$/);
+  if (!m) return;
+  const slug = decodeURIComponent(m[2]).toLowerCase();
+  if (m[1] === 'c') {
+    const cat = (CAT.categorias || []).find((c) => slugDeCategoria(c.n) === slug);
+    const copy = VITRINAS.categorias && VITRINAS.categorias[slug];
+    if (!cat || !copy) return;
+    filtroCat = cat.n; filtroOferta = false; filtroColeccion = '';
+    vitrinaActual = { tipo: 'categoria', slug, nombre: cat.n, copy };
+  } else {
+    const v = VITRINAS.vitrinas && VITRINAS.vitrinas[slug];
+    if (!v) return;
+    if (v.tipo === 'coleccion') { filtroColeccion = v.id; filtroCat = ''; filtroOferta = false; }
+    else if (v.tipo === 'oferta') { filtroOferta = true; filtroCat = ''; filtroColeccion = ''; }
+    vitrinaActual = { tipo: 'vitrina', slug, nombre: v.nombre, copy: v };
+  }
+  document.body.classList.add('modo-vitrina');
+}
+function irACategoria(nombre) {
+  const url = urlCategoria(nombre);
+  if (url) location.href = url; else setCat(nombre);
+}
+function irAVitrina(slug) {
+  if (VITRINAS.vitrinas && VITRINAS.vitrinas[slug]) location.href = '/v/' + slug + queryRef();
+  else setOferta();
+}
+function renderVitrina() {
+  const el = document.getElementById('vitrina-hero');
+  if (!el) return;
+  if (!vitrinaActual) { el.hidden = true; el.innerHTML = ''; return; }
+  const v = vitrinaActual; const c = v.copy || {};
+  el.hidden = false;
+  el.innerHTML = '<a class="vitrina-volver" href="/' + queryRef() + '">← Volver a la tienda</a>' +
+    '<p class="vitrina-kicker">' + (v.tipo === 'categoria' ? 'Categoría' : 'Vitrina') + '</p>' +
+    '<h1>' + escapeHtml(c.h1 || v.nombre) + '</h1>' +
+    '<p class="vitrina-intro">' + escapeHtml(c.intro || '') + '</p>' +
+    '<div class="vitrina-acciones"><a class="btn btn-primario" href="#grid">Ver productos</a>' +
+    '<button type="button" class="btn btn-suave" id="vitrina-compartir">Compartir vitrina</button>' +
+    '<button type="button" class="btn btn-suave" id="vitrina-copiar">Copiar enlace</button></div>' +
+    '<div class="vitrina-nota" id="vitrina-nota"></div>';
+  const b = document.getElementById('vitrina-compartir'); if (b) b.addEventListener('click', compartirVitrina);
+  const c2 = document.getElementById('vitrina-copiar'); if (c2) c2.addEventListener('click', copiarEnlaceVitrina);
+  metrica('vitrina_vista', { tipo: v.tipo, vitrina: v.slug });
+}
+function urlVitrinaActual() { return location.origin + location.pathname + queryRef(); }
+async function compartirVitrina() {
+  const url = urlVitrinaActual();
+  const texto = 'Mira ' + ((vitrinaActual && vitrinaActual.copy && vitrinaActual.copy.h1) || 'esta vitrina') + ' en 3B';
+  metrica('vitrina_compartir', { vitrina: vitrinaActual && vitrinaActual.slug });
+  try {
+    if (navigator.share) { await navigator.share({ title: document.title, text: texto, url }); return; }
+  } catch (e) { if (e && e.name === 'AbortError') return; }
+  window.open('https://wa.me/?text=' + encodeURIComponent(texto + ' ' + url), '_blank', 'noopener');
+}
+async function copiarEnlaceVitrina() {
+  const url = urlVitrinaActual();
+  const nota = document.getElementById('vitrina-nota');
+  metrica('vitrina_copiar', { vitrina: vitrinaActual && vitrinaActual.slug });
+  try { await navigator.clipboard.writeText(url); if (nota) nota.textContent = 'Enlace copiado: ' + url; }
+  catch (e) { window.prompt('Copia el enlace de la vitrina:', url); }
+}
+
 function visibles() {
   const lista = (CAT.items || []).filter((p) => {
     if (filtroOferta && !p.enOferta) return false;
     if (!filtroOferta && filtroCat && !catsDe(p).includes(filtroCat)) return false;
+    if (filtroColeccion && !(Array.isArray(p.colecciones) && p.colecciones.includes(filtroColeccion))) return false;
     if (soloFavoritos && favoritos.indexOf(p.id) === -1) return false;
     if (!busqueda.trim()) return true;
     return window.Buscar.coincide(p.name + ' ' + p.notes + ' ' + p.subcat + ' ' + catsDe(p).join(' '), busqueda, p.name + ' ' + p.subcat);
@@ -221,8 +304,8 @@ function visibles() {
   return window.Orden.filtrarPrecio(lista, rangoPrecio);
 }
 
-function setCat(n) { agotadosVerTodos = ''; filtroCat = n; filtroOferta = false; renderFiltroPill(); renderCategorias3D(); renderGrid(); }
-function setOferta() { agotadosVerTodos = ''; filtroOferta = true; filtroCat = ''; renderFiltroPill(); renderCategorias3D(); renderGrid(); }
+function setCat(n) { agotadosVerTodos = ''; filtroCat = n; filtroOferta = false; filtroColeccion = ''; renderFiltroPill(); renderCategorias3D(); renderGrid(); }
+function setOferta() { agotadosVerTodos = ''; filtroOferta = true; filtroCat = ''; filtroColeccion = ''; renderFiltroPill(); renderCategorias3D(); renderGrid(); }
 
 // Píldora de estado junto al encabezado de la parrilla: no es un menú, solo
 // dice qué filtro está puesto (si hay alguno) y deja quitarlo con la ✕.
@@ -879,7 +962,7 @@ function itemsSeleccion() {
 function renderSeleccion() {
   const sec = document.getElementById('seleccion-3b');
   if (!sec) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const seleccion = window.Orden.filtrar(itemsSeleccion(), soloEnvioGratis);
   const mostrar = !buscando && seleccion.length > 0;
   sec.hidden = !mostrar;
@@ -888,7 +971,7 @@ function renderSeleccion() {
 }
 
 function renderMasVendidos() {
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   // El chip de mensajería manda también aquí: con el filtro puesto, un carrusel de
   // productos que NO la llevan contradice lo que el cliente acaba de pedir. Si no queda
   // ninguno, la sección entera se esconde sola (lo decide `mostrar`, más abajo).
@@ -1001,7 +1084,7 @@ function renderRecientes() {
   const sec = document.getElementById('recientes');
   const tira = document.getElementById('recientes-tira');
   if (!sec || !tira || !CAT) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const prods = recientes.map(productoDe).filter(Boolean).slice(0, 10);
   const mostrar = !buscando && prods.length > 0;
   sec.hidden = !mostrar;
@@ -1049,7 +1132,7 @@ function tickOfertaDia() {
 function renderOfertaDia() {
   const sec = document.getElementById('oferta-dia');
   if (!sec || !CAT || !window.OfertaDia) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const v = buscando ? null : window.OfertaDia.vigente(CAT, ahoraCorregido());
   pararRelojOfertaDia();
   ofertaDiaActual = v;
@@ -1079,7 +1162,7 @@ function renderRegresos() {
   const sec = document.getElementById('regresos');
   const tira = document.getElementById('regresos-tira');
   if (!sec || !tira || !CAT) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const prods = buscando ? [] : (CAT.items || [])
     .filter((p) => p && Number(p.regreso) > 0)
     .sort((a, b) => Number(b.regreso) - Number(a.regreso))
@@ -1101,7 +1184,7 @@ function renderAgotadosDemanda() {
   const sec = document.getElementById('agotados-demanda');
   const tira = document.getElementById('agotados-demanda-tira');
   if (!sec || !tira || !CAT) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const prods = buscando ? [] : agotadosDeLaPagina().slice(0, 10);
   const mostrar = prods.length > 0;
   sec.hidden = !mostrar;
@@ -1123,7 +1206,7 @@ function renderNuevos() {
   const sec = document.getElementById('nuevos');
   const tira = document.getElementById('nuevos-tira');
   if (!sec || !tira || !CAT) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const prods = window.Novedades.lista(window.Orden.filtrar(CAT.items || [], soloEnvioGratis), Date.now());
   const mostrar = !buscando && prods.length >= 2;
   sec.hidden = !mostrar;
@@ -1141,7 +1224,7 @@ function renderNuevos() {
 // de cantidad. Solo existe en index.html: si el elemento no esta, no se pinta.
 function renderColecciones() {
   if (!CAT || !window.Colecciones) return;
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   const cols = buscando ? [] : window.Colecciones.deCatalogo({
     colecciones: CAT.colecciones,
     items: window.Orden.filtrar(CAT.items || [], soloEnvioGratis),
@@ -1231,7 +1314,7 @@ function pintarPregunta(termino) {
 
 function renderGrid() {
   const items = visibles();
-  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || soloFavoritos || rangoPrecio !== '';
+  const buscando = busqueda.trim() !== '' || filtroCat !== '' || filtroOferta || filtroColeccion !== '' || soloFavoritos || rangoPrecio !== '';
   // En la portada los productos de Selección 3B y Los más vendidos viven en sus
   // carruseles; aquí se omiten para no duplicar ids. Al buscar o filtrar no hay
   // carruseles, así que entran.
@@ -1597,7 +1680,11 @@ function mostrarDetalle(id) {
   document.getElementById('modal-img').setAttribute('onerror', 'imgFallback(this)');
   galeriaFotos = window.Galeria.fotosDe(p);
   pintarGaleria(0);
-  document.getElementById('modal-cat').textContent = catsDe(p).join(' · ');
+  const catsFicha = catsDe(p).map((c) => {
+    const u = urlCategoria(c);
+    return u ? '<a href="' + u + '">' + escapeHtml(c) + '</a>' : escapeHtml(c);
+  });
+  document.getElementById('modal-cat').innerHTML = catsFicha.join(' · ');
   document.getElementById('modal-nombre').textContent = p.name;
   document.getElementById('modal-desc').textContent = p.notes || '';
   document.getElementById('modal-precio').innerHTML = precioHtml(p, true) +
@@ -3534,6 +3621,11 @@ async function cargarCatalogo() {
     // despues (parrilla, buscador, ficha, relacionados, orden, carrito, tarjeta,
     // mensaje de WhatsApp) acierta sin saber que existen dos tiendas.
     if (window.Negocio) CAT = window.Negocio.aplicar(CAT, NEGOCIO);
+    try {
+      const rv = await fetch('vitrinas.json?v=' + Date.now());
+      if (rv.ok) VITRINAS = await rv.json();
+    } catch (e) { /* sin vitrinas.json: la tienda sigue funcionando sin páginas /c/ y /v/ */ }
+    aplicarRutaVitrina();
   } catch (err) {
     document.getElementById('skeleton').hidden = true;
     document.getElementById('error-carga').hidden = false;
@@ -3574,6 +3666,7 @@ async function cargarCatalogo() {
   renderCarrito();   // el aside lateral (≥1024px) no espera a que se abra el panel modal
   renderFiltroPill();
   renderCategorias3D();
+  renderVitrina();
   pintarGarantia();
   renderFaq();
   pintarPreguntarSocio();
@@ -3790,7 +3883,7 @@ async function iniciar() {
   document.getElementById('categorias-3d').addEventListener('click', (e) => {
     const btn = e.target.closest('.cat3d');
     if (!btn) return;
-    if (btn.dataset.oferta) setOferta(); else setCat(btn.dataset.cat);
+    if (btn.dataset.oferta) irAVitrina('ofertas'); else irACategoria(btn.dataset.cat);
     document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 
@@ -3799,10 +3892,11 @@ async function iniciar() {
     if (e.target.closest('#pie-comi')) abrirComisionista();
   });
 
-  document.getElementById('filtro-pill').addEventListener('click', () => setCat(''));
+  document.getElementById('filtro-pill').addEventListener('click', () => { if (vitrinaActual) location.href = '/' + queryRef(); else setCat(''); });
   document.getElementById('btn-cats-ver-todas').addEventListener('click', toggleCatsExpandidas);
 
   document.getElementById('btn-ver-todo').addEventListener('click', () => {
+    if (vitrinaActual) { location.href = '/' + queryRef(); return; }
     // El chip también se quita: el botón dice «Ver todo el catálogo» y con el filtro
     // puesto no enseñaría todo. El ORDEN elegido sí se conserva: es una preferencia del
     // cliente, no un filtro.
