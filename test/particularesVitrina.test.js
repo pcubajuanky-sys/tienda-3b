@@ -204,3 +204,8 @@ test('la vitrina avisa que 3B no vende ni conoce el estado del artículo', () =>
   assert.match(html, /No conocemos el estado real de los artículos/);
   assert.match(html, /revísalos bien delante de la mensajera antes de pagar/);
 });
+
+test('términos: si el comprador devuelve el artículo, la mensajería sí se paga', () => {
+  const terminos = fs.readFileSync(path.join(RAIZ, 'terminos.html'), 'utf8');
+  assert.match(terminos, /se devuelve y no se cobra el artículo; la mensajería sí se paga/);
+});
