@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798513414580,
+  "generado": 1798513618437,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -221,24 +221,6 @@
       ],
       "creado": 1798122864934,
       "publicado": 1798123010550,
-      "stockCantidad": 1,
-      "stockDisponible": 1
-    },
-    {
-      "codigo": "JC36",
-      "nombre": "Camara de seguridad",
-      "precio": 110,
-      "moneda": "USD",
-      "cat": "Otros",
-      "catId": "otros",
-      "estado": "nuevo",
-      "zona": "San Antonio de los Baños, Artemisa",
-      "descripcion": "Nueva en su caja, con panel solar, 360",
-      "fotos": [
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797961330/particulares/kbipbhvycvgamvi0ecsu.jpg"
-      ],
-      "creado": 1797961331118,
-      "publicado": 1797961460572,
       "stockCantidad": 1,
       "stockDisponible": 1
     },
