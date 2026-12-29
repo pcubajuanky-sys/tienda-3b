@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T05:38:23.242Z",
+  "generado": "2026-12-29T05:40:53.661Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3906,7 +3906,7 @@
       "id": "p_1798522702711",
       "codigo": "N8ZU",
       "name": "Kit de Romero para el cabello",
-      "cat": "Electrodomésticos",
+      "cat": "Cabello",
       "subcat": "",
       "notes": "Exelente kit de aceites escenciales, tónico y aplicadores para realizar una rutina de cuidado del cabello, tanto el cuerpo cabelludo como la extención de la hebra. A demás del cuidado, crecimiento y fortalecimiento de cejas y pestañas. Romero: \" el mejor aliado de tu cabello\"\nRutina asiática naturalista y sin contraindicaciones.",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798522586/productos/so3ocxxulyk9ff6idds6.jpg",
@@ -3916,8 +3916,8 @@
       "enOferta": false,
       "destacado": false,
       "cats": [
-        "Electrodomésticos",
-        "Cabello"
+        "Cabello",
+        "Belleza y Cuidado"
       ],
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1798522587/productos/kes4xyamokqfrv7sivg5.jpg",
