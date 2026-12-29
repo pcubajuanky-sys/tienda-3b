@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798513779598,
+  "generado": 1798517860436,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,25 @@
     }
   ],
   "items": [
+    {
+      "codigo": "CQC2",
+      "nombre": "Camiseta de Fútbol Real Madrid Visitante",
+      "precio": 23,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "Real Madrid Visitante - Bellingham Talla M",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798517703/particulares/mkur5mzttnagi5lykfcc.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798517703/particulares/zvnhe3kh7angfaxsfb9b.jpg"
+      ],
+      "creado": 1798517704247,
+      "publicado": 1798517857115,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "QS6V",
       "nombre": "Shorts",
