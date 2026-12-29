@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798513618437,
+  "generado": 1798513634478,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 10,
@@ -275,25 +275,6 @@
       ],
       "creado": 1797359950931,
       "publicado": 1797360048072,
-      "stockCantidad": 1,
-      "stockDisponible": 1
-    },
-    {
-      "codigo": "LV99",
-      "nombre": "Juguete lego",
-      "precio": 4500,
-      "moneda": "CUP",
-      "cat": "Juguetes",
-      "catId": "juguetes",
-      "estado": "usado",
-      "zona": "San Antonio de los baños",
-      "descripcion": "De uso pero como nuevo",
-      "fotos": [
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797359562/particulares/bh9wcnqovnpysjis3smv.jpg",
-        "https://res.cloudinary.com/w36zu0f9/image/upload/v1797359562/particulares/x9vrtkldohpyptzj1icz.jpg"
-      ],
-      "creado": 1797359563337,
-      "publicado": 1797359689158,
       "stockCantidad": 1,
       "stockDisponible": 1
     },
