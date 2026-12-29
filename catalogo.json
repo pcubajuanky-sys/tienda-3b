@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T18:09:07.553Z",
+  "generado": "2026-12-29T18:39:10.709Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -310,7 +310,8 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-28|t1",
-        "2026-12-28|t3"
+        "2026-12-28|t3",
+        "2026-12-29|t2"
       ]
     }
   },
@@ -4423,8 +4424,8 @@
         ]
       },
       "maxOpciones": {
-        "PLATEADO": 6,
-        "TORNASOL": 4
+        "PLATEADO": 5,
+        "TORNASOL": 3
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
