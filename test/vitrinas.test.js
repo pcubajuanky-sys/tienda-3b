@@ -41,15 +41,18 @@ test('la app carga vitrinas.json, aplica la ruta y usa el filtro de colección',
   assert.match(app, /body\.classList\.add\('modo-vitrina'\)/);
 });
 
-test('vercel y _redirects enrutan /c y /v a api/vitrina', () => {
+test('vercel y _redirects enrutan /c y /v a la funcion existente api/producto', () => {
   const rewrites = (vercel.rewrites || []).map((r) => r.source);
   assert.ok(rewrites.includes('/c/:slug'));
   assert.ok(rewrites.includes('/v/:slug'));
-  assert.ok(vercel.functions['api/vitrina.js'], 'falta la función api/vitrina.js');
+  const c = (vercel.rewrites || []).find((r) => r.source === '/c/:slug');
+  assert.strictEqual(c.destination, '/api/producto?tipo=c&slug=:slug');
+  assert.ok(!vercel.functions['api/vitrina.js'], 'no debe haber una función nueva: Vercel tiene tope');
+  assert.match(vercel.functions['api/producto.js'].includeFiles, /vitrinas\.json/);
 });
 
-test('api/vitrina devuelve HTML con SEO y OG de la vitrina', () => {
-  const handler = require(path.join(raiz, 'api', 'vitrina.js'));
+test('api/producto atiende las vitrinas con SEO y OG', () => {
+  const handler = require(path.join(raiz, 'api', 'producto.js'));
   function pedir(q) {
     let out = '', status = 200, loc = '';
     const headers = {};

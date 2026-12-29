@@ -12,5 +12,6 @@
 # La ruta /p/<codigo> NO tiene gemelo aqui: la sirve una funcion de Vercel
 # (api/producto.js) que inyecta las etiquetas og: del producto. Cloudflare Pages
 # necesitaria rehacerla como Pages Function en functions/p/[codigo].js.
-# Las vitrinas /c/<categoria> y /v/<vitrina> tampoco tienen gemelo: usan
-# api/vitrina.js para el SEO/OG; en Cloudflare harian falta Pages Functions.
+# Las vitrinas /c/<categoria> y /v/<vitrina> tampoco tienen gemelo: las atiende
+# api/producto.js (rewrite a /api/producto?tipo=...&slug=...); en Cloudflare harian
+# falta Pages Functions.

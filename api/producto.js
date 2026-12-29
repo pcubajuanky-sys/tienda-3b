@@ -10,6 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ogDeProducto, bloqueOg, marcaDe } = require('./_og');
+const vitrina = require('./_vitrina');
 
 const INICIO = '<!-- og:inicio -->';
 const FIN = '<!-- og:fin -->';
@@ -64,6 +65,11 @@ function limpio(v, re) {
 }
 
 module.exports = function handler(req, res) {
+  // Las vitrinas /c/<categoría> y /v/<vitrina> se atienden desde ESTA función:
+  // Vercel limita el número de funciones del plan y crear api/vitrina.js hacía
+  // fallar el build. api/_vitrina.js no cuenta como función (empieza por _).
+  const qv = consulta(req);
+  if (qv && (qv.tipo === 'c' || qv.tipo === 'v') && qv.slug) return vitrina(req, res);
   let html;
   try {
     html = pagina();
