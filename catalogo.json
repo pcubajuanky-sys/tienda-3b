@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T02:10:48.988Z",
+  "generado": "2026-12-30T04:00:33.923Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4994,10 +4994,10 @@
       "subcat": "",
       "notes": "Organizador Delgado (Madera) para Baño con Soporte para Papel Higiénico - Gabinete de Almacenamiento de PVC Blanco, Fácil de Montar, Adecuado para Espacios Estrechos, Ideal para Cocina/ Dormitorio/Sala de Estar/Sala de Comedor y Negocios, Estética Moderna, Diseño Minimalista",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785006024/productos/vajsqmfrccqjqcq1bydg.jpg",
-      "precioUSD": 36.1,
-      "precioCUP": 35378,
+      "precioUSD": 38,
+      "precioCUP": 37240,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -5005,9 +5005,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785006327470,
-      "precioNormalUSD": 38,
-      "precioNormalCUP": 37240
+      "creado": 1785006327470
     },
     {
       "id": "p_1785183311846",
@@ -6220,6 +6218,48 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1792966999877
+    },
+    {
+      "id": "p_1798597107010",
+      "codigo": "5RRV",
+      "name": "Pellizcos elegantes de perlas",
+      "cat": "Cabello",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798596815/productos/lmwoysjyjdeh0bbk8bkk.jpg",
+      "precioUSD": 2,
+      "precioCUP": 1960,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "cats": [
+        "Cabello",
+        "Gafas y Accesorios"
+      ],
+      "variantes": {
+        "ejes": [
+          "Diseño"
+        ],
+        "opciones": [
+          "LAZO",
+          "CORAZÓN",
+          "MEDIALUNA",
+          "ÓVALO",
+          "RECTÁNGULO"
+        ]
+      },
+      "maxOpciones": {
+        "LAZO": 3,
+        "CORAZÓN": 3,
+        "MEDIALUNA": 3,
+        "ÓVALO": 3,
+        "RECTÁNGULO": 6
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1798597107010
     },
     {
       "id": "p_1793409590973",
@@ -7673,17 +7713,19 @@
       "subcat": "",
       "notes": "Tomacorrientes de 20A Maxima Calidad Ideal para súper consumo,no se derriten",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791079338/productos/cfkfobz84waxqznqhbq2.jpg",
-      "precioUSD": 3,
-      "precioCUP": 2940,
+      "precioUSD": 2.85,
+      "precioCUP": 2793,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1780346613571
+      "creado": 1780346613571,
+      "precioNormalUSD": 3,
+      "precioNormalCUP": 2940
     },
     {
       "id": "p_1788541433924",
@@ -9526,8 +9568,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "V6QG",
-    "hasta": 1798603200000
+    "codigo": "YRGG",
+    "hasta": 1798689600000
   },
   "cupones": {
     "visibles": [],
