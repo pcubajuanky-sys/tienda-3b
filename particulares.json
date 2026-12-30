@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798517860436,
+  "generado": 1798590824365,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,26 @@
     }
   ],
   "items": [
+    {
+      "codigo": "MYMM",
+      "nombre": "Sandalias prácticas",
+      "precio": 8000,
+      "moneda": "CUP",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio",
+      "descripcion": "",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798590704/particulares/ffnp88gtz0bvs8opez8f.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798590704/particulares/psiywachir5zx3qrw9ld.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798590704/particulares/qotzu88ru7fodjxy87h4.jpg"
+      ],
+      "creado": 1798590704949,
+      "publicado": 1798590820992,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "CQC2",
       "nombre": "Camiseta de Fútbol Real Madrid Visitante",
