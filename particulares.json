@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798590824365,
+  "generado": 1798591964341,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "842G",
+      "nombre": "Rubor",
+      "precio": 1500,
+      "moneda": "CUP",
+      "cat": "Belleza",
+      "catId": "belleza",
+      "estado": "nuevo",
+      "zona": "San Antonio",
+      "descripcion": "",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798591838/particulares/mskgpoezi8vbsvvrg3ga.jpg"
+      ],
+      "creado": 1798591838564,
+      "publicado": 1798591961496,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "MYMM",
       "nombre": "Sandalias prácticas",
