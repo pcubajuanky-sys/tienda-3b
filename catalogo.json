@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T21:27:02.653Z",
+  "generado": "2026-12-30T22:58:57.973Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -6929,11 +6929,9 @@
         ]
       },
       "maxOpciones": {
-        "S": 2
+        "S": 2,
+        "L": 1
       },
-      "esperaOpciones": [
-        "L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6969,11 +6967,9 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO CON VERDE / M": 3
+        "NEGRO CON VERDE / M": 2,
+        "NEGRO CON VERDE / L": 1
       },
-      "esperaOpciones": [
-        "NEGRO CON VERDE / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7051,12 +7047,10 @@
       "maxOpciones": {
         "NEGRO / S": 1,
         "NEGRO / M": 1,
+        "NEGRO / L": 1,
         "BLANCO / S": 1,
         "BLANCO / L": 1
       },
-      "esperaOpciones": [
-        "NEGRO / L"
-      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8169,10 +8163,10 @@
     "FWZY",
     "KLNL",
     "ZWHX",
+    "29UZ",
     "38KS",
     "7VDV",
-    "MEQW",
-    "29UZ"
+    "MEQW"
   ],
   "agotados": [
     {
@@ -9388,7 +9382,8 @@
       "codigo": "QG6J",
       "name": "Puntero para pantallas digitales",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1781216225/productos/u2wd8r9aczkwgl5m051d.jpg",
-      "cat": "Celulares y Audio"
+      "cat": "Celulares y Audio",
+      "esperando": 2
     },
     {
       "codigo": "L53P",
