@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T16:08:50.764Z",
+  "generado": "2026-12-30T16:19:04.187Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -310,7 +310,8 @@
       "otroHorario": false,
       "llenos": [
         "2026-12-28|t1",
-        "2026-12-28|t3"
+        "2026-12-28|t3",
+        "2026-12-30|t2"
       ]
     }
   },
@@ -8372,7 +8373,8 @@
       "codigo": "426Q",
       "name": "Bolso Bandolera",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797887938/productos/vifse9aixxxrv8yyscjk.jpg",
-      "cat": "Calzado y Bolsos"
+      "cat": "Calzado y Bolsos",
+      "esperando": 1
     },
     {
       "codigo": "EPM9",
