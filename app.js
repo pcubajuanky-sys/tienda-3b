@@ -278,7 +278,7 @@ function renderVitrina() {
     '<p class="vitrina-kicker">' + (v.tipo === 'categoria' ? 'Categoría' : 'Vitrina') + '</p>' +
     '<h1>' + escapeHtml(c.h1 || v.nombre) + '</h1>' +
     '<p class="vitrina-intro">' + escapeHtml(c.intro || '') + '</p>' +
-    '<div class="vitrina-acciones"><a class="btn btn-contraste" href="#grid">Ver productos</a></div>';
+    '<div class="vitrina-acciones"><a class="btn btn-contraste" href="' + rutaVitrinaActual() + '#grid">Ver productos</a></div>';
   const b = document.getElementById('vitrina-compartir'); if (b) b.addEventListener('click', compartirVitrina);
   const c2 = document.getElementById('vitrina-copiar'); if (c2) c2.addEventListener('click', copiarEnlaceVitrina);
   metrica('vitrina_vista', { tipo: v.tipo, vitrina: v.slug });
@@ -297,7 +297,10 @@ function avisoVitrina(texto) {
   clearTimeout(temporizadorVitrina);
   temporizadorVitrina = setTimeout(() => t.classList.remove('visible'), 2400);
 }
-function urlVitrinaActual() { return location.origin + location.pathname + queryRef(); }
+// OJO: index.html lleva <base href="/">. Un enlace con solo el hash #grid se
+// resolvería como /#grid y mandaría a la portada; el CTA debe usar la ruta actual + #grid.
+function rutaVitrinaActual() { return location.pathname + queryRef(); }
+function urlVitrinaActual() { return location.origin + rutaVitrinaActual(); }
 async function compartirVitrina() {
   const url = urlVitrinaActual();
   const texto = 'Mira ' + ((vitrinaActual && vitrinaActual.copy && vitrinaActual.copy.h1) || 'esta vitrina') + ' en 3B';

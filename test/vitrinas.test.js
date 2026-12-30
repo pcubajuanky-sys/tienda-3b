@@ -41,6 +41,13 @@ test('la app carga vitrinas.json, aplica la ruta y usa el filtro de colección',
   assert.match(app, /body\.classList\.add\('modo-vitrina'\)/);
 });
 
+test('el CTA Ver productos no se pierde por <base href="/">', () => {
+  assert.match(app, /function rutaVitrinaActual\(\)/);
+  assert.match(app, /href="' \+ rutaVitrinaActual\(\) \+ '#grid"/);
+  assert.doesNotMatch(app, /href="#grid"/, 'con <base href="/"> un hash suelto manda a la portada');
+  assert.match(fs.readFileSync(path.join(raiz, 'index.html'), 'utf8'), /<base href="\/">/);
+});
+
 test('compartir vitrina es discreto, accesible y con aviso temporal', () => {
   const css = fs.readFileSync(path.join(raiz, 'vitrinas.css'), 'utf8');
   const sw = fs.readFileSync(path.join(raiz, 'sw.js'), 'utf8');
