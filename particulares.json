@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798593047885,
+  "generado": 1798610991337,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,26 @@
     }
   ],
   "items": [
+    {
+      "codigo": "F5A6",
+      "nombre": "Peluche pingüino",
+      "precio": 4100,
+      "moneda": "CUP",
+      "cat": "Juguetes",
+      "catId": "juguetes",
+      "estado": "nuevo",
+      "zona": "San Antonio de los baños",
+      "descripcion": "",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798610871/particulares/bal0yf7pv8cjorqqh7bb.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798610871/particulares/we2btiiumbm4xh0jtttr.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798610871/particulares/fbglfjzazifyg0jnsucf.jpg"
+      ],
+      "creado": 1798610871536,
+      "publicado": 1798610989700,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "DSPP",
       "nombre": "Pantalón ancho",
