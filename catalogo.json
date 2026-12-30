@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T09:35:05.701Z",
+  "generado": "2026-12-30T09:38:52.713Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8383,6 +8383,12 @@
       "cat": "Cocina"
     },
     {
+      "codigo": "K84G",
+      "name": "Cajita de 6 mini Gloss",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623391/productos/lrqhywqad6z29darhv27.jpg",
+      "cat": "Belleza y Cuidado"
+    },
+    {
       "codigo": "NM9F",
       "name": "Calcomanía para tanque de moto Marmoleada",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791646495/productos/cobqtkiyxarw1gwdfkua.jpg",
@@ -8731,12 +8737,6 @@
       "name": "Globos de Santa Claus y Hombre de Nieve",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796579687/productos/lyyuea0w5myavhkcrh19.jpg",
       "cat": "Decoración y Fiestas"
-    },
-    {
-      "codigo": "K84G",
-      "name": "Gloss",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1782219129/productos/kj3w0n6vt5ymzqluqaap.jpg",
-      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "WBXN",
