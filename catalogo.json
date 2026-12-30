@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T15:43:50.692Z",
+  "generado": "2026-12-30T15:53:50.731Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2064,7 +2064,7 @@
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796322964/productos/ybji6ymlfd1pboizr6gv.jpg",
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1796322974/productos/jn54wox8jgfmlbewopi4.jpg"
       ],
-      "max": 2,
+      "max": 1,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6929,9 +6929,11 @@
         ]
       },
       "maxOpciones": {
-        "S": 2,
-        "L": 1
+        "S": 2
       },
+      "esperaOpciones": [
+        "L"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -6967,9 +6969,11 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO CON VERDE / M": 3,
-        "NEGRO CON VERDE / L": 1
+        "NEGRO CON VERDE / M": 3
       },
+      "esperaOpciones": [
+        "NEGRO CON VERDE / L"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -7047,10 +7051,12 @@
       "maxOpciones": {
         "NEGRO / S": 1,
         "NEGRO / M": 1,
-        "NEGRO / L": 1,
         "BLANCO / S": 1,
         "BLANCO / L": 1
       },
+      "esperaOpciones": [
+        "NEGRO / L"
+      ],
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
