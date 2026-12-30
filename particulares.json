@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798592444016,
+  "generado": 1798593047885,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "DSPP",
+      "nombre": "Pantalón ancho",
+      "precio": 13500,
+      "moneda": "CUP",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio",
+      "descripcion": "",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798592911/particulares/jpzjkrelljplwzocglub.jpg"
+      ],
+      "creado": 1798592912162,
+      "publicado": 1798593043486,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "Y6XD",
       "nombre": "Bikini talla s _m",
