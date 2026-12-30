@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T09:24:39.331Z",
+  "generado": "2026-12-30T09:35:05.701Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -3994,6 +3994,52 @@
       "creado": 1792621415401,
       "precioNormalUSD": 2,
       "precioNormalCUP": 1960
+    },
+    {
+      "id": "p_1798623304833",
+      "codigo": "UNRZ",
+      "name": "Lápiz delineador de labios",
+      "cat": "Belleza y Cuidado",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623086/productos/plbxfv2i8ffmrkdbqqji.jpg",
+      "precioUSD": 1.2,
+      "precioCUP": 1176,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623088/productos/cywigavhgcd3ydx19hre.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623098/productos/cmz8qjxrzfd2yzfyklgu.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623104/productos/lpw0o0aszt3qm6vlvoaz.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623112/productos/zsla80npajpt8pocmp0g.jpg"
+      ],
+      "variantes": {
+        "ejes": [
+          "Color"
+        ],
+        "opciones": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "maxOpciones": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 3,
+        "E": 3,
+        "F": 3
+      },
+      "envio": {
+        "corto": "🛵 Gratis desde $2.50 USD",
+        "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
+      },
+      "creado": 1798623304833
     },
     {
       "id": "p_1790714894835",
