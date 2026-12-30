@@ -41,6 +41,22 @@ test('la app carga vitrinas.json, aplica la ruta y usa el filtro de colección',
   assert.match(app, /body\.classList\.add\('modo-vitrina'\)/);
 });
 
+test('compartir vitrina es discreto, accesible y con aviso temporal', () => {
+  const css = fs.readFileSync(path.join(raiz, 'vitrinas.css'), 'utf8');
+  const sw = fs.readFileSync(path.join(raiz, 'sw.js'), 'utf8');
+  assert.match(app, /class="vitrina-icon-btn"[^>]*id="vitrina-compartir"[^>]*aria-label="Compartir vitrina"/);
+  assert.match(app, /class="vitrina-icon-btn"[^>]*id="vitrina-copiar"[^>]*aria-label="Copiar enlace de la vitrina"/);
+  assert.match(app, /function avisoVitrina/);
+  assert.match(app, /avisoVitrina\('Enlace copiado'\)/);
+  assert.doesNotMatch(app, /vitrina-nota/, 'no debe quedar la nota fija con la URL');
+  assert.match(app, /btn-contraste/, 'el CTA usa el botón de portada, no el primario genérico');
+  assert.match(css, /\.vitrina-icon-btn\s*\{[^}]*width:\s*44px/s, 'los iconos deben tener objetivo táctil de 44px');
+  assert.match(css, /\.vitrina-toast/);
+  assert.match(css, /var\(--hero-1\)/, 'el hero debe usar los tonos de la portada');
+  assert.ok(sw.includes("'/vitrinas.css'"), 'vitrinas.css debe estar en el precache');
+  assert.ok(sw.includes("'/vitrinas.json'"), 'vitrinas.json debe estar en el precache');
+});
+
 test('vercel y _redirects enrutan /c y /v a la funcion existente api/producto', () => {
   const rewrites = (vercel.rewrites || []).map((r) => r.source);
   assert.ok(rewrites.includes('/c/:slug'));

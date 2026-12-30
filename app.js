@@ -256,23 +256,46 @@ function irAVitrina(slug) {
   if (VITRINAS.vitrinas && VITRINAS.vitrinas[slug]) location.href = '/v/' + slug + queryRef();
   else setOferta();
 }
+const SVG_VITRINA = {
+  volver: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+  compartir: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>',
+  copiar: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>',
+};
 function renderVitrina() {
   const el = document.getElementById('vitrina-hero');
   if (!el) return;
   if (!vitrinaActual) { el.hidden = true; el.innerHTML = ''; return; }
   const v = vitrinaActual; const c = v.copy || {};
   el.hidden = false;
-  el.innerHTML = '<a class="vitrina-volver" href="/' + queryRef() + '">← Volver a la tienda</a>' +
+  el.innerHTML =
+    '<div class="vitrina-top">' +
+      '<a class="vitrina-volver" href="/' + queryRef() + '">' + SVG_VITRINA.volver + 'Volver a la tienda</a>' +
+      '<div class="vitrina-acciones-icono">' +
+        '<button type="button" class="vitrina-icon-btn" id="vitrina-compartir" aria-label="Compartir vitrina" title="Compartir vitrina">' + SVG_VITRINA.compartir + '</button>' +
+        '<button type="button" class="vitrina-icon-btn" id="vitrina-copiar" aria-label="Copiar enlace de la vitrina" title="Copiar enlace">' + SVG_VITRINA.copiar + '</button>' +
+      '</div>' +
+    '</div>' +
     '<p class="vitrina-kicker">' + (v.tipo === 'categoria' ? 'Categoría' : 'Vitrina') + '</p>' +
     '<h1>' + escapeHtml(c.h1 || v.nombre) + '</h1>' +
     '<p class="vitrina-intro">' + escapeHtml(c.intro || '') + '</p>' +
-    '<div class="vitrina-acciones"><a class="btn btn-primario" href="#grid">Ver productos</a>' +
-    '<button type="button" class="btn btn-suave" id="vitrina-compartir">Compartir vitrina</button>' +
-    '<button type="button" class="btn btn-suave" id="vitrina-copiar">Copiar enlace</button></div>' +
-    '<div class="vitrina-nota" id="vitrina-nota"></div>';
+    '<div class="vitrina-acciones"><a class="btn btn-contraste" href="#grid">Ver productos</a></div>';
   const b = document.getElementById('vitrina-compartir'); if (b) b.addEventListener('click', compartirVitrina);
   const c2 = document.getElementById('vitrina-copiar'); if (c2) c2.addEventListener('click', copiarEnlaceVitrina);
   metrica('vitrina_vista', { tipo: v.tipo, vitrina: v.slug });
+}
+let temporizadorVitrina = null;
+function avisoVitrina(texto) {
+  let t = document.getElementById('vitrina-toast');
+  if (!t) {
+    t = document.createElement('div');
+    t.id = 'vitrina-toast'; t.className = 'vitrina-toast';
+    t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite');
+    document.body.appendChild(t);
+  }
+  t.textContent = texto;
+  t.classList.add('visible');
+  clearTimeout(temporizadorVitrina);
+  temporizadorVitrina = setTimeout(() => t.classList.remove('visible'), 2400);
 }
 function urlVitrinaActual() { return location.origin + location.pathname + queryRef(); }
 async function compartirVitrina() {
@@ -286,10 +309,10 @@ async function compartirVitrina() {
 }
 async function copiarEnlaceVitrina() {
   const url = urlVitrinaActual();
-  const nota = document.getElementById('vitrina-nota');
   metrica('vitrina_copiar', { vitrina: vitrinaActual && vitrinaActual.slug });
-  try { await navigator.clipboard.writeText(url); if (nota) nota.textContent = 'Enlace copiado: ' + url; }
-  catch (e) { window.prompt('Copia el enlace de la vitrina:', url); }
+  const ok = await copiarAlPortapapeles(url);
+  if (ok) avisoVitrina('Enlace copiado');
+  else window.prompt('Copia el enlace de la vitrina:', url);
 }
 
 function visibles() {
