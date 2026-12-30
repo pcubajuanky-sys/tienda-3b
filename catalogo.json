@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T09:38:52.713Z",
+  "generado": "2026-12-30T09:39:46.865Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1949,6 +1949,31 @@
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
       },
       "creado": 1787540422288
+    },
+    {
+      "id": "p_1780620383239",
+      "codigo": "K84G",
+      "name": "Cajita de 6 mini Gloss",
+      "cat": "Belleza y Cuidado",
+      "subcat": "",
+      "notes": "Set de 6 mini gloss. Hermosos y variados tonos. Maquillaje natural, hidratación de labios.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623391/productos/lrqhywqad6z29darhv27.jpg",
+      "precioUSD": 6,
+      "precioCUP": 5880,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623393/productos/dldjz27d2swjyvxo675t.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623398/productos/zmoj8erbsqvxxvtkbv68.jpg"
+      ],
+      "max": 6,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1780620383239
     },
     {
       "id": "p_1790983107410",
@@ -8381,12 +8406,6 @@
       "name": "Cafetera 1 taza",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1788891782/productos/b8cptn2c5lert8u7rad6.jpg",
       "cat": "Cocina"
-    },
-    {
-      "codigo": "K84G",
-      "name": "Cajita de 6 mini Gloss",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798623391/productos/lrqhywqad6z29darhv27.jpg",
-      "cat": "Belleza y Cuidado"
     },
     {
       "codigo": "NM9F",
