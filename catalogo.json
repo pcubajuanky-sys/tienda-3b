@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T00:23:44.315Z",
+  "generado": "2026-12-30T01:14:58.971Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2818,16 +2818,16 @@
       "cat": "Cocina",
       "subcat": "",
       "notes": "",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482881/productos/agslncdklmqu1vhg2xvy.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798593121/productos/u2xykaf5k4t8mropyrlv.jpg",
       "precioUSD": 24,
       "precioCUP": 23520,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482891/productos/d7qrwxayz7lmx360mlif.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482953/productos/lwerebukdbyrtd2nmhq8.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798482970/productos/a1emt8v4yh9qqkptnabm.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798593141/productos/t7tirerfl7ajjjeptid0.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798593184/productos/pcxgc6eb8tr4h0yd2v36.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798593200/productos/qqqhbmx2p0pxon1mowdx.jpg"
       ],
       "max": 2,
       "envio": {
@@ -9358,7 +9358,8 @@
       "codigo": "58T6",
       "name": "Sandalias semi altas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785533277/productos/wpebmcgc2rkadmscxkbr.jpg",
-      "cat": "Calzado y Bolsos"
+      "cat": "Calzado y Bolsos",
+      "esperando": 1
     },
     {
       "codigo": "5VE5",
