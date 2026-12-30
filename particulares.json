@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798591964341,
+  "generado": 1798592444016,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "Y6XD",
+      "nombre": "Bikini talla s _m",
+      "precio": 5000,
+      "moneda": "CUP",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio",
+      "descripcion": "",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798592308/particulares/wmkavcwjfqlly1vlbxta.jpg"
+      ],
+      "creado": 1798592308726,
+      "publicado": 1798592442172,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "842G",
       "nombre": "Rubor",
