@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T23:08:54.509Z",
+  "generado": "2026-12-31T04:00:29.783Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -75,10 +75,6 @@
     {
       "code": "GXYT3",
       "nombre": "Belkis M"
-    },
-    {
-      "code": "5WZ5C",
-      "nombre": "Emma Bello"
     },
     {
       "code": "3XDFH",
@@ -6648,10 +6644,10 @@
       "subcat": "",
       "notes": "Plancha antiadherente para hacer barquillos,tabaquitos, cesticas y demás.",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1789488621/productos/ruwvkfvlywf73grlk01m.jpg",
-      "precioUSD": 30,
-      "precioCUP": 29400,
+      "precioUSD": 28.5,
+      "precioCUP": 27930,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1792356818/productos/gipz8bvnsfpghb0tbphk.jpg",
@@ -6664,7 +6660,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1789488822597
+      "creado": 1789488822597,
+      "precioNormalUSD": 30,
+      "precioNormalCUP": 29400
     },
     {
       "id": "p_1782343083267",
@@ -7824,19 +7822,17 @@
       "subcat": "",
       "notes": "Tomacorrientes de 20A Maxima Calidad Ideal para súper consumo,no se derriten",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1791079338/productos/cfkfobz84waxqznqhbq2.jpg",
-      "precioUSD": 2.85,
-      "precioCUP": 2793,
+      "precioUSD": 3,
+      "precioCUP": 2940,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1780346613571,
-      "precioNormalUSD": 3,
-      "precioNormalCUP": 2940
+      "creado": 1780346613571
     },
     {
       "id": "p_1788541433924",
@@ -9675,8 +9671,8 @@
     ]
   },
   "ofertaDia": {
-    "codigo": "YRGG",
-    "hasta": 1798689600000
+    "codigo": "MNJC",
+    "hasta": 1798776000000
   },
   "cupones": {
     "visibles": [],
