@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T21:07:35.313Z",
+  "generado": "2027-01-01T21:07:41.947Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -275,9 +275,9 @@
     "taxiActivo": true,
     "encargosActivo": true,
     "cierre": {
-      "activo": true,
-      "titulo": "🌴 Estamos de vacaciones",
-      "texto": "Abrimos el día 2 a primera hora \nFeliz Año nuevo le desea 3B"
+      "activo": false,
+      "titulo": "",
+      "texto": ""
     },
     "entregas": {
       "turnos": [
