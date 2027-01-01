@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T17:10:26.924Z",
+  "generado": "2027-01-01T17:28:55.084Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2621,6 +2621,33 @@
       },
       "envioGratis": true,
       "creado": 1788907857613
+    },
+    {
+      "id": "p_1798824533857",
+      "codigo": "NMZ4",
+      "name": "Crema facial de Retinol y Colágeno",
+      "cat": "Belleza y Cuidado",
+      "subcat": "",
+      "notes": "✨ ¡Luce una piel más joven, radiante y fresca! ✨\n\nDescubre nuestra crema facial Retinol & Colágeno 5%, enriquecida con ácido hialurónico. Ayuda a hidratar, mejorar la apariencia de las líneas de expresión y dejar tu piel más suave y luminosa. 💖\n\n🌸 ¡Dale a tu piel el cuidado que merece, de día y de noche!",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798824306/productos/bkhuq76arspdtphwnt1m.jpg",
+      "precioUSD": 7,
+      "precioCUP": 6860,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "fotos": [
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798824322/productos/pers8qyrj2ck7hpe0nfw.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798824334/productos/c9nrp5cdaobyac4t4tqx.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798824344/productos/ruduw8jveta5nwswpdaj.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798824360/productos/mlcavmyj496dbpc9y45d.jpg"
+      ],
+      "max": 5,
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798824533857
     },
     {
       "id": "p_1782259192464",
