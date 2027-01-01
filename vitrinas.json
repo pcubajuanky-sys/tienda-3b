@@ -27,6 +27,132 @@
       "descripcion": "Aspiradoras, organizadores, esponjas, lámparas y artículos para ordenar y limpiar tu casa. Revisas todo delante de la mensajera antes de pagar.",
       "h1": "Hogar y limpieza",
       "intro": "Aspiradoras, organizadores, esponjas, lámparas y artículos para ordenar y limpiar tu casa. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "belleza-y-cuidado": {
+      "nombre": "Belleza y Cuidado",
+      "titulo": "Belleza y Cuidado en 3B | Maquillaje, uñas, aromas y cuidado personal",
+      "descripcion": "Bálsamos, gloss, delineadores, kits de uñas, aromas y cuidado personal para tu rutina diaria. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Belleza y cuidado para tu día a día",
+      "intro": "Bálsamos labiales, gloss, delineadores, kits de uñas, aromas y cuidado personal para tu rutina diaria. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "ropa-interior": {
+      "nombre": "Ropa Interior",
+      "titulo": "Ropa Interior en 3B | Ajustadores, fajas, medias y básicos",
+      "descripcion": "Ajustadores invisibles, fajas, blumers, medias, pezoneras y básicos para tu día a día. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Ropa interior y básicos que resuelven",
+      "intro": "Ajustadores invisibles, fajas, blumers, medias, pezoneras y básicos para tu día a día. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "relojes-y-prendas": {
+      "nombre": "Relojes y Prendas",
+      "titulo": "Relojes y Prendas en 3B | Anillos, aretes, collares y pulseras",
+      "descripcion": "Anillos, aretes, collares, cadenas y pulseras de acero y diseños variados para completar tu estilo. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Prendas y accesorios para tu estilo",
+      "intro": "Anillos, aretes, collares, cadenas y pulseras de acero y diseños variados para completar tu estilo. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "gafas-y-accesorios": {
+      "nombre": "Gafas y Accesorios",
+      "titulo": "Gafas y Accesorios en 3B | Gafas de sol, cintos y llaveros",
+      "descripcion": "Gafas de sol, cintos, llaveros y pellizcos para completar tu look o llevar un detalle. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Gafas y accesorios para completar tu look",
+      "intro": "Gafas de sol, cintos, llaveros y pellizcos para completar tu look o llevar un detalle. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "electrodomesticos": {
+      "nombre": "Electrodomésticos",
+      "titulo": "Electrodomésticos en 3B | Mini licuadora, lavadora, ventilador y más",
+      "descripcion": "Mini licuadora, mini lavadora, ventilador, humidificador, faro frontal y moledor recargable para la casa. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Electrodomésticos prácticos para tu casa",
+      "intro": "Mini licuadora, mini lavadora, ventilador, humidificador, faro frontal y moledor recargable para la casa. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "decoracion-y-fiestas": {
+      "nombre": "Decoración y Fiestas",
+      "titulo": "Decoración y Fiestas en 3B | Luces, globos y adornos",
+      "descripcion": "Cortinas de luces, globos navideños, guirnaldas, estrellitas y adornos para fiestas y fechas especiales. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Decora y celebra a tu manera",
+      "intro": "Cortinas de luces, globos navideños, guirnaldas, estrellitas y adornos para fiestas y fechas especiales. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "salud-y-gym": {
+      "nombre": "Salud y Gym",
+      "titulo": "Salud y Gym en 3B | Creatina, nebulizador, oxímetro y cuidado",
+      "descripcion": "Creatina, glucomanano, medidor de presión, nebulizador, oxímetro, protector de oídos y vitamina E para tu rutina. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Salud y entrenamiento en casa",
+      "intro": "Creatina, glucomanano, medidor de presión, nebulizador, oxímetro, protector de oídos y vitamina E para tu rutina de salud y entrenamiento. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "muebles-y-organizadores": {
+      "nombre": "Muebles y Organizadores",
+      "titulo": "Muebles y Organizadores en 3B | Gaveteros, organizadores y hamacas",
+      "descripcion": "Gaveteros con espejo, muebles de puertas, organizadores de zapatos y accesorios, hamaca y soluciones para ordenar tu espacio. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Muebles y organizadores para tu espacio",
+      "intro": "Gaveteros con espejo, muebles de puertas, organizadores de zapatos y accesorios, hamaca y soluciones para ordenar tu espacio. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "calzado-y-bolsos": {
+      "nombre": "Calzado y Bolsos",
+      "titulo": "Calzado y Bolsos en 3B | Billeteras, bolsos, mochilas y chancletas",
+      "descripcion": "Billeteras, bolsos bandolera, mochilas, juegos de bolsos y chancletas de playa para completar tu día. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Calzado y bolsos para cada salida",
+      "intro": "Billeteras, bolsos bandolera, mochilas, juegos de bolsos y chancletas de playa para completar tu día. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "ferreteria-y-seguridad": {
+      "nombre": "Ferretería y Seguridad",
+      "titulo": "Ferretería y Seguridad en 3B | Llaves de paso, candados y alarmas",
+      "descripcion": "Llaves de paso, accesorios para llaves de agua, candados, alarmas, cierres y foquitos para casa y negocio. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Ferretería y seguridad para casa y negocio",
+      "intro": "Llaves de paso, accesorios para llaves de agua, candados, alarmas, cierres y foquitos para casa y negocio. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "motos-y-bicicletas": {
+      "nombre": "Motos y Bicicletas",
+      "titulo": "Motos y Bicicletas en 3B | Candados, neblineros y accesorios",
+      "descripcion": "Candados con alarma, neblineros, calcomanías, líquido para gomas, mangas para el sol, velocímetro y accesorios para tu moto o bicicleta. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Accesorios para tu moto y bicicleta",
+      "intro": "Candados con alarma, neblineros, calcomanías, líquido para gomas, mangas para el sol, velocímetro y accesorios para tu moto o bicicleta. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "cocina": {
+      "nombre": "Cocina",
+      "titulo": "Cocina en 3B | Utensilios, coladores, fogón y mini licuadora",
+      "descripcion": "Utensilios, coladores, embudos, esponjas, cesta de lavado, fogón de queroseno y mini licuadora para tu cocina. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Cocina: utensilios y prácticos para el día a día",
+      "intro": "Utensilios, coladores, embudos, esponjas, cesta de lavado, fogón de queroseno y mini licuadora para tu cocina. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "ropa-de-mujer": {
+      "nombre": "Ropa de Mujer",
+      "titulo": "Ropa de Mujer en 3B | Blusas, conjuntos y chándal",
+      "descripcion": "Blusas, blusitas, conjuntos, chándal y prendas cómodas para armar tu look de todos los días. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Ropa de mujer para tu día a día",
+      "intro": "Blusas, blusitas, conjuntos, chándal y prendas cómodas para armar tu look de todos los días. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "puloveres-y-ropa-de-hombre": {
+      "nombre": "Pulóveres y Ropa de Hombre",
+      "titulo": "Pulóveres y Ropa de Hombre en 3B | Pulóveres, pasamontañas y más",
+      "descripcion": "Pulóveres con diseños, pasamontañas y prendas para hombre. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Pulóveres y ropa de hombre",
+      "intro": "Pulóveres con diseños, pasamontañas y prendas para hombre. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "ninos-y-escuela": {
+      "nombre": "Niños y Escuela",
+      "titulo": "Niños y Escuela en 3B | Carpetas, etiquetas, juegos y ropa de bebé",
+      "descripcion": "Carpetas, stickers, etiquetas para libretas, juegos, mini lámpara y ropa de bebé para la escuela y la casa. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Niños y escuela: útiles y detalles",
+      "intro": "Carpetas, stickers, etiquetas para libretas, juegos, mini lámpara y ropa de bebé para la escuela y la casa. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "playa-y-verano": {
+      "nombre": "Playa y Verano",
+      "titulo": "Playa y Verano en 3B | Bikinis, mallas, piscinas y sombrillas",
+      "descripcion": "Bikinis, mallas de playa, piscinas, salvavidas y sombrillas para disfrutar el verano y la playa. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Playa y verano",
+      "intro": "Bikinis, mallas de playa, piscinas, salvavidas y sombrillas para disfrutar el verano y la playa. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "mascotas": {
+      "nombre": "Mascotas",
+      "titulo": "Mascotas en 3B | Arnés, correa retráctil y ropa",
+      "descripcion": "Arnés, correa retráctil y mono enterizo en tallas pequeñas para tu mascota. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Para tu mascota",
+      "intro": "Arnés, correa retráctil y mono enterizo en tallas pequeñas para tu mascota. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
+    },
+    "otro": {
+      "nombre": "Otro",
+      "titulo": "Otros productos en 3B | Novedades y detalles",
+      "descripcion": "Pequeñas ositas de juguete rígidas y otros productos que no encajan en una categoría fija. Revisas todo delante de la mensajera antes de pagar.",
+      "h1": "Otros productos",
+      "intro": "Pequeñas ositas de juguete rígidas y otros productos que no encajan en una categoría fija. Revisas todo delante de la mensajera antes de pagar; si no te convence, no te lo llevas."
     }
   },
   "vitrinas": {

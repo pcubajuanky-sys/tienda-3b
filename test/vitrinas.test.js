@@ -64,6 +64,34 @@ test('compartir vitrina es discreto, accesible y con aviso temporal', () => {
   assert.ok(sw.includes("'/vitrinas.json'"), 'vitrinas.json debe estar en el precache');
 });
 
+test('todas las categorias del catalogo tienen su vitrina y responden', () => {
+  const nombres = (catalogo.categorias || []).map((c) => c.n);
+  assert.strictEqual(nombres.length, 22);
+  assert.strictEqual(Object.keys(vitrinas.categorias || {}).length, 22);
+  assert.strictEqual(Object.keys(vitrinas.vitrinas || {}).length, 3);
+  const titulos = new Set();
+  const handler = require(path.join(raiz, 'api', 'producto.js'));
+  for (const n of nombres) {
+    const s = slug(n);
+    const c = vitrinas.categorias[s];
+    assert.ok(c, `falta la vitrina de ${n} (${s})`);
+    assert.strictEqual(c.nombre, n);
+    assert.ok(c.h1 && c.titulo && c.descripcion && c.intro, `textos incompletos en ${s}`);
+    assert.ok(!titulos.has(c.titulo), `título repetido en ${s}`);
+    titulos.add(c.titulo);
+    let out = '', status = 200, loc = '';
+    const res = {
+      set statusCode(v) { status = v; }, get statusCode() { return status; },
+      setHeader(k, v) { if (k === 'Location') loc = v; },
+      end(x) { out = x || ''; },
+    };
+    handler({ query: { tipo: 'c', slug: s } }, res);
+    assert.strictEqual(status, 200, `/${s} debería responder 200 (loc=${loc})`);
+    assert.ok(out.includes('<title>' + c.titulo + '</title>'), `título SEO de ${s}`);
+    assert.ok(out.includes('rel="canonical" href="https://www.3bqba.com/c/' + s + '"'), `canonical de ${s}`);
+  }
+});
+
 test('vercel y _redirects enrutan /c y /v a la funcion existente api/producto', () => {
   const rewrites = (vercel.rewrites || []).map((r) => r.source);
   assert.ok(rewrites.includes('/c/:slug'));
