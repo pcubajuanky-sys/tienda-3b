@@ -1728,6 +1728,7 @@ function mostrarDetalle(id) {
   reiniciarOpiniones();
   pintarOpiniones(id);
   pintarRelacionados(p);
+  pintarCombos(p);
   const avisoComp = document.getElementById('compartir-aviso');
   if (avisoComp) avisoComp.textContent = '';   // no arrastrar el «copiado» del producto anterior
 
@@ -1749,6 +1750,10 @@ function ocultarDetalle() {
   if (secOp) { secOp.hidden = true; secOp.innerHTML = ''; }
   const secRel = document.getElementById('modal-rel');
   if (secRel) { secRel.hidden = true; document.getElementById('rel-tira').innerHTML = ''; }
+  const secCombos = document.getElementById('modal-combos');
+  if (secCombos) { secCombos.hidden = true; document.getElementById('combos-tira').innerHTML = ''; }
+  const btnCombos = document.getElementById('combos-add');
+  if (btnCombos) { btnCombos.hidden = true; btnCombos.textContent = ''; btnCombos.removeAttribute('data-combo-add'); }
   seleccionVar = [];
   galeriaFotos = [];
   galeriaIndice = 0;
@@ -2118,6 +2123,10 @@ function addCarrito(clave) {
   const prod = productoDe(id);
   metrica('agregar_carrito', { codigo: prod ? prod.codigo : '', cat: prod ? prod.cat : '', clave });
   refrescarAcciones(idDeClave(clave)); renderCarrito();
+  if (productoModal && window.Combos) {
+    const md = document.getElementById('modal-detalle');
+    if (md && !md.hidden) pintarCombos(productoDe(productoModal));
+  }
 }
 
 // Quita la línea ENTERA, no una unidad: es lo que espera quien pulsa la ✕. Antes la única
@@ -2961,39 +2970,91 @@ function capturarTecladoGracias(e) {
 // Pinta el panel modal (móvil y respaldo en escritorio) Y el aside lateral
 // (solo visible ≥1024px) con las MISMAS líneas (lineaCarritoHtml) y el mismo
 // total CUP — una sola fuente de verdad, nada de lógica duplicada.
-// La tira de «añade uno de estos y la mensajería te sale gratis». Se pinta en el panel y en
-// el aside con el MISMO html: una sola fuente de verdad, igual que lineaEnvioTexto().
-//
-// 🔴 El hueco sale de envioGratis(), que ya descuenta el transporte aparte. No lo
-// recalcules aquí: si mañana cambia la regla del umbral, cambia en un sitio.
-//
-// 🔴 Los botones llevan `data-add="<id>"`, que es exactamente lo que ya escucha la
-// delegación global de clics (la misma que usa accionHtml). Por eso completar.js descarta
-// los productos con variantes: su clave de carrito no es el id a secas.
-function completarEnvioHtml(eg) {
-  if (!eg.activo || eg.alcanzado) return '';
-  // Mismo criterio que lineaEnvioTexto: con solo transporte aparte en el carrito no hay
-  // umbral que alcanzar, así que tampoco hay nada que ofrecer.
-  if (totalCarritoElegible() === 0) return '';
-  const enCarrito = itemsCarrito().map(({ p }) => p.id);
-  const lista = window.Completar.candidatos(CAT.items || [], { falta: eg.falta, excluirIds: enCarrito });
-  if (!lista.length) return '';
-  return '<p class="completar-tit">Añade uno de estos y la mensajería te sale gratis</p>' +
-    '<div class="completar-tira">' +
-    lista.map((x) =>
-      '<button type="button" class="rel-card completar-card" data-add="' + escapeHtml(x.id) + '">' +
-      '<span class="rel-foto"><img src="' + fotoMosaico(x.photo) + '" alt="" loading="lazy"></span>' +
-      '<span class="rel-nom">' + escapeHtml(x.name) + '</span>' +
-      '<span class="rel-precio">' + fmt(x.precioCUP) + ' CUP</span>' +
-      '</button>').join('') +
-    '</div>';
+// ── Comprados juntos ──
+// Combos curados (combos.js) que se pintan en la ficha y en el carrito. Sustituyen a la
+// vieja tira de «añade uno de estos y la mensajería te sale gratis»: ahora se ofrecen
+// productos que completan la compra, no los más baratos que cruzan un umbral de envío.
+// La mensajería gratis sigue avisándose en el total (lineaEnvioTexto / ficha-umbral).
+function textoBotonCombo(n, incluyeActual) {
+  if (incluyeActual) return 'Añadir el combo (' + n + ')';
+  return n === 1 ? 'Añadir 1 producto' : 'Añadir los ' + n + ' que faltan';
 }
 
-function pintarCompletarEnvio(idCaja, html) {
+function combosCarritoHtml() {
+  if (soloEste || !window.Combos) return '';
+  const codigos = itemsCarrito().map(({ p }) => p && p.codigo).filter(Boolean);
+  const bloques = window.Combos.paraCarrito(codigos, CAT.items || [], 2);
+  if (!bloques.length) return '';
+  return '<p class="combos-tit">Comprados juntos</p>' + bloques.map(({ combo, faltan }) => {
+    const n = faltan.length;
+    return '<div class="combo-bloque">' +
+      '<p class="combo-tit">' + escapeHtml(combo.titulo) + '</p>' +
+      '<div class="completar-tira">' +
+      faltan.map((x) =>
+        '<button type="button" class="rel-card completar-card" data-add="' + escapeHtml(x.id) + '">' +
+        '<span class="rel-foto"><img src="' + fotoMosaico(x.photo) + '" alt="" loading="lazy"></span>' +
+        '<span class="rel-nom">' + escapeHtml(x.name) + '</span>' +
+        '<span class="rel-precio">' + fmt(x.precioCUP) + ' CUP</span>' +
+        '</button>').join('') +
+      '</div>' +
+      '<button type="button" class="btn btn-suave combos-add" data-combo-add="' + escapeHtml(combo.id) + '">' +
+      textoBotonCombo(n, false) + '</button>' +
+      '</div>';
+  }).join('');
+}
+
+function pintarCombosCarrito(idCaja, html) {
   const caja = document.getElementById(idCaja);
   if (!caja) return;
   caja.hidden = !html;
   caja.innerHTML = html;
+}
+
+// En la ficha: el combo que contiene el producto abierto, con los OTROS productos que
+// faltan. Si el cliente ya tiene el producto y los demás en el carrito, no se enseña.
+function pintarCombos(p) {
+  const sec = document.getElementById('modal-combos');
+  if (!sec) return;
+  const tira = document.getElementById('combos-tira');
+  const btn = document.getElementById('combos-add');
+  const sub = document.getElementById('combos-sub');
+  const ocultar = () => {
+    sec.hidden = true; if (tira) tira.innerHTML = '';
+    if (btn) { btn.hidden = true; btn.textContent = ''; btn.removeAttribute('data-combo-add'); }
+  };
+  const r = (p && p.codigo && window.Combos) ? window.Combos.paraProducto(p.codigo, CAT.items || [], 1)[0] : null;
+  if (!r) { ocultar(); return; }
+  const enCarrito = new Set(itemsCarrito().map(({ p: x }) => x && x.codigo).filter(Boolean));
+  const otros = r.faltan.filter((x) => !enCarrito.has(x.codigo));
+  if (!otros.length) { ocultar(); return; }
+  const actualEnCarrito = enCarrito.has(p.codigo);
+  const n = otros.length + (actualEnCarrito ? 0 : 1);
+  sec.hidden = false;
+  if (sub) sub.textContent = r.combo.titulo + (actualEnCarrito ? '' : ' · incluye este producto');
+  tira.innerHTML = otros.map((x) =>
+    '<button type="button" class="rel-card" data-rel="' + escapeHtml(x.id) + '">' +
+    '<span class="rel-foto"><img src="' + fotoMosaico(x.photo) + '" alt="" loading="lazy"></span>' +
+    '<span class="rel-nom">' + escapeHtml(x.name) + '</span>' +
+    '<span class="rel-precio">' + fmt(x.precioCUP) + ' CUP</span>' +
+    '</button>').join('');
+  btn.hidden = false;
+  btn.dataset.comboAdd = r.combo.id;
+  btn.textContent = textoBotonCombo(n, !actualEnCarrito);
+}
+
+function addComboAlCarrito(comboId) {
+  if (soloEste || !window.Combos) return;
+  const c = window.Combos.disponibles(CAT.items || []).find((x) => x.id === String(comboId));
+  if (!c) return;
+  const enCarrito = new Set(itemsCarrito().map(({ p }) => p && p.codigo).filter(Boolean));
+  const faltan = c.productos.filter((x) => !enCarrito.has(x.codigo));
+  if (!faltan.length) return;
+  for (const x of faltan) addCarrito(x.id);
+  metrica('combo_agregar', { combo: c.id, productos: faltan.length });
+  if (productoModal) {
+    const md = document.getElementById('modal-detalle');
+    if (md && !md.hidden) pintarCombos(productoDe(productoModal));
+  }
 }
 
 function renderCarrito() {
@@ -3007,7 +3068,7 @@ function renderCarrito() {
   // Con carrito vacío no tiene sentido construir el href (total sería 0):
   // se calcula solo cuando hay items, igual que el resto de bloques del total.
   const pagoHtml = hayItems && !cerrada() ? pagoWrapHtml() : '';
-  const completarHtml = hayItems && !cerrada() ? completarEnvioHtml(eg) : '';
+  const combosHtml = hayItems && !cerrada() ? combosCarritoHtml() : '';
 
   // Panel modal (sin cambios de fondo: sigue siendo el que lleva el formulario).
   document.getElementById('carrito-items').innerHTML = html;
@@ -3027,7 +3088,7 @@ function renderCarrito() {
   const panelPolitica = document.getElementById('panel-politica');
   panelPolitica.hidden = !hayItems || !politica;
   panelPolitica.innerHTML = politica ? escapeHtml(politica) : '';
-  pintarCompletarEnvio('completar-envio', completarHtml);
+  pintarCombosCarrito('combos-envio', combosHtml);
   document.getElementById('panel-terminos').hidden = !hayItems;
   const panelPago = document.getElementById('panel-pago-wrap');
   panelPago.hidden = !pagoHtml;
@@ -3056,7 +3117,7 @@ function renderCarrito() {
   const lateralPolitica = document.getElementById('lateral-politica');
   lateralPolitica.hidden = !hayItems || !politica;
   lateralPolitica.innerHTML = politica ? escapeHtml(politica) : '';
-  pintarCompletarEnvio('lateral-completar', completarHtml);
+  pintarCombosCarrito('lateral-combos', combosHtml);
   document.getElementById('lateral-terminos').hidden = !hayItems;
   document.getElementById('btn-lateral-pedir').hidden = !hayItems;
   const lateralPago = document.getElementById('lateral-pago-wrap');
@@ -4021,6 +4082,7 @@ async function iniciar() {
   // Delegación global: botones de +/−/Añadir, tanto en la parrilla como en el modal de detalle.
   document.addEventListener('click', (e) => {
     const add = e.target.closest('[data-add]');
+    const comboAdd = e.target.closest('[data-combo-add]');
     const minus = e.target.closest('[data-minus]');
     const plus = e.target.closest('[data-plus]');
     // `data-quitar-linea` y no `data-quitar`: encargos.js ya usa `data-quitar` (índice de artículo)
@@ -4060,6 +4122,7 @@ async function iniciar() {
       soloEste = { [k]: q };
       abrirCarrito();
     }
+    else if (comboAdd) { e.stopPropagation(); addComboAlCarrito(comboAdd.dataset.comboAdd); }
     else if (add) { e.stopPropagation(); addCarrito(add.dataset.add); }
     else if (minus) { e.stopPropagation(); quitarCarrito(minus.dataset.minus); }
     else if (plus) { e.stopPropagation(); addCarrito(plus.dataset.plus); }

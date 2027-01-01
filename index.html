@@ -359,7 +359,7 @@
     <div class="vaciar-wrap"><button id="btn-vaciar-lateral" class="btn btn-texto btn-vaciar" type="button" hidden>🗑 Vaciar pedido</button></div>
     <p id="lateral-envio" class="lateral-envio" hidden></p>
     <div id="lateral-total" class="lateral-total" hidden></div>
-    <div id="lateral-completar" class="completar" hidden></div>
+    <div id="lateral-combos" class="combos" hidden></div>
     <p id="lateral-politica" class="politica-texto" hidden></p>
     <p id="lateral-terminos" class="terminos-nota" hidden>Al pedir aceptas <a href="terminos.html" target="_blank" rel="noopener">nuestros términos</a>.</p>
     <button id="btn-lateral-pedir" class="btn btn-wa" type="button" hidden>Pedir por WhatsApp</button>
@@ -451,6 +451,14 @@
              en app.js; vacío/oculto si el catálogo no trae número de WhatsApp. -->
         <div class="ficha-preguntar" id="ficha-preguntar" hidden></div>
         <p class="garantia-ficha" id="garantia-ficha" hidden></p>
+        <!-- Comprados juntos: combos curados con stock real. Lo pinta pintarCombos()
+             en app.js; si el combo no está completo en el catálogo queda oculto. -->
+        <section class="rel combos" id="modal-combos" hidden aria-labelledby="combos-titulo">
+          <h3 class="rel-titulo" id="combos-titulo">Comprados juntos</h3>
+          <p class="combos-sub" id="combos-sub"></p>
+          <div class="rel-tira" id="combos-tira"></div>
+          <button type="button" class="btn btn-suave combos-add" id="combos-add" data-combo-add=""></button>
+        </section>
         <!-- Relacionados: va DEBAJO de la accion de compra y ENCIMA de compartir. Lo
              pinta pintarRelacionados() en app.js; con menos de dos candidatos queda
              oculto (ver relacionados.js). -->
@@ -563,10 +571,10 @@
       <p id="cupon-estado" class="cupon-estado" role="status" aria-live="polite"></p>
     </div>
     <div id="carrito-total" class="total"></div>
-    <!-- «Añade uno de estos y la mensajería te sale gratis» (2026-10-22). Va ANTES del
-         formulario: si fuera después, la clienta ya estaría escribiendo su dirección y no
-         vuelve. Lo pinta pintarCompletarEnvio() en app.js. -->
-    <div id="completar-envio" class="completar" hidden></div>
+    <!-- «Comprados juntos» (2026-01-01): combos curados que completan la compra. Va ANTES
+         del formulario para que la clienta los vea antes de escribir su dirección.
+         Lo pinta combosCarritoHtml() en app.js; la mensajería gratis sigue en el total. -->
+    <div id="combos-envio" class="combos" hidden></div>
     <form id="form-pedido" class="campos" novalidate>
       <label class="campo">
         <span>Nombre</span>
@@ -705,7 +713,7 @@
 <script src="baja.js"></script>
 <script src="opinion.js"></script>
 <script src="grupo.js"></script>
-<script src="completar.js"></script>
+<script src="combos.js"></script>
 <script src="listo.js"></script>
 <script src="tasa.js"></script>
 <script src="umbral.js"></script>

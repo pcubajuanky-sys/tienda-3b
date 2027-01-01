@@ -459,6 +459,12 @@
         <!-- Relacionados: va DEBAJO de la accion de compra y ENCIMA de compartir. Lo
              pinta pintarRelacionados() en app.js; con menos de dos candidatos queda
              oculto (ver relacionados.js). -->
+        <section class="rel combos" id="modal-combos" hidden aria-labelledby="combos-titulo">
+          <h3 class="rel-titulo" id="combos-titulo">Comprados juntos</h3>
+          <p class="combos-sub" id="combos-sub"></p>
+          <div class="rel-tira" id="combos-tira"></div>
+          <button type="button" class="btn btn-suave combos-add" id="combos-add" data-combo-add=""></button>
+        </section>
         <section class="rel" id="modal-rel" hidden aria-labelledby="rel-titulo">
           <h3 class="rel-titulo" id="rel-titulo">Más de esta categoría</h3>
           <div class="rel-tira" id="rel-tira"></div>
@@ -701,7 +707,7 @@
 <script src="baja.js"></script>
 <script src="opinion.js"></script>
 <script src="grupo.js"></script>
-<script src="completar.js"></script>
+<script src="combos.js"></script>
 <script src="listo.js"></script>
 <script src="tasa.js"></script>
 <script src="umbral.js"></script>

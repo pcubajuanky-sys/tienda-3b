@@ -1026,8 +1026,13 @@ body.con-barra-movil{padding-bottom:var(--barra-movil-h, 84px)}
 .envio-linea{display:block;font-size:12px;font-weight:600;color:var(--brand);margin-bottom:4px}
 /* Completar para la mensajería gratis (2026-10-22). Reusa .rel-card/.rel-foto/.rel-nom/
    .rel-precio de los relacionados: misma tira, mismo tamaño de dedo, cero CSS duplicado. */
-.completar{margin:var(--e2) 0}
-.completar-tit{font-size:13px;font-weight:700;color:var(--brand);margin:0 0 8px}
+.combos{margin:var(--e2) 0}
+.combos-tit{font-size:13px;font-weight:700;color:var(--brand);margin:0 0 8px}
+.combo-bloque + .combo-bloque{margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+.combo-tit{font-size:12px;font-weight:700;color:var(--text);margin:0 0 8px}
+.combos-add{margin-top:10px;min-height:44px;padding:0 18px;font-size:13px}
+.rel.combos{margin-top:22px;border-top:1px solid var(--border);padding-top:16px}
+.combos-sub{font-size:12px;font-weight:600;color:var(--text-2);margin:0 0 8px}
 .completar-tira{display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
 .completar-card{flex:0 0 108px}
 .completar-card .rel-foto{width:108px;height:108px}
