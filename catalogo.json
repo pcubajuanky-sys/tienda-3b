@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T21:07:41.947Z",
+  "generado": "2027-01-01T21:17:02.021Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4786,41 +4786,6 @@
       "creado": 1780452122083
     },
     {
-      "id": "p_1780451802473",
-      "codigo": "WM7G",
-      "name": "Mini Licuadora Recargable",
-      "cat": "Electrodomésticos",
-      "subcat": "",
-      "notes": "Base de Motor con vaso plástica y tapa para la función de jarra\nIncluye también cable de carga\nBatería de 1500mah",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1780451710/productos/cbsipij6fvga8rhldraj.jpg",
-      "precioUSD": 17,
-      "precioCUP": 16660,
-      "moneda": "usd",
-      "enOferta": false,
-      "destacado": false,
-      "cats": [
-        "Electrodomésticos",
-        "Cocina"
-      ],
-      "colecciones": [
-        "apagones"
-      ],
-      "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895187/productos/eufbuhhx73pfwqlg3hod.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895195/productos/mpux4dj88sesd9qd7ikp.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895206/productos/amx7y7kptworf7qavv6o.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1791895218/productos/akgcwpttdnmzuz3q3hbk.jpg"
-      ],
-      "espera": true,
-      "envio": {
-        "corto": "🛵 Mensajería gratis",
-        "largo": "🛵 MENSAJERÍA GRATIS"
-      },
-      "envioGratis": true,
-      "creado": 1780451802473,
-      "regreso": 1794420997233.233
-    },
-    {
       "id": "p_1788038065429",
       "codigo": "8REP",
       "name": "Mini llavero patito",
@@ -9046,6 +9011,12 @@
       "name": "Mini bolsos peluche",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785180705/productos/wetzjsztw8v09lrfrvxm.jpg",
       "cat": "Calzado y Bolsos"
+    },
+    {
+      "codigo": "WM7G",
+      "name": "Mini Licuadora Recargable",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1780451710/productos/cbsipij6fvga8rhldraj.jpg",
+      "cat": "Electrodomésticos"
     },
     {
       "codigo": "UESM",
