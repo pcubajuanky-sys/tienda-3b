@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T22:10:06.402Z",
+  "generado": "2027-01-01T22:45:07.792Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1502,9 +1502,7 @@
           "D"
         ]
       },
-      "maxOpciones": {
-        "E": 1
-      },
+      "espera": true,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
@@ -8175,12 +8173,12 @@
     "ETBN",
     "T4RY",
     "FWZY",
-    "ZWHX",
     "29UZ",
     "38KS",
     "7VDV",
     "MEQW",
-    "A9ZJ"
+    "A9ZJ",
+    "MY9U"
   ],
   "agotados": [
     {
@@ -9602,7 +9600,7 @@
       "name": "Tablet para niños",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793414574/productos/x1hgiw777ftvj4pqv9lw.jpg",
       "cat": "Celulares y Audio",
-      "esperando": 1
+      "esperando": 2
     },
     {
       "codigo": "DAMG",
