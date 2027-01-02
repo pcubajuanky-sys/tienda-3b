@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T00:53:27.022Z",
+  "generado": "2027-01-02T00:53:38.382Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8185,6 +8185,48 @@
       },
       "envioGratis": true,
       "creado": 1798851206430
+    },
+    {
+      "id": "p_1798851217926",
+      "codigo": "5272",
+      "name": "Zapatillas tipo tenis",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798850997/productos/liz5f3mj1lz4yyqsnyqn.jpg",
+      "precioUSD": 18,
+      "precioCUP": 17640,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / 36",
+          "NEGRO / 37",
+          "NEGRO / 38",
+          "BLANCO / 37",
+          "BLANCO / 38",
+          "BLANCO / 39"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / 36": 1,
+        "NEGRO / 37": 1,
+        "NEGRO / 38": 1,
+        "BLANCO / 37": 1,
+        "BLANCO / 38": 1,
+        "BLANCO / 39": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798851217926
     },
     {
       "id": "p_1785533281949",
