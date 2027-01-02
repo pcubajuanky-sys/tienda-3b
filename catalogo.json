@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T11:05:10.898Z",
+  "generado": "2027-01-02T13:35:58.145Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -1890,7 +1890,7 @@
       "cat": "Relojes y Prendas",
       "subcat": "",
       "notes": "Variedad de diseños. Escribir al pv para ver los disponibles en ese momento",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797972855/productos/ifg31g1w3pefn9chtitk.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798896769/productos/bdvcwg67evred8n0pg1p.jpg",
       "precioUSD": 1.3,
       "precioCUP": 1274,
       "moneda": "usd",
@@ -1900,10 +1900,10 @@
         "regalar"
       ],
       "fotos": [
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969887/productos/lo9hdxxp9cqcizqgarfi.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969905/productos/hu06pxvmvbwb6iszpr4n.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797969912/productos/ee8ewtkldm3r21khyvvw.jpg",
-        "https://res.cloudinary.com/dvahidqdw/image/upload/v1797972852/productos/qzywsml0gpmv75bt7prh.jpg"
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798896786/productos/ku222yfjfyjfmm1vrt8e.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798896812/productos/fvgyx6ib2c2tixlfmtlf.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798896830/productos/brcuekxzcnu5sabfotyy.jpg",
+        "https://res.cloudinary.com/dvahidqdw/image/upload/v1798896846/productos/rcgoerruscaqyz7pclzc.jpg"
       ],
       "variantes": {
         "ejes": [
@@ -8572,7 +8572,8 @@
       "codigo": "JLJH",
       "name": "Conjunto de pulseras rígidas plateadas y doradas",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1796953316/productos/up5ltdhlt5dmqpvnneaf.jpg",
-      "cat": "Relojes y Prendas"
+      "cat": "Relojes y Prendas",
+      "esperando": 1
     },
     {
       "codigo": "LMJT",
