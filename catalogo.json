@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T04:00:10.438Z",
+  "generado": "2027-01-02T04:00:18.479Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5099,10 +5099,10 @@
       "subcat": "",
       "notes": "Organizador Delgado (Madera) para Baño con Soporte para Papel Higiénico - Gabinete de Almacenamiento de PVC Blanco, Fácil de Montar, Adecuado para Espacios Estrechos, Ideal para Cocina/ Dormitorio/Sala de Estar/Sala de Comedor y Negocios, Estética Moderna, Diseño Minimalista",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785006024/productos/vajsqmfrccqjqcq1bydg.jpg",
-      "precioUSD": 38,
-      "precioCUP": 37240,
+      "precioUSD": 36.1,
+      "precioCUP": 35378,
       "moneda": "usd",
-      "enOferta": false,
+      "enOferta": true,
       "destacado": false,
       "max": 2,
       "envio": {
@@ -5110,7 +5110,9 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1785006327470
+      "creado": 1785006327470,
+      "precioNormalUSD": 38,
+      "precioNormalCUP": 37240
     },
     {
       "id": "p_1785183311846",
@@ -7819,10 +7821,10 @@
       "subcat": "",
       "notes": "Máxima calidad y utilidad. Alcanza un alto de 1 metro. Mando a distancia",
       "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973093/productos/kb27ihy8suvhkomxwexd.jpg",
-      "precioUSD": 6.65,
-      "precioCUP": 6517,
+      "precioUSD": 7,
+      "precioCUP": 6860,
       "moneda": "usd",
-      "enOferta": true,
+      "enOferta": false,
       "destacado": false,
       "fotos": [
         "https://res.cloudinary.com/dvahidqdw/image/upload/v1797973097/productos/izk6adhnmnh8fbj5pheb.jpg",
@@ -7836,9 +7838,7 @@
         "largo": "🛵 MENSAJERÍA GRATIS"
       },
       "envioGratis": true,
-      "creado": 1788541433924,
-      "precioNormalUSD": 7,
-      "precioNormalCUP": 6860
+      "creado": 1788541433924
     },
     {
       "id": "p_1797974178554",
@@ -9708,6 +9708,10 @@
         "v": true
       }
     ]
+  },
+  "ofertaDia": {
+    "codigo": "V6QG",
+    "hasta": 1798948800000
   },
   "cupones": {
     "visibles": [],
