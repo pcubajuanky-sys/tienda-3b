@@ -91,5 +91,5 @@ test('la vieja tira de "completa el envío" fue sustituida en las tres páginas 
   }
   assert.ok(sw.includes("'/combos.js'"));
   assert.ok(!sw.includes("'/completar.js'"));
-  assert.ok(sw.includes("tienda-3b-v100"));
+  assert.ok(sw.includes("tienda-3b-v101"));
 });

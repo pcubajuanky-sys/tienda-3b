@@ -229,35 +229,88 @@ function urlCategoria(nombre) {
   const slug = slugDeCategoria(nombre);
   return VITRINAS && VITRINAS.categorias && VITRINAS.categorias[slug] ? '/c/' + slug + queryRef() : '';
 }
-function aplicarRutaVitrina() {
-  const m = location.pathname.match(/^\/([cv])\/([^/]+)\/?$/);
-  if (!m) return;
-  const slug = decodeURIComponent(m[2]).toLowerCase();
-  if (m[1] === 'c') {
+// Aplica la vitrina solo al estado (sin tocar la URL ni repintar): la usan la carga
+// inicial y la navegación interna. Devuelve false si el slug no existe.
+function aplicarVitrina(tipo, slug) {
+  if (tipo === 'c') {
     const cat = (CAT.categorias || []).find((c) => slugDeCategoria(c.n) === slug);
-    const copy = VITRINAS.categorias && VITRINAS.categorias[slug];
-    if (!cat || !copy) return;
+    const copy = VITRINAS && VITRINAS.categorias && VITRINAS.categorias[slug];
+    if (!cat || !copy) return false;
     filtroCat = cat.n; filtroOferta = false; filtroColeccion = '';
     vitrinaActual = { tipo: 'categoria', slug, nombre: cat.n, copy };
   } else {
-    const v = VITRINAS.vitrinas && VITRINAS.vitrinas[slug];
-    if (!v) return;
+    const v = VITRINAS && VITRINAS.vitrinas && VITRINAS.vitrinas[slug];
+    if (!v) return false;
     if (v.tipo === 'coleccion') { filtroColeccion = v.id; filtroCat = ''; filtroOferta = false; }
     else if (v.tipo === 'oferta') { filtroOferta = true; filtroCat = ''; filtroColeccion = ''; }
     vitrinaActual = { tipo: 'vitrina', slug, nombre: v.nombre, copy: v };
   }
   document.body.classList.add('modo-vitrina');
+  return true;
+}
+function aplicarInicio() {
+  filtroCat = ''; filtroOferta = false; filtroColeccion = '';
+  vitrinaActual = null;
+  document.body.classList.remove('modo-vitrina');
+  return true;
+}
+function aplicarRutaVitrina() {
+  const m = location.pathname.match(/^\/([cv])\/([^/]+)\/?$/);
+  if (!m) return false;
+  return aplicarVitrina(m[1], decodeURIComponent(m[2]).toLowerCase());
+}
+function pintarRutaVitrina() {
+  renderVitrina();
+  renderFiltroPill();
+  renderCategorias3D();
+  renderGrid();
+}
+// Cambia de vitrina (o vuelve a la tienda) SIN recargar: el catálogo ya está en memoria
+// y la portada/vitrina comparten el mismo HTML. Antes cada categoría era una carga
+// completa y con mala conexión se hacía eterno; esta es la ruta rápida.
+function navegarRuta(ruta, tipo, slug) {
+  if (!CAT || !CAT.items || !VITRINAS || capasAbiertas.length) { location.href = ruta; return; }
+  const ok = tipo === 'inicio' ? aplicarInicio() : aplicarVitrina(tipo, slug);
+  if (!ok) { location.href = ruta; return; }
+  history.pushState({ capas: [] }, '', ruta);
+  rutaActual = location.pathname + location.search;
+  pintarRutaVitrina();
+  window.scrollTo(0, 0);
+}
+// El navegador cambió de URL (atrás/adelante, o un enlace interno): pon la vista de
+// acuerdo. Las URLs de ficha (/p/...) y carrito las maneja el historial de capas y aquí
+// se ignoran. Si algo falla, se recarga como antes.
+function sincronizarRuta() {
+  const r = location.pathname + location.search;
+  if (r === rutaActual) return;
+  const m = location.pathname.match(/^\/([cv])\/([^/]+)\/?$/);
+  if (!m && location.pathname !== '/' && location.pathname !== '/index.html') return;
+  if (!CAT || !CAT.items || !VITRINAS || capasAbiertas.length) return;
+  const ok = m ? aplicarVitrina(m[1], decodeURIComponent(m[2]).toLowerCase()) : aplicarInicio();
+  if (!ok) {
+    aplicarInicio();
+    history.replaceState({ capas: [] }, '', '/');
+    rutaActual = '/';
+    pintarRutaVitrina();
+    return;
+  }
+  rutaActual = r;
+  pintarRutaVitrina();
 }
 function irACategoria(nombre) {
   const url = urlCategoria(nombre);
-  if (url) location.href = url; else setCat(nombre);
+  if (url) navegarRuta(url, 'c', slugDeCategoria(nombre)); else setCat(nombre);
 }
 function irAVitrina(slug) {
-  if (VITRINAS.vitrinas && VITRINAS.vitrinas[slug]) location.href = '/v/' + slug + queryRef();
+  if (VITRINAS && VITRINAS.vitrinas && VITRINAS.vitrinas[slug]) navegarRuta('/v/' + slug + queryRef(), 'v', slug);
   else setOferta();
+}
+function volverATienda() {
+  navegarRuta('/' + queryRef(), 'inicio');
 }
 const SVG_VITRINA = {
   volver: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>',
+  cerrar: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
   compartir: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>',
   copiar: '<svg class="vitrina-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.5-1.5"/></svg>',
 };
@@ -269,10 +322,11 @@ function renderVitrina() {
   el.hidden = false;
   el.innerHTML =
     '<div class="vitrina-top">' +
-      '<a class="vitrina-volver" href="/' + queryRef() + '">' + SVG_VITRINA.volver + 'Volver a la tienda</a>' +
+      '<a class="vitrina-volver" href="/' + queryRef() + '" data-vitrina-volver>' + SVG_VITRINA.volver + 'Volver a la tienda</a>' +
       '<div class="vitrina-acciones-icono">' +
         '<button type="button" class="vitrina-icon-btn" id="vitrina-compartir" aria-label="Compartir vitrina" title="Compartir vitrina">' + SVG_VITRINA.compartir + '</button>' +
         '<button type="button" class="vitrina-icon-btn" id="vitrina-copiar" aria-label="Copiar enlace de la vitrina" title="Copiar enlace">' + SVG_VITRINA.copiar + '</button>' +
+        '<button type="button" class="vitrina-icon-btn" id="vitrina-cerrar" aria-label="Cerrar vitrina y volver a la tienda" title="Cerrar y volver a la tienda">' + SVG_VITRINA.cerrar + '</button>' +
       '</div>' +
     '</div>' +
     '<p class="vitrina-kicker">' + (v.tipo === 'categoria' ? 'Categoría' : 'Vitrina') + '</p>' +
@@ -281,6 +335,10 @@ function renderVitrina() {
     '<div class="vitrina-acciones"><a class="btn btn-contraste" href="' + rutaVitrinaActual() + '#grid">Ver productos</a></div>';
   const b = document.getElementById('vitrina-compartir'); if (b) b.addEventListener('click', compartirVitrina);
   const c2 = document.getElementById('vitrina-copiar'); if (c2) c2.addEventListener('click', copiarEnlaceVitrina);
+  const volver = el.querySelector('[data-vitrina-volver]');
+  if (volver) volver.addEventListener('click', (e) => { e.preventDefault(); volverATienda(); });
+  const cerrar = document.getElementById('vitrina-cerrar');
+  if (cerrar) cerrar.addEventListener('click', volverATienda);
   metrica('vitrina_vista', { tipo: v.tipo, vitrina: v.slug });
 }
 let temporizadorVitrina = null;
@@ -1626,6 +1684,7 @@ function engancharGestoGaleria() {
 // 🔴 Nunca ocultes una capa a mano fuera de sincronizarCapas: dejarias una entrada
 // del historial sin nada que cerrar y el siguiente "atras" sacaria al cliente.
 let capasAbiertas = [];
+let rutaActual = '';   // última ruta (portada/vitrina) pintada; la usa sincronizarRuta()
 
 function sincronizarCapas(destino) {
   const plan = window.Historial.transicion(capasAbiertas, destino);
@@ -1667,6 +1726,7 @@ function pedirCierreCapa(tipo) {
 function alCambiarHistorial(e) {
   const st = e.state;
   sincronizarCapas((st && Array.isArray(st.capas)) ? st.capas : []);
+  sincronizarRuta();
 }
 
 // Punto de partida: la entrada actual es "nada abierto". Si se entro por /p/CODIGO
@@ -1676,6 +1736,7 @@ function prepararHistorial() {
   const esFicha = /^\/p\//.test(location.pathname);
   const base = esFicha ? RAIZ + location.search : location.pathname + location.search;
   history.replaceState({ capas: [] }, '', base);
+  rutaActual = location.pathname + location.search;
 }
 
 function abrirDetalle(id) {
@@ -3944,6 +4005,20 @@ async function iniciar() {
   });
   document.getElementById('modal-fondo').addEventListener('click', cerrarDetalle);
   window.addEventListener('popstate', alCambiarHistorial);
+  // Enlaces internos a una vitrina (tiras de colecciones, etc.): navegación sin recarga.
+  // Con una capa abierta (ficha/carrito) se deja la recarga normal: el historial de capas
+  // tiene sus propias entradas y no se mezcla con la ruta.
+  document.addEventListener('click', (e) => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || a.hasAttribute('download') || (a.target && a.target !== '_self')) return;
+    let u; try { u = new URL(a.href, location.origin); } catch (_) { return; }
+    if (u.origin !== location.origin || u.hash) return;
+    const m = u.pathname.match(/^\/([cv])\/([^/]+)\/?$/);
+    if (!m || capasAbiertas.length) return;
+    e.preventDefault();
+    navegarRuta(u.pathname + u.search, m[1], decodeURIComponent(m[2]).toLowerCase());
+  });
   document.getElementById('compartir-foto').addEventListener('click', compartirFoto);
   document.getElementById('compartir-wa').addEventListener('click', compartirWhatsApp);
   document.getElementById('compartir-fb').addEventListener('click', compartirFacebook);

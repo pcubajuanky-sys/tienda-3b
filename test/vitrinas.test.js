@@ -48,6 +48,20 @@ test('el CTA Ver productos no se pierde por <base href="/">', () => {
   assert.match(fs.readFileSync(path.join(raiz, 'index.html'), 'utf8'), /<base href="\/">/);
 });
 
+test('volver/cerrar vitrina y cambiar de categoría navegan sin recargar', () => {
+  assert.match(app, /function navegarRuta\(/);
+  assert.match(app, /function sincronizarRuta\(/);
+  assert.match(app, /function aplicarInicio\(/);
+  assert.match(app, /function volverATienda\(/);
+  assert.match(app, /id="vitrina-cerrar"/);
+  assert.match(app, /aria-label="Cerrar vitrina y volver a la tienda"/);
+  assert.match(app, /data-vitrina-volver/);
+  assert.match(app, /history\.pushState\(\{ capas: \[\] \}, '', ruta\)/);
+  assert.match(app, /sincronizarRuta\(\);/);
+  assert.match(app, /navegarRuta\(url, 'c'/);
+  assert.doesNotMatch(app, /if \(url\) location\.href = url/, 'irACategoria ya no debe recargar');
+});
+
 test('compartir vitrina es discreto, accesible y con aviso temporal', () => {
   const css = fs.readFileSync(path.join(raiz, 'vitrinas.css'), 'utf8');
   const sw = fs.readFileSync(path.join(raiz, 'sw.js'), 'utf8');
