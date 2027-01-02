@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T00:26:02.400Z",
+  "generado": "2027-01-02T00:38:30.168Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8615,6 +8615,12 @@
       "name": "Cortina de luces LEDS",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1785768865/productos/pusrmndtmmztqnvqftzf.jpg",
       "cat": "Decoración y Fiestas"
+    },
+    {
+      "codigo": "HCFE",
+      "name": "Creatina Monohidratada 500g/100s",
+      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798850111/productos/vajgtwjcuh6va21gwovh.jpg",
+      "cat": "Salud y Gym"
     },
     {
       "codigo": "MEBH",
