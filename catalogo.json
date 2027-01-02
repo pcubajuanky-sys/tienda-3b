@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T00:38:31.665Z",
+  "generado": "2027-01-02T00:53:27.022Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -8145,6 +8145,48 @@
       "creado": 1785358002090
     },
     {
+      "id": "p_1798851206430",
+      "codigo": "R5SQ",
+      "name": "Zapatillas tipo tenis",
+      "cat": "Calzado y Bolsos",
+      "subcat": "",
+      "notes": "",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798850997/productos/liz5f3mj1lz4yyqsnyqn.jpg",
+      "precioUSD": 18,
+      "precioCUP": 17640,
+      "moneda": "usd",
+      "enOferta": false,
+      "destacado": false,
+      "variantes": {
+        "ejes": [
+          "Color",
+          "Talla"
+        ],
+        "opciones": [
+          "NEGRO / 36",
+          "NEGRO / 37",
+          "NEGRO / 38",
+          "BLANCO / 37",
+          "BLANCO / 38",
+          "BLANCO / 39"
+        ]
+      },
+      "maxOpciones": {
+        "NEGRO / 36": 1,
+        "NEGRO / 37": 1,
+        "NEGRO / 38": 1,
+        "BLANCO / 37": 1,
+        "BLANCO / 38": 1,
+        "BLANCO / 39": 1
+      },
+      "envio": {
+        "corto": "🛵 Mensajería gratis",
+        "largo": "🛵 MENSAJERÍA GRATIS"
+      },
+      "envioGratis": true,
+      "creado": 1798851206430
+    },
+    {
       "id": "p_1785533281949",
       "codigo": "HFRR",
       "name": "Zapatillas🖤",
@@ -8618,12 +8660,6 @@
     },
     {
       "codigo": "HCFE",
-      "name": "Creatina Monohidratada 500g/100s",
-      "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798850111/productos/vajgtwjcuh6va21gwovh.jpg",
-      "cat": "Salud y Gym"
-    },
-    {
-      "codigo": "EFUE",
       "name": "Creatina Monohidratada 500g/100s",
       "foto": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798850111/productos/vajgtwjcuh6va21gwovh.jpg",
       "cat": "Salud y Gym"
