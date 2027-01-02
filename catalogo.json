@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T00:23:07.476Z",
+  "generado": "2027-01-02T00:25:08.912Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -2339,13 +2339,13 @@
       "cat": "Ropa de Mujer",
       "subcat": "",
       "notes": "El precio es por todas las de la imagen. No requiere ajustador, incluye sus copas cada una",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798622374/productos/gwinmze541f9i8f072lh.jpg",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798849391/productos/iwmbz6wxqdclzvrmncsf.jpg",
       "precioUSD": 15,
       "precioCUP": 14700,
       "moneda": "usd",
       "enOferta": false,
       "destacado": false,
-      "max": 1,
+      "max": 2,
       "envio": {
         "corto": "🛵 Mensajería gratis",
         "largo": "🛵 MENSAJERÍA GRATIS"
