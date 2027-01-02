@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T03:01:55.997Z",
+  "generado": "2027-01-02T03:10:09.660Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -4080,7 +4080,7 @@
       },
       "maxOpciones": {
         "A": 1,
-        "B": 3,
+        "B": 2,
         "C": 2,
         "D": 3,
         "E": 3,
@@ -5583,7 +5583,7 @@
       },
       "maxOpciones": {
         "A": 2,
-        "B": 4
+        "B": 3
       },
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
@@ -5963,10 +5963,12 @@
         ]
       },
       "maxOpciones": {
-        "NEGRO": 1,
         "CHOCOLATE CLARO": 1,
         "BEIGE": 1
       },
+      "esperaOpciones": [
+        "NEGRO"
+      ],
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
