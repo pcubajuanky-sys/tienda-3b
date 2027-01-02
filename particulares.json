@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798853547917,
+  "generado": 1798853906646,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,25 @@
     }
   ],
   "items": [
+    {
+      "codigo": "DQPD",
+      "nombre": "Conjunto de niña",
+      "precio": 12,
+      "moneda": "USD",
+      "cat": "Ropa",
+      "catId": "ropa",
+      "estado": "nuevo",
+      "zona": "San Antonio de los Baños",
+      "descripcion": "Pantalón campana y abrigo talla 4-7 años",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798853784/particulares/ih2xntfcne0cxorwjuw9.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798853784/particulares/yzvw6u2gomhihnd24duk.jpg"
+      ],
+      "creado": 1798853784815,
+      "publicado": 1798853904675,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "S8AV",
       "nombre": "Frizzer",
