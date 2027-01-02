@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T02:59:59.507Z",
+  "generado": "2027-01-02T03:01:15.784Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5803,8 +5803,8 @@
       "name": "Pareja de Manillas",
       "cat": "Relojes y Prendas",
       "subcat": "",
-      "notes": "El precio es por 2 pulceras tipo Manillas, seleccionadas a su elección. Acero inoxidable alta duración y calidad. Ideal para mujeres hombres o niños. También puede ser usada como tobilleras en tobillos finos",
-      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1793221821/productos/mi9gr0f0zdq7humk70ib.jpg",
+      "notes": "El precio es por 2 pulceras tipo Manillas, seleccionadas a su elección. Acero inoxidable alta duración y calidad. Ideal para mujeres hombres o niños. También puede ser usada como tobilleras en tobillos finos.",
+      "photo": "https://res.cloudinary.com/dvahidqdw/image/upload/v1798858753/productos/aqd1qvtqsgzr6fekvkzg.jpg",
       "precioUSD": 1,
       "precioCUP": 980,
       "moneda": "usd",
@@ -5813,32 +5813,7 @@
       "colecciones": [
         "regalar"
       ],
-      "variantes": {
-        "ejes": [
-          "Diseño"
-        ],
-        "opciones": [
-          "A",
-          "C",
-          "G",
-          "K",
-          "N"
-        ],
-        "agotadas": [
-          "E",
-          "I",
-          "L",
-          "O",
-          "P"
-        ]
-      },
-      "maxOpciones": {
-        "A": 1,
-        "C": 1,
-        "G": 1,
-        "K": 1,
-        "N": 1
-      },
+      "max": 3,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
