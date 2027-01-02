@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798853431051,
+  "generado": 1798853547917,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,25 @@
     }
   ],
   "items": [
+    {
+      "codigo": "S8AV",
+      "nombre": "Frizzer",
+      "precio": 60,
+      "moneda": "USD",
+      "cat": "Hogar",
+      "catId": "hogar",
+      "estado": "usado",
+      "zona": "SAB",
+      "descripcion": "Perfecto estado , máquina de 1/4 Danfort con tiro forzado",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798853406/particulares/cqdlwefpkpripvv8at37.jpg",
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798853406/particulares/p2wx6fzu25ukp0gercem.jpg"
+      ],
+      "creado": 1798853407338,
+      "publicado": 1798853545668,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "AG37",
       "nombre": "Compresor de aire portátil",
