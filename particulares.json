@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": 1798610991337,
+  "generado": 1798853431051,
   "activo": true,
   "grupoWhatsApp": "https://chat.whatsapp.com/D2yUjz9nKL99oWRnsVvo6U?s=cl&p=a&iam=2",
   "comisionPct": 5,
@@ -92,6 +92,24 @@
     }
   ],
   "items": [
+    {
+      "codigo": "AG37",
+      "nombre": "Compresor de aire portátil",
+      "precio": 35,
+      "moneda": "USD",
+      "cat": "Herramientas",
+      "catId": "herramientas",
+      "estado": "nuevo",
+      "zona": "SAB",
+      "descripcion": "Nuevo en caja",
+      "fotos": [
+        "https://res.cloudinary.com/w36zu0f9/image/upload/v1798853276/particulares/melxklna4ynboq9lunlp.jpg"
+      ],
+      "creado": 1798853277522,
+      "publicado": 1798853426009,
+      "stockCantidad": 1,
+      "stockDisponible": 1
+    },
     {
       "codigo": "F5A6",
       "nombre": "Peluche pingüino",
