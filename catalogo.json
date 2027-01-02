@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T03:10:09.660Z",
+  "generado": "2027-01-02T04:00:10.438Z",
   "tasa": 980,
   "whatsapp": "5354978966",
   "vendedores": [
@@ -5813,7 +5813,7 @@
       "colecciones": [
         "regalar"
       ],
-      "max": 3,
+      "max": 2,
       "envio": {
         "corto": "🛵 Gratis desde $2.50 USD",
         "largo": "🛵 MENSAJERÍA GRATIS en compras desde $2.50 USD en San Antonio · puedes completar con otros artículos"
@@ -9708,10 +9708,6 @@
         "v": true
       }
     ]
-  },
-  "ofertaDia": {
-    "codigo": "D95V",
-    "hasta": 1798862400000
   },
   "cupones": {
     "visibles": [],
